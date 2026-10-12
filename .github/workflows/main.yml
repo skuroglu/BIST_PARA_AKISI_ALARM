@@ -34,7 +34,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python para_akisi_alarm.py
 
-      -
+      
       - name: Alarm durumunu kaydet
         run: |
           if [ -f alarm_state.json ]; then
