@@ -21,3 +21,11 @@ jobs:
 
       - name: BorsaKaynak baglantisini test et
         run: python para_akisi_alarm.py
+        
+
+      - name: Telegram mesajini test et
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "import os,requests; t=os.environ['TELEGRAM_BOT_TOKEN']; c=os.environ['TELEGRAM_CHAT_ID']; r=requests.post(f'https://api.telegram.org/bot{t}/sendMessage',json={'chat_id':c,'text':'✅ BIST PARA AKISI test bildirimi başarılı. Telegram bağlantısı hazır.'},timeout=20); print('Telegram HTTP:',r.status_code); print(r.text); r.raise_for_status(); assert r.json().get('ok'), 'Telegram gönderimi başarısız'"
