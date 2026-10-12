@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-12T20:06:11.389975+00:00",
+  "inflow": {
+    "SAHOL": 186.11,
+    "AKBNK": 148.03,
+    "ISCTR": 106.81,
+    "YKBNK": 83.24,
+    "TUPRS": 50.38,
+    "EREGL": 31.72,
+    "TRALT": 30.61,
+    "KCHOL": 30.45,
+    "EUPWR": 22.43,
+    "KRDMD": 21.67,
+    "GARAN": 17.33,
+    "MGROS": 14.44,
+    "AHGAZ": 12.51,
+    "BRSAN": 9.63,
+    "PRZMA": 9.13,
+    "VAKBN": 8.34,
+    "EKIM": 7.35,
+    "KARCL": 7.03,
+    "HALKB": 7.0,
+    "KRDMA": 5.1
+  },
+  "active": [
+    "IN:AKBNK",
+    "IN:ISCTR",
+    "IN:SAHOL",
+    "IN:TUPRS",
+    "IN:YKBNK",
+    "OUT:ASELS",
+    "OUT:PEKGY"
+  ]
+}
