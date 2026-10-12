@@ -1,11 +1,20 @@
 
-name: Para Akisi Baglanti Testi
+name: Para Akisi Alarm
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "*/5 7-14 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: para-akisi-alarm
+  cancel-in-progress: false
 
 jobs:
-  test:
+  alarm:
     runs-on: ubuntu-latest
     steps:
       - name: Depoyu indir
@@ -16,16 +25,21 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Gerekli paketi kur
-        run: python -m pip install requests beautifulsoup4
+      - name: Paketleri kur
+        run: python -m pip install requests
 
-      - name: BorsaKaynak baglantisini test et
-        run: python para_akisi_alarm.py
-        
-
-      - name: Telegram mesajini test et
+      - name: Para akisini kontrol et
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python para_akisi_alarm.py
+
+      - name: Alarm durumunu kaydet
         run: |
-          python -c "import os,requests; t=os.environ['TELEGRAM_BOT_TOKEN']; c=os.environ['TELEGRAM_CHAT_ID']; r=requests.post(f'https://api.telegram.org/bot{t}/sendMessage',json={'chat_id':c,'text':'✅ BIST PARA AKISI test bildirimi başarılı. Telegram bağlantısı hazır.'},timeout=20); print('Telegram HTTP:',r.status_code); print(r.text); r.raise_for_status(); assert r.json().get('ok'), 'Telegram gönderimi başarısız'"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add alarm_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Para akisi alarm durumunu guncelle"
+            git push
+          fi
