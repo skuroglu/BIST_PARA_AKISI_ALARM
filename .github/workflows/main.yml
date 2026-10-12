@@ -33,46 +33,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python para_akisi_alarm.py
-
-      - name: Telegram gorunum testi (GECICI)
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          python - <<'PY'
-          import os
-          import requests
-
-          mesaj = """📊 BIST PARA AKIŞI ALARMI
-
-          🟢 PARA GİRİŞ ALARMI
-          SAHOL — 186.11 milyon TL
-          AKBNK — 148.03 milyon TL
-          ISCTR — 106.81 milyon TL
-
-          🔴 PARA ÇIKIŞ ALARMI
-          ASELS — 250.56 milyon TL
-          PEKGY — 53.87 milyon TL
-
-          🚨 TAKİP HİSSELERİ
-          TOASO · TATGD · GWIND · BERA · REEDR
-          BANVT · BFREN · ALFAS · SMART
-
-          🧪 Bu bir gorunum testidir."""
-          
-          token = os.environ["TELEGRAM_BOT_TOKEN"]
-          chat_id = os.environ["TELEGRAM_CHAT_ID"]
-
-          r = requests.post(
-              f"https://api.telegram.org/bot{token}/sendMessage",
-              json={"chat_id": chat_id, "text": mesaj},
-              timeout=20
-          )
-          print("Telegram:", r.status_code, r.text)
-          r.raise_for_status()
-          assert r.json().get("ok"), "Telegram mesaji gonderilemedi"
-          PY
-
       
       - name: Alarm durumunu kaydet
         run: |
