@@ -17,46 +17,49 @@ try:
     r.raise_for_status()
 
     sonuc = r.json()["chart"]["result"][0]
+    meta = sonuc.get("meta", {})
     mumlar = sonuc["indicators"]["quote"][0]
     zamanlar = sonuc.get("timestamp", [])
-
     fiyatlar = mumlar.get("close", [])
     hacimler = mumlar.get("volume", [])
 
-    simdi = datetime.now(timezone.utc).timestamp()
-
-    hacim30 = 0
-    hacim60 = 0
-    gecerli30 = 0
-    gecerli60 = 0
-
-    for zaman, fiyat, hacim in zip(
-        zamanlar, fiyatlar, hacimler
-    ):
-        if fiyat is None or hacim is None:
-            continue
-
-        dakika = (simdi - zaman) / 60
-
-        if 0 <= dakika <= 30:
-            hacim30 += hacim
-            gecerli30 += 1
-
-        if 0 <= dakika <= 60:
-            hacim60 += hacim
-            gecerli60 += 1
-
-    meta = sonuc.get("meta", {})
-    gunluk_lot = meta.get("regularMarketVolume")
-
     print("Hisse: ISCTR")
-    print("Son fiyat:", fiyatlar[-1] if fiyatlar else None)
-    print("30 dakika hacmi (lot):", hacim30)
-    print("30 dk veri sayisi:", gecerli30)
-    print("60 dakika hacmi (lot):", hacim60)
-    print("60 dk veri sayisi:", gecerli60)
-    print("Gunluk hacim (lot):", gunluk_lot)
+    print("Borsa saat dilimi:", meta.get("exchangeTimezoneName"))
+    print("Son fiyat:", meta.get("regularMarketPrice"))
+    print("Gunluk hacim (lot):", meta.get("regularMarketVolume"))
+    print("Gelen mum sayisi:", len(zamanlar))
+
+    if zamanlar:
+        son_zaman = datetime.fromtimestamp(
+            zamanlar[-1], timezone.utc
+        )
+        print("Son mum UTC:", son_zaman.isoformat())
+
+    simdi = datetime.now(timezone.utc)
+    print("Sunucu UTC:", simdi.isoformat())
+
+    for aralik in (30, 60):
+        toplam = 0
+        sayi = 0
+
+        for zaman, fiyat, hacim in zip(
+            zamanlar, fiyatlar, hacimler
+        ):
+            if fiyat is None or hacim is None:
+                continue
+
+            dakika = (
+                simdi.timestamp() - zaman
+            ) / 60
+
+            if 0 <= dakika <= aralik:
+                toplam += hacim
+                sayi += 1
+
+        print(f"{aralik} dakika hacmi (lot):", toplam)
+        print(f"{aralik} dk mum sayisi:", sayi)
+
     print("VERI TESTI TAMAMLANDI")
 
 except Exception as e:
-    print("TEST HATASI:", e)
+    print("TEST HATASI:", repr(e))
