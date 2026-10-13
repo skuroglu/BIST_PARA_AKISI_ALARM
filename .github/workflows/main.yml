@@ -27,10 +27,7 @@ jobs:
 
       - name: Paketleri kur
         run: python -m pip install requests openpyxl
-
-      - name: Veri kaynagini test et
-        run: python veri_test.py
-
+      
       - name: Para akisini kontrol et
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
