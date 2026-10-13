@@ -46,6 +46,53 @@
         "ODINE": 8.51,
         "KUYAS": 7.83
       }
+    },
+    {
+      "time": "2026-10-13T18:28:29.340907+00:00",
+      "inflow": {
+        "ISCTR": 155.63,
+        "YKBNK": 144.29,
+        "KCHOL": 88.11,
+        "ASELS": 78.85,
+        "BIMAS": 73.5,
+        "TRALT": 45.51,
+        "TCELL": 41.9,
+        "GARAN": 35.52,
+        "SAHOL": 34.98,
+        "EKIM": 13.03,
+        "PETKM": 12.21,
+        "SASA": 10.99,
+        "GMTAS": 9.76,
+        "AKSEN": 8.57,
+        "KOCMT": 7.97,
+        "BALSU": 6.1,
+        "ENJSA": 4.96,
+        "TUPRS": 4.94,
+        "KCAER": 4.65,
+        "SISE": 3.9
+      },
+      "outflow": {
+        "KTLEV": 74.66,
+        "AKBNK": 55.72,
+        "THYAO": 53.21,
+        "EREGL": 46.52,
+        "FROTO": 33.82,
+        "ENKAI": 30.47,
+        "MGROS": 25.69,
+        "EKGYO": 20.58,
+        "TKFEN": 19.72,
+        "ASTOR": 18.25,
+        "VAKBN": 17.78,
+        "ULKER": 15.68,
+        "GLRMK": 14.37,
+        "KRDMD": 13.59,
+        "KLRHO": 12.14,
+        "TOASO": 11.24,
+        "TTKOM": 11.24,
+        "TRENJ": 9.46,
+        "ODINE": 8.51,
+        "KUYAS": 7.83
+      }
     }
   ],
   "active": [
