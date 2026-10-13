@@ -1,29 +1,29 @@
 {
-  "checked_at": "2026-10-13T07:55:20.475226+00:00",
+  "checked_at": "2026-10-13T08:07:30.597378+00:00",
   "inflow": {
-    "BIMAS": 37.56,
-    "ISCTR": 28.66,
-    "KCHOL": 17.05,
-    "KTLEV": 13.46,
-    "YKBNK": 12.57,
-    "AKBNK": 9.87,
-    "GMTAS": 3.58,
-    "SAHOL": 3.32,
-    "PGSUS": 3.0,
-    "PETKM": 2.88,
-    "EFOR": 2.43,
-    "BINBN": 2.05,
-    "PASEU": 1.85,
+    "ISCTR": 52.9,
+    "BIMAS": 48.79,
+    "KCHOL": 36.8,
+    "AKBNK": 26.99,
+    "KTLEV": 14.6,
+    "YKBNK": 6.3,
+    "SAHOL": 5.17,
+    "EKGYO": 3.68,
+    "GMTAS": 3.27,
+    "PGSUS": 3.26,
+    "BRSAN": 2.15,
+    "EFOR": 2.0,
     "ARTMS": 1.73,
-    "CRFSA": 1.4,
-    "DAGI": 1.22,
-    "TUKAS": 1.15,
-    "EKIM": 1.09,
-    "KOCMT": 0.98,
-    "MIATK": 0.97
+    "BINBN": 1.68,
+    "TCELL": 1.61,
+    "KUYAS": 1.53,
+    "TUKAS": 1.47,
+    "PETKM": 1.42,
+    "MIATK": 1.33,
+    "EUPWR": 1.3
   },
   "active": [
-    "OUT:ASELS",
-    "OUT:EREGL"
+    "IN:ISCTR",
+    "OUT:ASELS"
   ]
 }
