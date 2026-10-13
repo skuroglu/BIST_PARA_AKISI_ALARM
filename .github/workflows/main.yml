@@ -29,6 +29,10 @@ jobs:
         run: python -m pip install requests openpyxl
 
       - name: Para akisini kontrol et
+      
+      - name: Veri kaynagini test et
+        run: python veri_test.py
+
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
