@@ -187,9 +187,57 @@
         "HALKB": 5.22,
         "TRMET": 4.9
       }
+    },
+    {
+      "time": "2026-10-14T09:53:08.330619+00:00",
+      "inflow": {
+        "TUPRS": 50.27,
+        "EREGL": 38.97,
+        "ISCTR": 14.32,
+        "TURSG": 8.52,
+        "KRDMD": 8.51,
+        "TCELL": 6.1,
+        "GENIL": 5.93,
+        "IZFAS": 5.62,
+        "PEKGY": 5.49,
+        "BEGYO": 5.0,
+        "HEDEF": 4.71,
+        "EFOR": 3.23,
+        "KARCL": 3.1,
+        "AHGAZ": 2.82,
+        "KTLEV": 2.56,
+        "TMPOL": 2.51,
+        "ENERY": 2.44,
+        "EKIM": 2.29,
+        "EKGYO": 2.13,
+        "CANTE": 1.97
+      },
+      "outflow": {
+        "AKBNK": 80.42,
+        "THYAO": 75.28,
+        "TRALT": 27.21,
+        "ASELS": 23.0,
+        "GARAN": 20.05,
+        "YKBNK": 18.53,
+        "SASA": 17.21,
+        "MGROS": 14.84,
+        "FROTO": 10.88,
+        "TKFEN": 9.72,
+        "ULKER": 8.56,
+        "HALKB": 8.07,
+        "PETKM": 8.07,
+        "KCHOL": 7.98,
+        "MARTI": 7.22,
+        "TRMET": 7.19,
+        "ENKAI": 7.11,
+        "CCOLA": 6.72,
+        "VAKBN": 5.64,
+        "TOASO": 5.54
+      }
     }
   ],
   "active": [
+    "IN:TUPRS",
     "OUT:AKBNK",
     "OUT:THYAO"
   ],
