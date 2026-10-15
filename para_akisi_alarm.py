@@ -1,123 +1,96 @@
-            return False
-        alan = "inflow" if yon == "IN" else "outflow"
-        degerler = []
-        for snap in oncekiler:
-            v = snap.get(alan, {}).get(kod)
-            if v is None:
-                return False
-            degerler.append(float(v))
-        return all(v >= MIN_GIRIS_MN for v in degerler) if yon == "IN" else all(v >= MIN_CIKIS_MN for v in degerler)
+import os
+import json
+import requests
+from pathlib import Path
+from datetime import datetime, timezone
+from openpyxl import load_workbook
 
-    # API listelerinde sadece gorunen hisseler bulunabildigi icin eksik semboller sifir kabul edilmez.
-    piyasa_cache = {}
-    def piyasa(kod):
-        if kod not in piyasa_cache:
-            piyasa_cache[kod] = yahoo_piyasa_verisi(kod)
-        return piyasa_cache[kod]
+URL = "https://borsakaynak.com/api/money-flow"
+STATE_FILE = Path("alarm_state.json")
+EXCEL_FILE = Path("BIST100_Takip_Hisseleri.xlsx")
 
-    for kod, tutar in giris_map.items():
-        item = giris_itemleri[kod]
-        anahtar = "IN:" + kod
-        if tutar < MIN_GIRIS_MN:
+# Kaynaktaki tutar degerleri milyon TL olarak ele alinir.
+MIN_GIRIS_MN = 50.0
+MIN_CIKIS_MN = 50.0
+MIN_DEGISIM_MN = 20.0
+GUCLU_ORAN = 10.0
+
+# 30 dk hedefi icin 20-40 dk; 60 dk hedefi icin 45-75 dk onceki kayit aranir.
+PENCERELER = {30: (20, 40), 60: (45, 75)}
+GEcmis_DK = 180
+MAX_HISSE_BLOK = 5
+
+
+def takip_listesi_oku():
+    if not EXCEL_FILE.exists():
+        raise FileNotFoundError(f"Takip Excel dosyasi bulunamadi: {EXCEL_FILE}")
+    wb = load_workbook(EXCEL_FILE, read_only=True, data_only=True)
+    try:
+        if "HISSELERIM" not in wb.sheetnames:
+            raise ValueError("Excel icinde HISSELERIM sayfasi bulunamadi.")
+        ws = wb["HISSELERIM"]
+        hisseler = set()
+        for row in ws.iter_rows(min_col=1, max_col=1, values_only=True):
+            if row[0] is None:
+                continue
+            kod = str(row[0]).strip().upper().replace(".IS", "")
+            if kod and kod not in {"HISSE", "HİSSE", "HISSE KODU", "HİSSE KODU", "KOD"}:
+                hisseler.add(kod)
+        if not hisseler:
+            raise ValueError("Excel takip listesi bos.")
+        return hisseler
+    finally:
+        wb.close()
+
+
+def telegram_gonder(mesaj):
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        raise RuntimeError("Telegram Secrets eksik.")
+    r = requests.post(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        json={"chat_id": chat_id, "text": mesaj, "disable_web_page_preview": True},
+        timeout=25
+    )
+    r.raise_for_status()
+    if not r.json().get("ok"):
+        raise RuntimeError("Telegram mesaj gonderilemedi.")
+
+
+def miktar(item):
+    for alan in ("tutar", "amount", "value"):
+        try:
+            return float(item[alan])
+        except (KeyError, TypeError, ValueError):
             continue
-        # 30/60 dakika akisi gucleniyorsa veya iki onceki snapshot'ta da akim varsa devamlilik kabul edilir.
-        akis_artisi = False
-        artislar = []
-        for aralik, eski in ((30, onceki30), (60, onceki60)):
-            if eski is not None and eski.get("inflow", {}).get(kod) is not None:
-                artis = tutar - float(eski["inflow"][kod])
-                if artis >= MIN_DEGISIM_MN:
-                    akis_artisi = True
-                    artislar.append(f"{aralik} dk akış: +{artis:.1f} M TL")
-        devam = onceki_akis_kontrol(kod, "IN")
-        piy = piyasa(kod)
-        yuzde = piy.get("daily_pct") if piy else None
-        hacim_oran = piy.get("volume_ratio") if piy else None
-        fiyat_olumlu = yuzde is not None and yuzde > 0
-        hacim_destek = hacim_oran is not None and hacim_oran >= 1.0
-        # Bildirim icin akisin surekliligi/artisi ve pozitif gunluk fiyat teyidi birlikte aranir.
-        uygun = (devam or akis_artisi) and fiyat_olumlu
-        if not uygun or anahtar in active_once:
-            continue
-        yeni_active.add(anahtar)
-        detaylar = ["🟢 Para akışı pozitif ve devamlı"]
-        detaylar.append(f"Günlük değişim: {'+' if yuzde >= 0 else ''}%{yuzde:.2f}")
-        detaylar.extend(artislar)
-        if hacim_oran is not None:
-            detaylar.append(f"Hacim / önceki günler ort.: {hacim_oran:.2f}x" + (" 🟢" if hacim_destek else ""))
-        else:
-            detaylar.append("Hacim teyidi: veri yok")
-        detaylar.append(f"Güncel para girişi listesi: {tutar:.1f} M TL")
-        if kod in takip:
-            detaylar.append("⭐ TAKİP HİSSEN")
-        detaylar.append("Karar: ALIM ADAYI — fiyatı ve riski ayrıca kontrol et")
-        giris_detay[kod] = (tutar, ad(item), detaylar, kod in takip)
-
-    for kod, tutar in cikis_map.items():
-        item = cikis_itemleri[kod]
-        anahtar = "OUT:" + kod
-        if tutar < MIN_CIKIS_MN:
-            continue
-        # Cikis uyarisi da sadece yeni durum basladiginda verilir; 30/60 dk belirgin artis varsa da yeni alarm olabilir.
-        akis_artisi = False
-        artislar = []
-        for aralik, eski in ((30, onceki30), (60, onceki60)):
-            if eski is not None and eski.get("outflow", {}).get(kod) is not None:
-                artis = tutar - float(eski["outflow"][kod])
-                if artis >= MIN_DEGISIM_MN and alarm_izni(last_alert, f"{anahtar}:{aralik}", aralik, simdi):
-                    akis_artisi = True
-                    artislar.append(f"{aralik} dk çıkış artışı: +{artis:.1f} M TL")
-                    last_alert[f"{anahtar}:{aralik}"] = simdi.isoformat()
-        piy = piyasa(kod)
-        yuzde = piy.get("daily_pct") if piy else None
-        fiyat_zayif = yuzde is not None and yuzde < 0
-        if anahtar not in active_once and (fiyat_zayif or akis_artisi):
-            yeni_active.add(anahtar)
-            detaylar = ["🔴 Para çıkışı yüksek"]
-            if yuzde is not None:
-                detaylar.append(f"Günlük değişim: {'+' if yuzde >= 0 else ''}%{yuzde:.2f}")
-            else:
-                detaylar.append("Günlük değişim: veri yok")
-            detaylar.extend(artislar)
-            detaylar.append(f"Güncel para çıkışı listesi: {tutar:.1f} M TL")
-            if kod in takip:
-                detaylar.append("⭐ TAKİP HİSSEN")
-            detaylar.append("Karar: RİSK — yeni alımda temkinli ol")
-            cikis_detay[kod] = (tutar, ad(item), detaylar, kod in takip)
-
-    def bolum_yaz(baslik, kayitlar):
-        if not kayitlar:
-            return ""
-        sirali = sorted(kayitlar.items(), key=lambda kv: (not kv[1][3], -kv[1][0]))[:MAX_HISSE_BLOK]
-        satirlar = [baslik]
-        for kod, (_, hisse_adi, detaylar, takipte) in sirali:
-            yildiz = " ⭐" if takipte else ""
-            satirlar.append(f"\n{kod} - {hisse_adi}{yildiz}\n" + "\n".join(f"  • {d}" for d in detaylar))
-        if len(kayitlar) > MAX_HISSE_BLOK:
-            satirlar.append(f"\n… ve {len(kayitlar) - MAX_HISSE_BLOK} diğer alarm")
-        return "\n".join(satirlar)
-
-    bolumler = []
-    giris_bolum = bolum_yaz("🟢 PARA GİRİŞİ", giris_detay)
-    cikis_bolum = bolum_yaz("🔴 PARA ÇIKIŞI", cikis_detay)
-    if giris_bolum:
-        bolumler.append(giris_bolum)
-    if cikis_bolum:
-        bolumler.append(cikis_bolum)
-
-    print("Giris alarmi:", len(giris_detay))
-    print("Cikis alarmi:", len(cikis_detay))
-    if bolumler:
-        telegram_gonder("📊 BIST PARA AKIŞI\n\n" + "\n\n━━━━━━━━━━━━\n\n".join(bolumler))
-        print("Telegram mesaji gonderildi.")
-    else:
-        print("Yeni alarm yok; Telegram mesaji gonderilmedi.")
-
-    yeni_durum = {"history": history, "active": sorted(yeni_active), "last_alert": last_alert}
-    STATE_FILE.write_text(json.dumps(yeni_durum, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Durum dosyasi yazildi.")
-    print("ALARM KONTROLU TAMAMLANDI")
+    return None
 
 
-if __name__ == "__main__":
-    main()
+def sembol(item):
+    return str(item.get("sem") or item.get("symbol") or item.get("kod") or "").strip().upper()
+
+
+def ad(item):
+    return str(item.get("ad") or item.get("name") or sembol(item))
+
+
+def durum_oku():
+    try:
+        durum = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        durum.setdefault("history", [])
+        durum.setdefault("active", [])
+        durum.setdefault("last_alert", {})
+        return durum
+    except (OSError, ValueError):
+        return {"history": [], "active": [], "last_alert": {}}
+
+
+def yahoo_piyasa_verisi(kod):
+    """Yahoo Finance'tan gunluk fiyat degisimi ve yaklasik hacim teyidi."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval=1d&range=10d"
+    try:
+        r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        r.raise_for_status()
+        results = r.json().get("chart", {}).get("result") or []
+        if not results:
