@@ -1,3 +1,227 @@
+import os
+import json
+import requests
+from pathlib import Path
+from datetime import datetime, timezone
+from openpyxl import load_workbook
+
+URL = "https://borsakaynak.com/api/money-flow"
+STATE_FILE = Path("alarm_state.json")
+EXCEL_FILE = Path("BIST100_Takip_Hisseleri.xlsx")
+
+# Kaynaktaki tutar degerleri milyon TL olarak ele alinir.
+MIN_GIRIS_MN = 50.0
+MIN_CIKIS_MN = 50.0
+MIN_DEGISIM_MN = 20.0
+GUCLU_ORAN = 10.0
+
+# 30 dk hedefi icin 20-40 dk; 60 dk hedefi icin 45-75 dk onceki kayit aranir.
+PENCERELER = {30: (20, 40), 60: (45, 75)}
+GEcmis_DK = 180
+MAX_HISSE_BLOK = 5
+
+
+def takip_listesi_oku():
+    if not EXCEL_FILE.exists():
+        raise FileNotFoundError(f"Takip Excel dosyasi bulunamadi: {EXCEL_FILE}")
+    wb = load_workbook(EXCEL_FILE, read_only=True, data_only=True)
+    try:
+        if "HISSELERIM" not in wb.sheetnames:
+            raise ValueError("Excel icinde HISSELERIM sayfasi bulunamadi.")
+        ws = wb["HISSELERIM"]
+        hisseler = set()
+        for row in ws.iter_rows(min_col=1, max_col=1, values_only=True):
+            if row[0] is None:
+                continue
+            kod = str(row[0]).strip().upper().replace(".IS", "")
+            if kod and kod not in {"HISSE", "HİSSE", "HISSE KODU", "HİSSE KODU", "KOD"}:
+                hisseler.add(kod)
+        if not hisseler:
+            raise ValueError("Excel takip listesi bos.")
+        return hisseler
+    finally:
+        wb.close()
+
+
+def telegram_gonder(mesaj):
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        raise RuntimeError("Telegram Secrets eksik.")
+    r = requests.post(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        json={"chat_id": chat_id, "text": mesaj, "disable_web_page_preview": True},
+        timeout=25
+    )
+    r.raise_for_status()
+    if not r.json().get("ok"):
+        raise RuntimeError("Telegram mesaj gonderilemedi.")
+
+
+def miktar(item):
+    for alan in ("tutar", "amount", "value"):
+        try:
+            return float(item[alan])
+        except (KeyError, TypeError, ValueError):
+            continue
+    return None
+
+
+def sembol(item):
+    return str(item.get("sem") or item.get("symbol") or item.get("kod") or "").strip().upper()
+
+
+def ad(item):
+    return str(item.get("ad") or item.get("name") or sembol(item))
+
+
+def durum_oku():
+    try:
+        durum = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        durum.setdefault("history", [])
+        durum.setdefault("active", [])
+        durum.setdefault("last_alert", {})
+        return durum
+    except (OSError, ValueError):
+        return {"history": [], "active": [], "last_alert": {}}
+
+
+def yahoo_piyasa_verisi(kod):
+    """Yahoo Finance'tan gunluk fiyat degisimi ve yaklasik hacim teyidi."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval=1d&range=10d"
+    try:
+        r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        r.raise_for_status()
+        results = r.json().get("chart", {}).get("result") or []
+        if not results:
+            return None
+        result = results[0]
+        meta = result.get("meta", {})
+        fiyat = meta.get("regularMarketPrice")
+        onceki_kapanis = meta.get("chartPreviousClose") or meta.get("previousClose")
+        gunluk_yuzde = None
+        if fiyat is not None and onceki_kapanis:
+            gunluk_yuzde = (float(fiyat) / float(onceki_kapanis) - 1) * 100
+
+        quote = (result.get("indicators", {}).get("quote") or [{}])[0]
+        hacimler = [float(v) for v in (quote.get("volume") or []) if v is not None and float(v) > 0]
+        hacim_oran = None
+        # Son hacim devam eden seansa ait olabilir; onceki tamamlanmis gunlerin ortalamasi ile karsilastirilir.
+        if len(hacimler) >= 3:
+            onceki_hacimler = hacimler[:-1][-5:]
+            ort = sum(onceki_hacimler) / len(onceki_hacimler) if onceki_hacimler else 0
+            if ort > 0:
+                hacim_oran = hacimler[-1] / ort
+        return {"price": float(fiyat) if fiyat is not None else None,
+                "daily_pct": gunluk_yuzde, "volume_ratio": hacim_oran}
+    except Exception as e:
+        print(f"Yahoo piyasa verisi uyarisi {kod}: {e}")
+        return None
+
+
+def eski_snapshot(history, dakika, simdi):
+    alt, ust = PENCERELER[dakika]
+    adaylar = []
+    for kayit in history:
+        try:
+            ts = datetime.fromisoformat(kayit["time"]).timestamp()
+            yas_dk = (simdi.timestamp() - ts) / 60
+            if alt <= yas_dk <= ust:
+                adaylar.append((abs(yas_dk - dakika), kayit))
+        except (KeyError, ValueError, TypeError):
+            continue
+    if not adaylar:
+        return None
+    adaylar.sort(key=lambda x: x[0])
+    return adaylar[0][1]
+
+
+def alarm_izni(last_alert, anahtar, aralik, simdi):
+    onceki = last_alert.get(anahtar)
+    if not onceki:
+        return True
+    try:
+        gecen = (simdi - datetime.fromisoformat(onceki)).total_seconds() / 60
+        return gecen >= aralik
+    except (ValueError, TypeError):
+        return True
+
+
+def main():
+    print("BIST PARA AKISI ALARMI - DEVAMLILIK VE FIYAT TEYIDI")
+    simdi = datetime.now(timezone.utc)
+    takip = takip_listesi_oku()
+    print("Excel takip hisse sayisi:", len(takip))
+
+    r = requests.get(
+        URL,
+        headers={"User-Agent": "Mozilla/5.0", "Referer": "https://borsakaynak.com/"},
+        timeout=25
+    )
+    print("API HTTP:", r.status_code)
+    r.raise_for_status()
+    data = r.json()
+    if data.get("success") is not True:
+        raise RuntimeError("API basari bilgisi dogrulanamadi.")
+    
+if data.get("veriDurdu") is True:
+    print("UYARI: Kaynak verisi durmuş veya güncel değil.")
+    print("Bu çalıştırmada alarm gönderilmeyecek.")
+    raise SystemExit(0)
+
+    girisler = data.get("inflow")
+    cikislar = data.get("outflow")
+    if not isinstance(girisler, list) or not isinstance(cikislar, list):
+        raise RuntimeError("API giris/cikis listeleri bulunamadi.")
+
+    seans_acik = data.get("seansAcik") is True
+    print("Seans acik:", seans_acik)
+    print("Para girisi hissesi:", len(girisler))
+    print("Para cikisi hissesi:", len(cikislar))
+
+    durum = durum_oku()
+    history = durum.get("history", [])
+    active_once = set(durum.get("active", []))
+    last_alert = durum.get("last_alert", {})
+
+    giris_map, cikis_map, giris_itemleri, cikis_itemleri = {}, {}, {}, {}
+    for item in girisler:
+        kod, tutar = sembol(item), miktar(item)
+        if kod and tutar is not None:
+            giris_map[kod], giris_itemleri[kod] = tutar, item
+    for item in cikislar:
+        kod, tutar = sembol(item), miktar(item)
+        if kod and tutar is not None:
+            cikis_map[kod], cikis_itemleri[kod] = tutar, item
+
+    # Karsilastirma, mevcut snapshot history'ye eklenmeden once yapilir.
+    onceki30 = eski_snapshot(history, 30, simdi) if seans_acik else None
+    onceki60 = eski_snapshot(history, 60, simdi) if seans_acik else None
+    print("30 dk icin uygun eski kayit:", "var" if onceki30 else "yok")
+    print("60 dk icin uygun eski kayit:", "var" if onceki60 else "yok")
+
+    onceki_history = list(history)
+    history.append({"time": simdi.isoformat(), "inflow": giris_map, "outflow": cikis_map})
+    temiz_history = []
+    for h in history:
+        try:
+            yas = (simdi - datetime.fromisoformat(h["time"])).total_seconds()
+            if 0 <= yas <= GEcmis_DK * 60:
+                temiz_history.append(h)
+        except (KeyError, ValueError, TypeError):
+            continue
+    history = temiz_history
+
+    giris_detay, cikis_detay, yeni_active = {}, {}, set()
+    onceki_snapshot = onceki_history[-1] if onceki_history else None
+
+    # Ilk sinyal icin devamli para akisi ve pozitif fiyat teyidi aranir.
+    # Ayni olumlu durum surerken tekrar mesaj gonderilmez.
+    def onceki_akis_kontrol(kod, yon):
+        if len(onceki_history) < 2:
+            return False
+        oncekiler = onceki_history[-2:]
+        if len(oncekiler) < 2:
             return False
         alan = "inflow" if yon == "IN" else "outflow"
         degerler = []
