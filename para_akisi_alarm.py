@@ -167,7 +167,7 @@ def main():
 if data.get("veriDurdu") is True:
     print("UYARI: Kaynak verisi durmuş veya güncel değil.")
     print("Bu çalıştırmada alarm gönderilmeyecek.")
-    return
+    raise SystemExit(0)
 
 
     girisler = data.get("inflow")
