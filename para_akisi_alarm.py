@@ -169,7 +169,6 @@ if data.get("veriDurdu") is True:
     print("Bu çalıştırmada alarm gönderilmeyecek.")
     raise SystemExit(0)
 
-
     girisler = data.get("inflow")
     cikislar = data.get("outflow")
     if not isinstance(girisler, list) or not isinstance(cikislar, list):
