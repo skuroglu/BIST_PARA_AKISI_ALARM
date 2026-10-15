@@ -163,8 +163,12 @@ def main():
     data = r.json()
     if data.get("success") is not True:
         raise RuntimeError("API basari bilgisi dogrulanamadi.")
-    if data.get("veriDurdu") is True:
-        raise RuntimeError("Kaynak verisi durmus; islem durduruldu.")
+    
+if data.get("veriDurdu") is True:
+    print("UYARI: Kaynak verisi durmuş veya güncel değil.")
+    print("Bu çalıştırmada alarm gönderilmeyecek.")
+    return
+
 
     girisler = data.get("inflow")
     cikislar = data.get("outflow")
