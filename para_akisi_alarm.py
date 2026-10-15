@@ -86,7 +86,6 @@ def durum_oku():
         return {"history": [], "active": [], "last_alert": {}}
 
 
-
 def yahoo_piyasa_verisi(kod):
     """Yahoo Finance'tan gunluk fiyat degisimi ve yaklasik hacim teyidi."""
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval=1d&range=10d"
@@ -95,30 +94,3 @@ def yahoo_piyasa_verisi(kod):
         r.raise_for_status()
         results = r.json().get("chart", {}).get("result") or []
         if not results:
-            return None
-
-        result = results[0]
-        meta = result.get("meta", {})
-        fiyat = meta.get("regularMarketPrice")
-        onceki_kapanis = meta.get("chartPreviousClose") or meta.get("previousClose")
-        gunluk_yuzde = None
-        if fiyat is not None and onceki_kapanis:
-            gunluk_yuzde = (float(fiyat) / float(onceki_kapanis) - 1) * 100
-
-        quote = (result.get("indicators", {}).get("quote") or [{}])[0]
-        hacimler = [float(v) for v in (quote.get("volume") or []) if v is not None and float(v) > 0]
-        hacim_oran = None
-        if len(hacimler) >= 3:
-            onceki_hacimler = hacimler[:-1][-5:]
-            ort = sum(onceki_hacimler) / len(onceki_hacimler) if onceki_hacimler else 0
-            if ort > 0:
-                hacim_oran = hacimler[-1] / ort
-
-        return {
-            "price": float(fiyat) if fiyat is not None else None,
-            "daily_pct": gunluk_yuzde,
-            "volume_ratio": hacim_oran
-        }
-    except Exception as e:
-        print(f"Yahoo piyasa verisi uyarisi {kod}: {e}")
-        return None
