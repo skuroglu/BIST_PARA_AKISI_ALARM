@@ -261,11 +261,7 @@ def main():
         hacim_destek = hacim_oran is not None and hacim_oran >= 1.0
         # Bildirim icin akisin surekliligi/artisi ve pozitif gunluk fiyat teyidi birlikte aranir.
         uygun = (devam or akis_artisi) and fiyat_olumlu
-        if not uygun:
-            continue
-        if anahtar in active_once:
-            # Sinyal devam ediyorsa aktif tut; ayni durum icin tekrar mesaj gonderme.
-            yeni_active.add(anahtar)
+        if not uygun or anahtar in active_once:
             continue
         yeni_active.add(anahtar)
         detaylar = ["🟢 Para akışı pozitif ve devamlı"]
@@ -299,11 +295,7 @@ def main():
         piy = piyasa(kod)
         yuzde = piy.get("daily_pct") if piy else None
         fiyat_zayif = yuzde is not None and yuzde < 0
-        if fiyat_zayif or akis_artisi:
-            if anahtar in active_once:
-                # Sinyal devam ediyorsa aktif tut; ayni durum icin tekrar mesaj gonderme.
-                yeni_active.add(anahtar)
-                continue
+        if anahtar not in active_once and (fiyat_zayif or akis_artisi):
             yeni_active.add(anahtar)
             detaylar = ["🔴 Para çıkışı yüksek"]
             if yuzde is not None:
