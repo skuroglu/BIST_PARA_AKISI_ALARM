@@ -93,11 +93,57 @@
         "HEDEF": 3.75,
         "TURSG": 3.39
       }
+    },
+    {
+      "time": "2026-10-19T09:06:42.952834+00:00",
+      "inflow": {
+        "YKBNK": 21.79,
+        "TRALT": 11.34,
+        "KCHOL": 8.71,
+        "SAHOL": 5.19,
+        "ARMGD": 5.11,
+        "ULKER": 4.82,
+        "SASA": 4.15,
+        "KRDMD": 4.12,
+        "CWENE": 3.77,
+        "BEGYO": 3.76,
+        "MGROS": 3.25,
+        "ENJSA": 3.04,
+        "BORLS": 2.85,
+        "DUNYH": 2.76,
+        "LIDER": 2.61,
+        "ODAS": 2.57,
+        "KLRHO": 2.35,
+        "ENERY": 2.33,
+        "KTLEV": 2.31,
+        "YEOTK": 1.91
+      },
+      "outflow": {
+        "ASELS": 177.88,
+        "THYAO": 76.76,
+        "ASTOR": 40.24,
+        "AKBNK": 28.31,
+        "BIMAS": 22.86,
+        "PGSUS": 21.28,
+        "EKGYO": 14.29,
+        "FROTO": 12.31,
+        "BRSAN": 11.83,
+        "TKFEN": 11.37,
+        "SISE": 11.11,
+        "EREGL": 10.6,
+        "MAGEN": 7.37,
+        "ALKLC": 6.29,
+        "ODINE": 6.21,
+        "EUPWR": 5.16,
+        "ISCTR": 4.91,
+        "TURSG": 4.87,
+        "TTKOM": 4.35,
+        "DMRGD": 3.98
+      }
     }
   ],
   "active": [
-    "OUT:ASELS",
-    "OUT:ASTOR"
+    "OUT:THYAO"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-15T12:27:21.417309+00:00",
