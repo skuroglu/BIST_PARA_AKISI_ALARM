@@ -187,10 +187,57 @@
         "ALKLC": 6.91,
         "VAKBN": 6.75
       }
+    },
+    {
+      "time": "2026-10-19T10:18:40.862387+00:00",
+      "inflow": {
+        "KCHOL": 31.0,
+        "TRALT": 22.22,
+        "YKBNK": 18.05,
+        "SAHOL": 14.57,
+        "ENJSA": 6.07,
+        "KTLEV": 5.93,
+        "ODINE": 5.53,
+        "ARMGD": 5.45,
+        "ULKER": 5.1,
+        "KRDMD": 3.76,
+        "BEGYO": 3.75,
+        "CWENE": 3.07,
+        "TUKAS": 3.04,
+        "DUNYH": 2.9,
+        "BORLS": 2.87,
+        "MGROS": 2.61,
+        "PEKGY": 2.58,
+        "YEOTK": 2.36,
+        "AHGAZ": 2.24,
+        "HALKB": 2.17
+      },
+      "outflow": {
+        "ASELS": 147.53,
+        "THYAO": 79.7,
+        "BIMAS": 41.79,
+        "TKFEN": 20.22,
+        "PGSUS": 17.39,
+        "EKGYO": 16.3,
+        "EREGL": 16.26,
+        "ISCTR": 16.18,
+        "AKBNK": 14.99,
+        "FROTO": 14.66,
+        "SISE": 13.01,
+        "TUPRS": 12.16,
+        "TURSG": 11.65,
+        "BRSAN": 11.44,
+        "TOASO": 10.31,
+        "SASA": 7.7,
+        "MAGEN": 7.55,
+        "ASTOR": 7.44,
+        "ALKLC": 5.87,
+        "CCOLA": 5.18
+      }
     }
   ],
   "active": [
-    "OUT:ASELS"
+    "OUT:THYAO"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-15T12:27:21.417309+00:00",
