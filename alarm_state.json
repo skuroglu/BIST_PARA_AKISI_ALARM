@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-10-20T11:58:36.553423+00:00",
-      "inflow": {
-        "ASELS": 99.96,
-        "ASTOR": 73.17,
-        "BIMAS": 63.48,
-        "MGROS": 42.5,
-        "BRSAN": 28.64,
-        "EREGL": 26.77,
-        "THYAO": 22.71,
-        "SAHOL": 21.07,
-        "TRALT": 19.72,
-        "SASA": 16.79,
-        "TAVHL": 11.63,
-        "ENJSA": 9.36,
-        "TKFEN": 8.95,
-        "KRDMD": 8.58,
-        "ENKAI": 7.49,
-        "TRMET": 6.75,
-        "FROTO": 6.58,
-        "PETKM": 6.03,
-        "GUBRF": 5.57,
-        "HALKB": 5.34
-      },
-      "outflow": {
-        "AKBNK": 122.69,
-        "YKBNK": 55.49,
-        "ISCTR": 39.81,
-        "GARAN": 30.69,
-        "KCHOL": 30.22,
-        "KTLEV": 26.55,
-        "HEDEF": 20.8,
-        "TCELL": 18.93,
-        "VAKBN": 17.32,
-        "ARDYZ": 12.64,
-        "TUPRS": 10.11,
-        "PEKGY": 9.54,
-        "EUPWR": 5.92,
-        "INFO": 5.89,
-        "HRKET": 5.61,
-        "ORGE": 5.42,
-        "GSRAY": 5.39,
-        "LMKDC": 4.16,
-        "GEREL": 3.94,
-        "PGSUS": 3.9
-      }
-    },
-    {
       "time": "2026-10-20T12:36:57.814057+00:00",
       "inflow": {
         "ASELS": 84.26,
@@ -234,11 +187,56 @@
         "BTCIM": 5.26,
         "ANELE": 4.73
       }
+    },
+    {
+      "time": "2026-10-20T15:13:12.275168+00:00",
+      "inflow": {
+        "ASELS": 206.04,
+        "MGROS": 47.44,
+        "EREGL": 46.51,
+        "BIMAS": 37.82,
+        "EKGYO": 37.74,
+        "TRALT": 36.28,
+        "TUPRS": 26.48,
+        "SAHOL": 25.89,
+        "ASTOR": 25.73,
+        "BRSAN": 23.71,
+        "GUBRF": 22.38,
+        "TAVHL": 20.52,
+        "HALKB": 18.94,
+        "TKFEN": 14.89,
+        "ENJSA": 14.61,
+        "SISE": 13.29,
+        "FROTO": 12.84,
+        "KRDMD": 10.4,
+        "ENKAI": 8.22,
+        "BJKAS": 7.58
+      },
+      "outflow": {
+        "AKBNK": 127.6,
+        "YKBNK": 58.96,
+        "KTLEV": 37.61,
+        "ISCTR": 22.36,
+        "ARDYZ": 20.83,
+        "HEDEF": 20.82,
+        "THYAO": 13.24,
+        "SELEC": 12.38,
+        "PEKGY": 9.95,
+        "RGYAS": 8.42,
+        "KUYAS": 8.34,
+        "MAGEN": 7.08,
+        "SASA": 6.75,
+        "BTCIM": 6.44,
+        "LMKDC": 6.38,
+        "TCELL": 5.74,
+        "INFO": 5.16,
+        "ANELE": 4.87,
+        "PETKM": 4.48,
+        "SOKM": 4.41
+      }
     }
   ],
-  "active": [
-    "OUT:AKBNK"
-  ],
+  "active": [],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-19T11:22:46.254661+00:00",
     "OUT:ASELS:30": "2026-10-19T11:22:46.254661+00:00",
