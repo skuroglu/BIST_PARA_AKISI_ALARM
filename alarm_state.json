@@ -93,12 +93,58 @@
         "EUPWR": 5.94,
         "GARAN": 5.75
       }
+    },
+    {
+      "time": "2026-10-21T08:57:08.092959+00:00",
+      "inflow": {
+        "ASELS": 60.79,
+        "ARDYZ": 5.27,
+        "HALKB": 4.66,
+        "PETKM": 2.26,
+        "CVKMD": 2.09,
+        "ISCTR": 1.65,
+        "KLRHO": 1.6,
+        "ENKAI": 1.54,
+        "PEKGY": 1.5,
+        "SELEC": 1.43,
+        "ODINE": 1.35,
+        "CCOLA": 1.3,
+        "MAGEN": 1.22,
+        "ARMGD": 0.98,
+        "GUNDG": 0.95,
+        "AKFYE": 0.86,
+        "DUNYH": 0.74,
+        "HOROZ": 0.72,
+        "ULUFA": 0.72,
+        "GARFA": 0.7
+      },
+      "outflow": {
+        "KCHOL": 86.94,
+        "THYAO": 71.52,
+        "AKBNK": 54.48,
+        "TUPRS": 50.29,
+        "TRALT": 37.93,
+        "ASTOR": 30.72,
+        "EREGL": 25.97,
+        "EKGYO": 19.73,
+        "TTKOM": 16.21,
+        "SAHOL": 16.01,
+        "YKBNK": 15.78,
+        "TKFEN": 11.43,
+        "BIMAS": 11.15,
+        "GARAN": 10.92,
+        "GRTHO": 10.09,
+        "EUPWR": 9.29,
+        "TURSG": 8.81,
+        "BETAE": 8.52,
+        "SISE": 8.34,
+        "CWENE": 7.22
+      }
     }
   ],
   "active": [
-    "OUT:AKBNK",
-    "OUT:KCHOL",
-    "OUT:THYAO"
+    "IN:ASELS",
+    "OUT:TUPRS"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-19T11:22:46.254661+00:00",
