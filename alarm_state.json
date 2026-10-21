@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-10-21T07:36:55.380912+00:00",
-      "inflow": {
-        "ASELS": 67.89,
-        "ARDYZ": 7.8,
-        "MAGEN": 4.94,
-        "HALKB": 4.36,
-        "ALKLC": 3.02,
-        "PETKM": 1.98,
-        "LIDFA": 1.81,
-        "CVKMD": 1.06,
-        "ARMGD": 0.99,
-        "EFOR": 0.97,
-        "ENERY": 0.91,
-        "SELEC": 0.83,
-        "GARFA": 0.8,
-        "ENKAI": 0.66,
-        "GUNDG": 0.61,
-        "HEDEF": 0.58,
-        "RYGYO": 0.55,
-        "VAKBN": 0.52,
-        "ULUFA": 0.48,
-        "BORLS": 0.46
-      },
-      "outflow": {
-        "TUPRS": 55.32,
-        "AKBNK": 43.81,
-        "KCHOL": 39.31,
-        "THYAO": 37.78,
-        "YKBNK": 24.42,
-        "ASTOR": 16.02,
-        "EREGL": 14.87,
-        "EKGYO": 11.38,
-        "TRALT": 9.88,
-        "SASA": 8.34,
-        "GRTHO": 8.2,
-        "KRDMD": 6.99,
-        "TKFEN": 6.43,
-        "SISE": 6.15,
-        "SARAE": 5.79,
-        "BIGEN": 4.72,
-        "AEFES": 4.44,
-        "ORZAX": 4.34,
-        "TURSG": 4.01,
-        "EUPWR": 3.18
-      }
-    },
-    {
       "time": "2026-10-21T08:16:27.447084+00:00",
       "inflow": {
         "ASELS": 54.19,
@@ -234,11 +187,60 @@
         "BIMAS": 9.69,
         "AEFES": 8.63
       }
+    },
+    {
+      "time": "2026-10-21T10:39:21.975467+00:00",
+      "inflow": {
+        "ASELS": 101.99,
+        "ISCTR": 15.55,
+        "KTLEV": 7.03,
+        "YKBNK": 5.68,
+        "HALKB": 4.57,
+        "ARDYZ": 3.68,
+        "CVKMD": 2.99,
+        "ODINE": 2.98,
+        "AKFYE": 2.5,
+        "PEKGY": 2.02,
+        "TAVHL": 1.85,
+        "CCOLA": 1.83,
+        "PETKM": 1.72,
+        "PGSUS": 1.57,
+        "SELEC": 1.54,
+        "MAGEN": 1.39,
+        "SASA": 1.32,
+        "ULUFA": 1.21,
+        "GUNDG": 1.12,
+        "GARFA": 1.01
+      },
+      "outflow": {
+        "KCHOL": 78.58,
+        "TRALT": 72.72,
+        "EREGL": 55.14,
+        "TUPRS": 54.14,
+        "AKBNK": 53.53,
+        "THYAO": 41.01,
+        "ASTOR": 30.41,
+        "TTKOM": 23.95,
+        "TCELL": 18.06,
+        "EKGYO": 17.97,
+        "EUPWR": 16.69,
+        "TURSG": 15.75,
+        "BETAE": 14.29,
+        "BIMAS": 14.0,
+        "TKFEN": 13.66,
+        "SAHOL": 13.51,
+        "SISE": 11.47,
+        "AEFES": 10.33,
+        "KRDMD": 10.1,
+        "GRTHO": 8.93
+      }
     }
   ],
   "active": [
-    "IN:ASELS",
-    "OUT:TRALT"
+    "OUT:AKBNK",
+    "OUT:EREGL",
+    "OUT:KCHOL",
+    "OUT:TUPRS"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-19T11:22:46.254661+00:00",
