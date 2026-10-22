@@ -46,6 +46,53 @@
         "TAVHL": 2.62,
         "TOASO": 2.56
       }
+    },
+    {
+      "time": "2026-10-22T08:20:21.190290+00:00",
+      "inflow": {
+        "MIATK": 6.33,
+        "TCELL": 5.78,
+        "SASA": 5.0,
+        "AEFES": 2.45,
+        "CWENE": 1.78,
+        "EUPWR": 1.57,
+        "BETAE": 1.48,
+        "KARCL": 1.23,
+        "KUYAS": 1.04,
+        "CANTE": 0.93,
+        "PEKGY": 0.92,
+        "CRFSA": 0.82,
+        "SELEC": 0.77,
+        "SARAE": 0.72,
+        "ONCSM": 0.71,
+        "BORLS": 0.64,
+        "HRKET": 0.52,
+        "MGROS": 0.51,
+        "SVGYO": 0.49,
+        "UNLU": 0.48
+      },
+      "outflow": {
+        "YKBNK": 45.0,
+        "TRALT": 43.39,
+        "KCHOL": 40.46,
+        "THYAO": 28.78,
+        "TUPRS": 23.71,
+        "BIMAS": 23.68,
+        "ASTOR": 19.21,
+        "GARAN": 17.73,
+        "ISCTR": 17.55,
+        "EREGL": 14.69,
+        "AKBNK": 14.62,
+        "ODINE": 10.21,
+        "TAVHL": 8.69,
+        "KTLEV": 8.3,
+        "EKGYO": 5.84,
+        "PETKM": 5.84,
+        "GLRMK": 5.29,
+        "AKSEN": 4.48,
+        "SISE": 4.01,
+        "TTKOM": 3.84
+      }
     }
   ],
   "active": [],
