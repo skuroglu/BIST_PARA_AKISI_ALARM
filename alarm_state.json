@@ -140,10 +140,57 @@
         "VAKBN": 6.03,
         "TKFEN": 5.98
       }
+    },
+    {
+      "time": "2026-10-22T09:36:33.399049+00:00",
+      "inflow": {
+        "ASELS": 12.08,
+        "MIATK": 7.17,
+        "SELEC": 5.56,
+        "PGSUS": 4.89,
+        "FROTO": 4.65,
+        "EKGYO": 4.42,
+        "TCELL": 2.88,
+        "CWENE": 2.87,
+        "SASA": 2.43,
+        "BETAE": 1.91,
+        "ISCTR": 1.47,
+        "EFOR": 1.33,
+        "AEFES": 1.31,
+        "HRKET": 1.3,
+        "PASEU": 1.05,
+        "KUYAS": 1.02,
+        "METEN": 1.02,
+        "ALTNY": 1.01,
+        "ULKER": 1.01,
+        "CRFSA": 0.96
+      },
+      "outflow": {
+        "TRALT": 56.85,
+        "KCHOL": 44.67,
+        "AKBNK": 41.78,
+        "TUPRS": 38.53,
+        "YKBNK": 27.35,
+        "THYAO": 25.82,
+        "KTLEV": 20.3,
+        "ASTOR": 17.41,
+        "BIMAS": 17.22,
+        "GARAN": 14.17,
+        "EREGL": 13.13,
+        "TAVHL": 11.26,
+        "TTKOM": 10.29,
+        "ODINE": 7.69,
+        "VAKBN": 7.59,
+        "TRMET": 7.33,
+        "TKFEN": 6.71,
+        "PETKM": 6.2,
+        "ENKAI": 5.23,
+        "SISE": 4.87
+      }
     }
   ],
   "active": [
-    "OUT:THYAO"
+    "OUT:TRALT"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-21T14:58:02.373347+00:00",
