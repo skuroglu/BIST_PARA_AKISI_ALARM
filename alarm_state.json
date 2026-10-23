@@ -234,9 +234,59 @@
         "DOHOL": 2.05,
         "TSKB": 1.94
       }
+    },
+    {
+      "time": "2026-10-23T10:32:41.947186+00:00",
+      "inflow": {
+        "KCHOL": 34.61,
+        "YKBNK": 29.13,
+        "TUPRS": 28.22,
+        "BIMAS": 20.63,
+        "SASA": 19.62,
+        "KRDMD": 17.09,
+        "ASTOR": 16.42,
+        "TRALT": 15.76,
+        "SELEC": 9.42,
+        "ENKAI": 8.2,
+        "MIATK": 7.62,
+        "KTLEV": 6.93,
+        "ODINE": 6.23,
+        "TURSG": 5.59,
+        "SISE": 5.53,
+        "EKGYO": 5.45,
+        "BTCIM": 4.19,
+        "PETKM": 2.95,
+        "GRTHO": 2.82,
+        "BETAE": 2.63
+      },
+      "outflow": {
+        "ASELS": 182.51,
+        "EREGL": 112.75,
+        "ISCTR": 30.03,
+        "AKSEN": 20.28,
+        "TCELL": 9.98,
+        "PGSUS": 6.98,
+        "GUBRF": 6.16,
+        "TTKOM": 6.04,
+        "AKBNK": 5.93,
+        "THYAO": 5.06,
+        "SAHOL": 4.35,
+        "EFOR": 3.93,
+        "YEOTK": 3.54,
+        "DOHOL": 2.62,
+        "ALARK": 2.26,
+        "VAKBN": 2.02,
+        "PASEU": 1.81,
+        "GLRMK": 1.74,
+        "KORDS": 1.62,
+        "ICUGS": 1.57
+      }
     }
   ],
-  "active": [],
+  "active": [
+    "OUT:ASELS",
+    "OUT:EREGL"
+  ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-22T14:37:05.006780+00:00",
     "OUT:ASELS:30": "2026-10-23T10:01:02.165616+00:00",
