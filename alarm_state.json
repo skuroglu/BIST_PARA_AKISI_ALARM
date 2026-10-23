@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-10-23T07:36:41.784550+00:00",
-      "inflow": {
-        "AKBNK": 43.15,
-        "YKBNK": 20.52,
-        "KCHOL": 20.06,
-        "SASA": 13.19,
-        "TUPRS": 10.91,
-        "THYAO": 8.12,
-        "SELEC": 7.43,
-        "TRALT": 7.09,
-        "ASTOR": 5.25,
-        "BIMAS": 3.9,
-        "MGROS": 3.78,
-        "KTLEV": 3.3,
-        "TURSG": 3.23,
-        "TRMET": 3.02,
-        "AEFES": 2.87,
-        "TAVHL": 2.56,
-        "GRTHO": 2.21,
-        "MIATK": 2.2,
-        "SISE": 2.06,
-        "BULGS": 1.7
-      },
-      "outflow": {
-        "ASELS": 121.79,
-        "EREGL": 43.66,
-        "ISCTR": 22.63,
-        "TCELL": 4.39,
-        "GUBRF": 4.2,
-        "SAHOL": 2.9,
-        "VAKBN": 2.67,
-        "GEREL": 2.39,
-        "EKGYO": 1.86,
-        "KRDMD": 1.79,
-        "ICUGS": 1.71,
-        "INFO": 1.66,
-        "AKFYE": 1.41,
-        "ULKER": 1.3,
-        "EBEBK": 1.2,
-        "TUKAS": 1.2,
-        "CRFSA": 1.15,
-        "METRO": 0.93,
-        "KCAER": 0.72,
-        "PETKM": 0.68
-      }
-    },
-    {
       "time": "2026-10-23T08:15:17.584163+00:00",
       "inflow": {
         "SASA": 18.01,
@@ -281,12 +234,56 @@
         "KORDS": 1.62,
         "ICUGS": 1.57
       }
+    },
+    {
+      "time": "2026-10-23T11:06:26.096117+00:00",
+      "inflow": {
+        "KCHOL": 35.02,
+        "TUPRS": 34.59,
+        "YKBNK": 28.51,
+        "AKBNK": 24.68,
+        "TRALT": 23.1,
+        "BIMAS": 19.55,
+        "ASTOR": 18.27,
+        "SASA": 18.19,
+        "KRDMD": 16.31,
+        "SELEC": 10.68,
+        "MIATK": 9.12,
+        "ENKAI": 7.27,
+        "ODINE": 6.85,
+        "KTLEV": 6.6,
+        "SISE": 6.17,
+        "TURSG": 4.82,
+        "TAVHL": 3.35,
+        "TCKRC": 3.16,
+        "BETAE": 3.12,
+        "BTCIM": 3.01
+      },
+      "outflow": {
+        "ASELS": 134.23,
+        "EREGL": 126.78,
+        "ISCTR": 26.21,
+        "AKSEN": 22.41,
+        "TCELL": 20.68,
+        "SAHOL": 9.58,
+        "EUPWR": 7.7,
+        "PGSUS": 6.92,
+        "GUBRF": 6.23,
+        "YEOTK": 5.5,
+        "THYAO": 4.83,
+        "EFOR": 3.87,
+        "GARAN": 3.72,
+        "EKGYO": 3.4,
+        "DOHOL": 3.39,
+        "PASEU": 3.23,
+        "TTKOM": 2.9,
+        "BRSAN": 2.87,
+        "ICUGS": 2.2,
+        "ALARK": 1.9
+      }
     }
   ],
-  "active": [
-    "OUT:ASELS",
-    "OUT:EREGL"
-  ],
+  "active": [],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-22T14:37:05.006780+00:00",
     "OUT:ASELS:30": "2026-10-23T10:01:02.165616+00:00",
