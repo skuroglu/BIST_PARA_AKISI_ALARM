@@ -46,11 +46,57 @@
         "VAKBN": 3.52,
         "MPARK": 3.51
       }
+    },
+    {
+      "time": "2026-10-26T08:28:52.654532+00:00",
+      "inflow": {
+        "ASTOR": 13.95,
+        "EUPWR": 12.77,
+        "SELEC": 8.8,
+        "CVKMD": 5.28,
+        "ANELE": 3.2,
+        "SAHOL": 2.68,
+        "SARAE": 2.07,
+        "HALKB": 1.86,
+        "TSKB": 1.77,
+        "HRKET": 1.63,
+        "MCARD": 1.44,
+        "AYGAZ": 1.35,
+        "ODINE": 1.35,
+        "MAGEN": 1.25,
+        "YEOTK": 1.18,
+        "TRMET": 0.96,
+        "ALKLC": 0.95,
+        "BALSU": 0.92,
+        "ISKPL": 0.9,
+        "AKFYE": 0.77
+      },
+      "outflow": {
+        "THYAO": 57.09,
+        "ISCTR": 51.23,
+        "SASA": 28.89,
+        "YKBNK": 24.59,
+        "AKBNK": 13.3,
+        "KCHOL": 13.2,
+        "EREGL": 12.85,
+        "BRSAN": 11.23,
+        "ASELS": 10.89,
+        "TKFEN": 9.5,
+        "HEDEF": 8.22,
+        "INFO": 7.86,
+        "MIATK": 7.58,
+        "AEFES": 7.47,
+        "MGROS": 7.35,
+        "KTLEV": 6.53,
+        "VAKBN": 5.93,
+        "TOASO": 5.54,
+        "SISE": 4.85,
+        "TMPOL": 4.47
+      }
     }
   ],
   "active": [
-    "OUT:ASELS",
-    "OUT:ISCTR"
+    "OUT:THYAO"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-22T14:37:05.006780+00:00",
