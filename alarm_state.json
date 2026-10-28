@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-10-28T07:48:45.959237+00:00",
-      "inflow": {
-        "ASTOR": 276.76,
-        "ASELS": 79.45,
-        "KCHOL": 19.31,
-        "SASA": 7.28,
-        "TCKRC": 5.93,
-        "SISE": 4.34,
-        "MGROS": 3.19,
-        "KRDMD": 2.53,
-        "ENKAI": 2.19,
-        "TKFEN": 2.02,
-        "TCELL": 1.94,
-        "ESCOM": 1.84,
-        "CWENE": 1.24,
-        "BETAE": 1.17,
-        "SELEC": 1.01,
-        "PEKGY": 0.97,
-        "ODINE": 0.94,
-        "EMPAE": 0.93,
-        "BRSAN": 0.85,
-        "PETKM": 0.84
-      },
-      "outflow": {
-        "SAHOL": 66.19,
-        "AKBNK": 50.62,
-        "THYAO": 16.09,
-        "TUPRS": 16.04,
-        "ISCTR": 15.1,
-        "BIMAS": 14.41,
-        "TURSG": 10.81,
-        "YKBNK": 10.53,
-        "TAVHL": 6.42,
-        "TRALT": 3.21,
-        "ECILC": 2.87,
-        "CRFSA": 1.85,
-        "KARTN": 1.84,
-        "KTLEV": 1.77,
-        "ENERY": 1.73,
-        "TOASO": 1.6,
-        "ISFIN": 1.48,
-        "AEFES": 1.29,
-        "GRTHO": 1.29,
-        "MARMR": 1.19
-      }
-    },
-    {
       "time": "2026-10-28T08:33:41.792831+00:00",
       "inflow": {
         "ASTOR": 365.29,
@@ -187,10 +140,59 @@
         "VAKBN": 1.62,
         "BALSU": 1.31
       }
+    },
+    {
+      "time": "2026-10-28T11:00:08.431477+00:00",
+      "inflow": {
+        "ASTOR": 286.64,
+        "ASELS": 187.77,
+        "TRALT": 26.4,
+        "EKGYO": 20.15,
+        "BRSAN": 13.88,
+        "MGROS": 13.18,
+        "TCKRC": 10.66,
+        "ENKAI": 9.83,
+        "KCHOL": 8.48,
+        "BIMAS": 7.63,
+        "AKSEN": 7.32,
+        "SISE": 6.37,
+        "TKFEN": 4.6,
+        "PETKM": 4.34,
+        "EUPWR": 4.27,
+        "SASA": 4.12,
+        "TRMET": 4.02,
+        "KRDMD": 3.72,
+        "KTLEV": 3.58,
+        "TTKOM": 2.79
+      },
+      "outflow": {
+        "SAHOL": 135.99,
+        "AKBNK": 76.13,
+        "YKBNK": 62.63,
+        "TUPRS": 23.31,
+        "THYAO": 22.33,
+        "AGHOL": 21.0,
+        "TAVHL": 19.29,
+        "ISCTR": 18.18,
+        "TURSG": 8.3,
+        "INFO": 3.23,
+        "TMPOL": 3.03,
+        "MARMR": 2.62,
+        "AKSA": 2.46,
+        "AEFES": 2.45,
+        "CRFSA": 2.44,
+        "KARSN": 2.35,
+        "NETCD": 2.03,
+        "LIDER": 1.7,
+        "VAKBN": 1.62,
+        "BALSU": 1.31
+      }
     }
   ],
   "active": [
-    "OUT:YKBNK"
+    "IN:ASELS",
+    "OUT:AKBNK",
+    "OUT:SAHOL"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-27T12:16:56.231662+00:00",
