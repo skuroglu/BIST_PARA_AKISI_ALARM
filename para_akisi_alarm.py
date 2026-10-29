@@ -2,7 +2,8 @@ import os
 import json
 import requests
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, time
+from zoneinfo import ZoneInfo
 from openpyxl import load_workbook
 
 URL = "https://borsakaynak.com/api/money-flow"
@@ -19,6 +20,33 @@ GUCLU_ORAN = 10.0
 PENCERELER = {30: (20, 40), 60: (45, 75)}
 GEcmis_DK = 180
 MAX_HISSE_BLOK = 5
+
+# Borsa Istanbul 2026 resmi tatilleri (Pay Piyasasi).
+# Yil degistikce bu takvim guncellenmelidir.
+BIST_TATIL_GUNLERI = {
+    "2026-01-01",
+    "2026-03-19", "2026-03-20", "2026-03-21", "2026-03-22",
+    "2026-04-23", "2026-05-01", "2026-05-19",
+    "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-30",
+    "2026-07-15", "2026-08-30", "2026-10-29",
+}
+# Yari gun seanslari: normalde 13:00'te biter.
+BIST_YARIM_GUNLERI = {"2026-03-19", "2026-05-26", "2026-10-28"}
+TURKIYE = ZoneInfo("Europe/Istanbul")
+
+
+def seans_kontrolu(simdi_utc):
+    """Piyasa kapaliysa API'ye gitmeden alarmi sonlandirir."""
+    yerel = simdi_utc.astimezone(TURKIYE)
+    tarih = yerel.date().isoformat()
+    if yerel.weekday() >= 5:
+        return False, f"Hafta sonu ({yerel:%d.%m.%Y}); alarm calistirilmadi."
+    if tarih in BIST_TATIL_GUNLERI:
+        return False, f"BIST resmi tatil ({yerel:%d.%m.%Y}); alarm calistirilmadi."
+    kapanis = time(13, 0) if tarih in BIST_YARIM_GUNLERI else time(18, 0)
+    if yerel.time().replace(tzinfo=None) < time(10, 0) or yerel.time().replace(tzinfo=None) >= kapanis:
+        return False, f"Seans saati disi ({yerel:%d.%m.%Y %H:%M}); alarm calistirilmadi."
+    return True, f"Seans kontrolu uygun ({yerel:%d.%m.%Y %H:%M})."
 
 
 def takip_listesi_oku():
@@ -150,6 +178,11 @@ def alarm_izni(last_alert, anahtar, aralik, simdi):
 def main():
     print("BIST PARA AKISI ALARMI - DEVAMLILIK VE FIYAT TEYIDI")
     simdi = datetime.now(timezone.utc)
+    calis, neden = seans_kontrolu(simdi)
+    print(neden)
+    if not calis:
+        print("Telegram mesaji gonderilmedi; API ve eski veriler kontrol edilmedi.")
+        return
     takip = takip_listesi_oku()
     print("Excel takip hisse sayisi:", len(takip))
 
@@ -173,6 +206,9 @@ def main():
 
     seans_acik = data.get("seansAcik") is True
     print("Seans acik:", seans_acik)
+    if not seans_acik:
+        print("API seansi kapali bildiriyor; eski verilerle alarm uretilmedi.")
+        return
     print("Para girisi hissesi:", len(girisler))
     print("Para cikisi hissesi:", len(cikislar))
 
