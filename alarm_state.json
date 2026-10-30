@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-10-30T08:39:07.000880+00:00",
-      "inflow": {
-        "YKBNK": 48.09,
-        "DOAS": 18.06,
-        "ENKAI": 5.55,
-        "BRSAN": 5.09,
-        "ODINE": 4.99,
-        "SASA": 4.04,
-        "KCHOL": 3.55,
-        "HALKB": 3.48,
-        "TAVHL": 3.32,
-        "TSKB": 2.97,
-        "GMTAS": 2.6,
-        "ENERY": 2.11,
-        "PASEU": 1.97,
-        "RYSAS": 1.88,
-        "AKSEN": 1.85,
-        "DOCO": 1.84,
-        "ALARK": 1.54,
-        "TRMET": 1.49,
-        "ARMGD": 1.2,
-        "HEKTS": 1.05
-      },
-      "outflow": {
-        "ASELS": 208.23,
-        "THYAO": 58.86,
-        "BIMAS": 53.62,
-        "TRALT": 23.41,
-        "TUPRS": 21.45,
-        "EREGL": 17.59,
-        "EKGYO": 14.95,
-        "AKBNK": 14.5,
-        "ASTOR": 12.71,
-        "ISCTR": 8.36,
-        "GUBRF": 7.3,
-        "KTLEV": 6.53,
-        "TURSG": 5.33,
-        "VAKBN": 5.05,
-        "EUPWR": 5.03,
-        "FROTO": 4.7,
-        "TCKRC": 4.7,
-        "ALBRK": 4.4,
-        "SISE": 4.12,
-        "HEDEF": 4.03
-      }
-    },
-    {
       "time": "2026-10-30T09:30:40.350116+00:00",
       "inflow": {
         "YKBNK": 48.34,
@@ -187,10 +140,58 @@
         "GUBRF": 7.04,
         "PGSUS": 7.04
       }
+    },
+    {
+      "time": "2026-10-30T11:44:54.837538+00:00",
+      "inflow": {
+        "YKBNK": 59.38,
+        "DOAS": 17.82,
+        "ENKAI": 7.22,
+        "SASA": 5.62,
+        "ALARK": 5.31,
+        "TAVHL": 4.41,
+        "BRSAN": 4.16,
+        "PASEU": 3.95,
+        "DOCO": 2.77,
+        "RYSAS": 2.56,
+        "TSKB": 2.48,
+        "SOKM": 2.36,
+        "BTCIM": 2.01,
+        "GLRMK": 2.01,
+        "ODINE": 1.98,
+        "TKFEN": 1.91,
+        "ENERY": 1.78,
+        "VAKFN": 1.76,
+        "MAVI": 1.33,
+        "GMTAS": 1.32
+      },
+      "outflow": {
+        "ASELS": 133.13,
+        "THYAO": 128.78,
+        "BIMAS": 73.28,
+        "TUPRS": 36.24,
+        "ASTOR": 33.44,
+        "ISCTR": 28.27,
+        "TOASO": 20.8,
+        "EKGYO": 18.29,
+        "PETKM": 16.59,
+        "TRALT": 16.55,
+        "TURSG": 14.99,
+        "EREGL": 14.65,
+        "KCHOL": 12.9,
+        "SISE": 12.32,
+        "SAHOL": 11.64,
+        "FROTO": 10.62,
+        "AKBNK": 9.99,
+        "PGSUS": 8.33,
+        "VAKBN": 7.86,
+        "GUBRF": 7.16
+      }
     }
   ],
   "active": [
-    "OUT:TUPRS"
+    "OUT:BIMAS",
+    "OUT:THYAO"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-27T12:16:56.231662+00:00",
