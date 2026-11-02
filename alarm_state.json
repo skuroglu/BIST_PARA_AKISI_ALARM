@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-02T11:24:24.629101+00:00",
-      "inflow": {
-        "THYAO": 203.75,
-        "YKBNK": 75.57,
-        "ISCTR": 60.84,
-        "BIMAS": 58.62,
-        "TRALT": 39.89,
-        "PGSUS": 36.12,
-        "EKGYO": 30.0,
-        "SASA": 23.38,
-        "SAHOL": 22.42,
-        "SISE": 19.34,
-        "GARAN": 17.98,
-        "MGROS": 16.32,
-        "GUBRF": 15.19,
-        "ENKAI": 13.54,
-        "TOASO": 9.7,
-        "AKBNK": 8.03,
-        "TURSG": 7.34,
-        "PETKM": 6.62,
-        "TCELL": 6.55,
-        "KRDMD": 6.36
-      },
-      "outflow": {
-        "ASELS": 184.47,
-        "ASTOR": 67.21,
-        "KCHOL": 38.59,
-        "KTLEV": 20.21,
-        "EREGL": 17.43,
-        "DOAS": 12.47,
-        "BRSAN": 10.99,
-        "CVKMD": 7.66,
-        "ENERY": 6.76,
-        "BETAE": 6.59,
-        "EUPWR": 5.64,
-        "AKSEN": 4.24,
-        "CRFSA": 3.31,
-        "MIATK": 3.17,
-        "AKSA": 2.82,
-        "BESTE": 2.48,
-        "AKFYE": 2.36,
-        "GENIL": 2.13,
-        "GMTAS": 1.93,
-        "ORGE": 1.86
-      }
-    },
-    {
       "time": "2026-11-02T12:18:13.295511+00:00",
       "inflow": {
         "THYAO": 213.13,
@@ -140,11 +93,56 @@
         "HALKB": 2.25,
         "MAGEN": 2.03
       }
+    },
+    {
+      "time": "2026-11-02T14:34:30.711151+00:00",
+      "inflow": {
+        "THYAO": 262.64,
+        "ISCTR": 92.84,
+        "BIMAS": 84.3,
+        "YKBNK": 75.76,
+        "TRALT": 71.54,
+        "AKBNK": 61.65,
+        "PGSUS": 52.89,
+        "EKGYO": 50.37,
+        "SASA": 39.85,
+        "GARAN": 30.17,
+        "ENKAI": 21.55,
+        "SISE": 20.69,
+        "SAHOL": 20.44,
+        "TOASO": 19.38,
+        "MGROS": 18.21,
+        "TURSG": 17.84,
+        "GUBRF": 14.27,
+        "MCARD": 13.87,
+        "TAVHL": 11.94,
+        "PETKM": 7.59
+      },
+      "outflow": {
+        "ASELS": 240.28,
+        "ASTOR": 119.21,
+        "EREGL": 40.24,
+        "KTLEV": 32.12,
+        "KCHOL": 32.04,
+        "DOAS": 15.89,
+        "BETAE": 9.78,
+        "VAKBN": 9.06,
+        "TUPRS": 7.58,
+        "ARCLK": 5.36,
+        "ORGE": 4.48,
+        "TRENJ": 4.45,
+        "NETCD": 3.95,
+        "EUPWR": 3.46,
+        "CRFSA": 3.16,
+        "AKFYE": 3.08,
+        "BESTE": 3.08,
+        "AKSA": 3.0,
+        "MAGEN": 2.88,
+        "CWENE": 2.67
+      }
     }
   ],
-  "active": [
-    "OUT:ASTOR"
-  ],
+  "active": [],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-10-23T11:39:32.811763+00:00",
