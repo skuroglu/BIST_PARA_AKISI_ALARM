@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-03T10:42:39.789614+00:00",
-      "inflow": {
-        "ASELS": 86.8,
-        "ASTOR": 33.85,
-        "BIMAS": 29.61,
-        "EREGL": 28.97,
-        "TUPRS": 19.25,
-        "SASA": 16.28,
-        "SISE": 15.13,
-        "TRALT": 11.94,
-        "NETCD": 7.96,
-        "MGROS": 7.17,
-        "PETKM": 7.16,
-        "TRMET": 6.03,
-        "PGSUS": 5.38,
-        "GENIL": 4.88,
-        "KTLEV": 4.58,
-        "TOASO": 3.84,
-        "ENKAI": 3.66,
-        "BETAE": 3.54,
-        "TURSG": 3.09,
-        "AKSA": 2.75
-      },
-      "outflow": {
-        "YKBNK": 136.93,
-        "AKBNK": 94.19,
-        "THYAO": 45.8,
-        "GARAN": 31.81,
-        "ISCTR": 27.39,
-        "KCHOL": 14.17,
-        "HALKB": 12.67,
-        "ISKPL": 12.5,
-        "MCARD": 10.43,
-        "FROTO": 8.85,
-        "TKFEN": 7.22,
-        "DMRGD": 6.65,
-        "BRSAN": 6.52,
-        "ENJSA": 5.83,
-        "DOAS": 5.64,
-        "AKFYE": 4.82,
-        "EUPWR": 2.77,
-        "EFOR": 2.76,
-        "ECOGR": 2.4,
-        "GUBRF": 2.4
-      }
-    },
-    {
       "time": "2026-11-03T11:35:20.631545+00:00",
       "inflow": {
         "ASELS": 101.45,
@@ -187,13 +140,56 @@
         "KARCL": 4.2,
         "FROTO": 3.93
       }
+    },
+    {
+      "time": "2026-11-03T14:34:45.827260+00:00",
+      "inflow": {
+        "TUPRS": 69.09,
+        "EREGL": 39.24,
+        "BIMAS": 38.28,
+        "ASTOR": 37.48,
+        "SISE": 30.8,
+        "THYAO": 23.92,
+        "PGSUS": 19.77,
+        "TCELL": 17.52,
+        "PETKM": 17.1,
+        "SASA": 13.22,
+        "KTLEV": 12.92,
+        "GUBRF": 9.31,
+        "MGROS": 8.63,
+        "ASELS": 8.38,
+        "BETAE": 6.76,
+        "VAKBN": 6.65,
+        "AGHOL": 5.53,
+        "GENIL": 5.14,
+        "NETCD": 5.11,
+        "TTKOM": 4.69
+      },
+      "outflow": {
+        "AKBNK": 153.05,
+        "YKBNK": 150.26,
+        "EKGYO": 38.9,
+        "TKFEN": 18.51,
+        "BRSAN": 17.87,
+        "AKFYE": 15.59,
+        "VAKFN": 15.17,
+        "ISKPL": 13.99,
+        "DOAS": 12.1,
+        "FROTO": 11.07,
+        "MCARD": 10.02,
+        "GARAN": 9.71,
+        "HALKB": 9.48,
+        "EFOR": 9.35,
+        "KRDMD": 8.57,
+        "TRALT": 6.35,
+        "ISCTR": 4.92,
+        "ORGE": 4.8,
+        "DMRGD": 4.74,
+        "ODINE": 4.59
+      }
     }
   ],
-  "active": [
-    "IN:ASELS",
-    "OUT:AKBNK",
-    "OUT:YKBNK"
-  ],
+  "active": [],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-10-23T11:39:32.811763+00:00",
