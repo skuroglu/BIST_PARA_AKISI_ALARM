@@ -4,11 +4,9 @@ import requests
 from pathlib import Path
 from datetime import datetime, timezone, time
 from zoneinfo import ZoneInfo
-from openpyxl import load_workbook
 
 URL = "https://borsakaynak.com/api/money-flow"
 STATE_FILE = Path("alarm_state.json")
-EXCEL_FILE = Path("BIST100_Takip_Hisseleri.xlsx")
 
 # Esikler sabit 50 milyon TL degil; hissenin tahmini gunluk islem hacmine gore hesaplanir.
 # Ornek: Gunluk 1 milyar TL islem hacmi olan hissede giris esigi 5 milyon TL olur.
@@ -17,7 +15,8 @@ MIN_CHANGE_TURNOVER_RATIO = 0.001     # 5 dakikalik artisin gunluk TL hacminin %
 MIN_FLOW_FLOOR_MN = 5.0              # Dusuk hacimli hisseler icin alt sinir (milyon TL)
 MIN_CHANGE_FLOOR_MN = 2.0            # 5 dakikalik degisim alt siniri (milyon TL)
 STRONG_CHANGE_MULTIPLIER = 2.0       # Esigin 2 kati yeni guclu hareket sayilir
-REPEAT_ALERT_COOLDOWN_MIN = 15       # Ayni devam eden harekette guclu yeni alarm icin bekleme
+REPEAT_ALERT_COOLDOWN_MIN = 30       # Ayni hisse/yon icin normal tekrar bekleme
+STRONG_ALERT_MIN_GAP_MIN = 10          # Cok guclu yeni hareket icin asgari bekleme
 
 GEcmis_DK = 180
 MAX_HISSE_BLOK = 5
@@ -45,28 +44,6 @@ def seans_kontrolu(simdi_utc):
     if yerel_saat < time(10, 0) or yerel_saat >= kapanis:
         return False, f"Seans saati disi ({yerel:%d.%m.%Y %H:%M}); alarm calistirilmadi."
     return True, f"Seans kontrolu uygun ({yerel:%d.%m.%Y %H:%M})."
-
-
-def takip_listesi_oku():
-    if not EXCEL_FILE.exists():
-        raise FileNotFoundError(f"Takip Excel dosyasi bulunamadi: {EXCEL_FILE}")
-    wb = load_workbook(EXCEL_FILE, read_only=True, data_only=True)
-    try:
-        if "HISSELERIM" not in wb.sheetnames:
-            raise ValueError("Excel icinde HISSELERIM sayfasi bulunamadi.")
-        ws = wb["HISSELERIM"]
-        hisseler = set()
-        for row in ws.iter_rows(min_col=1, max_col=1, values_only=True):
-            if row[0] is None:
-                continue
-            kod = str(row[0]).strip().upper().replace(".IS", "")
-            if kod and kod not in {"HISSE", "HİSSE", "HISSE KODU", "HİSSE KODU", "KOD"}:
-                hisseler.add(kod)
-        if not hisseler:
-            raise ValueError("Excel takip listesi bos.")
-        return hisseler
-    finally:
-        wb.close()
 
 
 def telegram_gonder(mesaj):
@@ -107,9 +84,10 @@ def durum_oku():
         durum.setdefault("history", [])
         durum.setdefault("active", {})
         durum.setdefault("last_alert", {})
+        durum.setdefault("last_alert_amount", {})
         return durum
     except (OSError, ValueError):
-        return {"history": [], "active": {}, "last_alert": {}}
+        return {"history": [], "active": {}, "last_alert": {}, "last_alert_amount": {}}
 
 
 def yahoo_piyasa_verisi(kod):
@@ -198,9 +176,6 @@ def main():
         print("Telegram mesaji gonderilmedi; API ve eski veriler kontrol edilmedi.")
         return
 
-    takip = takip_listesi_oku()
-    print("Excel takip hisse sayisi:", len(takip))
-
     r = requests.get(
         URL,
         headers={"User-Agent": "Mozilla/5.0", "Referer": "https://borsakaynak.com/"},
@@ -232,6 +207,7 @@ def main():
     if isinstance(active_once, list):  # Eski surum state dosyasi uyumlulugu
         active_once = {key: {"since": simdi.isoformat(), "amount": None} for key in active_once}
     last_alert = durum.get("last_alert", {})
+    last_alert_amount = durum.get("last_alert_amount", {})
 
     giris_map, cikis_map, giris_itemleri, cikis_itemleri = {}, {}, {}, {}
     for item in girisler:
@@ -279,8 +255,6 @@ def main():
                 onceki_tutar = float(onceki_tutar)
 
         degisim_5dk = (tutar - onceki_tutar) if onceki_tutar is not None else None
-        yonlu_degisim = degisim_5dk if yon == "IN" else degisim_5dk
-
         fiyat_yuzde = piy.get("daily_pct")
         fiyat_teyit = (
             fiyat_yuzde is not None
@@ -299,24 +273,38 @@ def main():
         devam_teyidi = onceki_gecerli and onceki_akim and fiyat_teyit
         ilk_alarm_kosulu = (ani_hareket or devam_teyidi) and fiyat_teyit
 
-        # Ayni aktif hareket tekrar mesaj atmaz. Ancak 5 dk'da esigin 2 kati yeni artis
-        # olursa, 15 dakikalik bekleme sonrasi guclu devam alarmi verebilir.
-        guclu_yeni_hareket = (
+        # Ayni hisse/yon icin normal tekrar 30 dakika engellenir.
+        # Son bildirime gore ek hareket cok buyukse, en erken 10 dakika sonra istisna verilir.
+        onceki_alarm = last_alert.get(anahtar)
+        if isinstance(onceki_alarm, dict):
+            zaman = durum_zamani(onceki_alarm.get("time"))
+        else:  # Eski state dosyalariyla uyumluluk
+            zaman = durum_zamani(onceki_alarm)
+        gecen = (simdi - zaman).total_seconds() / 60 if zaman else None
+
+        normal_tekrar_izni = gecen is None or gecen >= REPEAT_ALERT_COOLDOWN_MIN
+        onceki_bildirilen_tutar = last_alert_amount.get(anahtar)
+        if onceki_bildirilen_tutar is None and isinstance(onceki_alarm, dict):
+            onceki_bildirilen_tutar = onceki_alarm.get("amount")
+        try:
+            onceki_bildirilen_tutar = float(onceki_bildirilen_tutar)
+        except (TypeError, ValueError):
+            onceki_bildirilen_tutar = None
+
+        cok_guclu_yeni_hareket = (
             devam_eden
             and ani_hareket
-            and degisim_5dk >= degisim_esigi * STRONG_CHANGE_MULTIPLIER
+            and degisim_5dk >= degisim_esigi * 3
+            and (
+                onceki_bildirilen_tutar is None
+                or tutar - onceki_bildirilen_tutar >= degisim_esigi * 3
+            )
+            and (gecen is None or gecen >= STRONG_ALERT_MIN_GAP_MIN)
         )
-        tekrar_izni = True
-        onceki_alarm = last_alert.get(anahtar)
-        if onceki_alarm:
-            zaman = durum_zamani(onceki_alarm)
-            if zaman:
-                gecen = (simdi - zaman).total_seconds() / 60
-                tekrar_izni = gecen >= REPEAT_ALERT_COOLDOWN_MIN
 
         yeni_alarm = (
-            (not devam_eden and ilk_alarm_kosulu)
-            or (guclu_yeni_hareket and tekrar_izni and fiyat_teyit)
+            (ilk_alarm_kosulu and normal_tekrar_izni)
+            or cok_guclu_yeni_hareket
         )
 
         # Hareket halen esik ustundeyse aktif tut; boylece sonraki 5 dk kontrollerinde
@@ -342,18 +330,17 @@ def main():
             detaylar.append(f"Gunluk fiyat degisimi: {fiyat_yuzde:+.2f}%")
         if piy.get("volume_ratio") is not None:
             detaylar.append(f"Hacim / onceki gunler ort.: {piy['volume_ratio']:.2f}x")
-        if kod in takip:
-            detaylar.append("⭐ TAKIP HISSEN")
         if yon == "IN":
             detaylar.insert(0, "🟢 GÜÇLÜ PARA GİRİŞİ")
             detaylar.append("Karar: PARA GIRISI ALARMI - tek basina alim sinyali degildir.")
-            giris_detay[kod] = (tutar, ad(item), detaylar, kod in takip)
+            giris_detay[kod] = (tutar, ad(item), detaylar)
         else:
             detaylar.insert(0, "🔴 GÜÇLÜ PARA ÇIKIŞI")
             detaylar.append("Karar: RISK UYARISI - yeni alimda temkinli ol.")
-            cikis_detay[kod] = (tutar, ad(item), detaylar, kod in takip)
+            cikis_detay[kod] = (tutar, ad(item), detaylar)
 
         last_alert[anahtar] = simdi.isoformat()
+        last_alert_amount[anahtar] = tutar
 
     for kod, tutar in giris_map.items():
         hareketi_degerlendir(kod, "IN", tutar, giris_itemleri[kod])
@@ -366,9 +353,8 @@ def main():
             return ""
         sirali = sorted(kayitlar.items(), key=lambda kv: (not kv[1][3], -kv[1][0]))[:MAX_HISSE_BLOK]
         satirlar = [baslik]
-        for kod, (_, hisse_adi, detaylar, takipte) in sirali:
-            yildiz = " ⭐" if takipte else ""
-            satirlar.append(f"\n{kod} - {hisse_adi}{yildiz}\n" + "\n".join(f"  • {d}" for d in detaylar))
+        for kod, (_, hisse_adi, detaylar) in sirali:
+            satirlar.append(f"\n{kod} - {hisse_adi}\n" + "\n".join(f"  • {d}" for d in detaylar))
         if len(kayitlar) > MAX_HISSE_BLOK:
             satirlar.append(f"\n… ve {len(kayitlar) - MAX_HISSE_BLOK} diger alarm")
         return "\n".join(satirlar)
@@ -409,7 +395,8 @@ def main():
     yeni_durum = {
         "history": temiz_history,
         "active": yeni_active,
-        "last_alert": last_alert
+        "last_alert": last_alert,
+        "last_alert_amount": last_alert_amount
     }
     STATE_FILE.write_text(
         json.dumps(yeni_durum, ensure_ascii=False, indent=2),
