@@ -46,6 +46,53 @@
         "TAVHL": 0.45,
         "TEHOL": 0.43
       }
+    },
+    {
+      "time": "2026-11-10T07:05:24.514115+00:00",
+      "inflow": {
+        "PGSUS": 15.87,
+        "TCELL": 10.42,
+        "KTLEV": 7.0,
+        "ALARK": 4.41,
+        "BRSAN": 3.64,
+        "TRALT": 2.3,
+        "SAHOL": 1.88,
+        "GARAN": 1.63,
+        "ENKAI": 1.41,
+        "PEKGY": 1.14,
+        "FORTE": 1.05,
+        "EKGYO": 0.97,
+        "TTKOM": 0.96,
+        "KRDMD": 0.91,
+        "BERA": 0.68,
+        "ENERY": 0.61,
+        "EREGL": 0.42,
+        "SAYAS": 0.4,
+        "PNLSN": 0.36,
+        "TCKRC": 0.34
+      },
+      "outflow": {
+        "KCHOL": 45.55,
+        "THYAO": 44.28,
+        "ASELS": 36.82,
+        "TUPRS": 34.62,
+        "AKBNK": 13.16,
+        "EUPWR": 13.08,
+        "BIMAS": 12.55,
+        "ASTOR": 6.61,
+        "ARDYZ": 5.4,
+        "GUBRF": 2.83,
+        "YKBNK": 2.69,
+        "TKFEN": 2.37,
+        "GESAN": 1.71,
+        "ORZAX": 1.71,
+        "PASEU": 1.27,
+        "ISCTR": 1.2,
+        "ADESE": 1.17,
+        "GLRMK": 1.17,
+        "ODAS": 1.17,
+        "PETKM": 1.17
+      }
     }
   ],
   "active": [],
