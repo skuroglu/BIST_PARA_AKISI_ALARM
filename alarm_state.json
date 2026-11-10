@@ -1033,10 +1033,57 @@
         "TOASO": 3.98,
         "DOHOL": 3.81
       }
+    },
+    {
+      "time": "2026-11-10T08:50:32.727664+00:00",
+      "inflow": {
+        "TUPRS": 91.38,
+        "TCELL": 87.93,
+        "PGSUS": 69.41,
+        "ISCTR": 35.16,
+        "ASTOR": 15.45,
+        "YEOTK": 13.0,
+        "EREGL": 10.33,
+        "ENKAI": 9.12,
+        "ALARK": 8.64,
+        "SISE": 8.43,
+        "FROTO": 8.38,
+        "SOKM": 8.22,
+        "AKBNK": 6.21,
+        "MGROS": 4.98,
+        "SELEC": 3.96,
+        "TTKOM": 3.94,
+        "GARAN": 3.68,
+        "KRDMD": 3.45,
+        "MARTI": 2.81,
+        "TRMET": 2.28
+      },
+      "outflow": {
+        "KCHOL": 156.9,
+        "BIMAS": 41.28,
+        "YKBNK": 32.42,
+        "SAHOL": 28.61,
+        "THYAO": 25.25,
+        "ASELS": 18.81,
+        "EUPWR": 18.38,
+        "GUBRF": 18.1,
+        "TKFEN": 14.85,
+        "CWENE": 14.09,
+        "KTLEV": 12.18,
+        "ARDYZ": 10.89,
+        "GLRMK": 10.74,
+        "TRALT": 10.22,
+        "VAKBN": 9.11,
+        "GESAN": 8.12,
+        "PETKM": 7.37,
+        "TURSG": 5.43,
+        "DOHOL": 4.98,
+        "TOASO": 4.17
+      }
     }
   ],
   "active": [
-    "IN:PGSUS"
+    "IN:TCELL"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
