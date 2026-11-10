@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-10T07:35:24.180494+00:00",
-      "inflow": {
-        "PGSUS": 57.35,
-        "TCELL": 38.23,
-        "EREGL": 16.33,
-        "BRSAN": 12.51,
-        "ALARK": 9.83,
-        "YEOTK": 8.26,
-        "FROTO": 7.43,
-        "GARAN": 6.78,
-        "ENKAI": 6.0,
-        "CVKMD": 3.25,
-        "SOKM": 2.17,
-        "FORTE": 2.13,
-        "ASTOR": 2.1,
-        "ENERY": 1.65,
-        "PEKGY": 1.35,
-        "TTKOM": 1.35,
-        "TMPOL": 1.33,
-        "CRDFA": 0.99,
-        "SISE": 0.95,
-        "EGPRO": 0.87
-      },
-      "outflow": {
-        "KCHOL": 107.75,
-        "ASELS": 22.17,
-        "SAHOL": 18.54,
-        "YKBNK": 16.31,
-        "TKFEN": 13.66,
-        "BIMAS": 13.47,
-        "THYAO": 12.17,
-        "GUBRF": 11.12,
-        "GLRMK": 10.77,
-        "AKBNK": 10.35,
-        "ARDYZ": 7.76,
-        "EUPWR": 7.74,
-        "TUPRS": 6.98,
-        "TRALT": 6.51,
-        "GESAN": 6.01,
-        "KTLEV": 6.01,
-        "EKGYO": 5.24,
-        "PETKM": 4.28,
-        "TOASO": 3.57,
-        "ORZAX": 3.41
-      }
-    },
-    {
       "time": "2026-11-10T07:40:32.150377+00:00",
       "inflow": {
         "PGSUS": 55.95,
@@ -1691,11 +1644,57 @@
         "VAKBN": 6.48,
         "RGYAS": 6.18
       }
+    },
+    {
+      "time": "2026-11-10T10:35:24.435936+00:00",
+      "inflow": {
+        "TCELL": 129.32,
+        "TUPRS": 100.97,
+        "PGSUS": 73.21,
+        "ASTOR": 45.7,
+        "EREGL": 30.26,
+        "ISCTR": 26.38,
+        "AKBNK": 23.3,
+        "MGROS": 18.14,
+        "TTKOM": 17.61,
+        "KTLEV": 17.25,
+        "YEOTK": 14.13,
+        "ENKAI": 14.11,
+        "KRDMD": 10.69,
+        "ALARK": 9.84,
+        "ASELS": 9.63,
+        "SOKM": 9.55,
+        "GARAN": 9.49,
+        "SISE": 9.03,
+        "THYAO": 8.47,
+        "EKGYO": 6.37
+      },
+      "outflow": {
+        "KCHOL": 278.1,
+        "BIMAS": 102.58,
+        "SAHOL": 50.84,
+        "YKBNK": 33.79,
+        "EUPWR": 26.0,
+        "CWENE": 20.13,
+        "BRSAN": 18.97,
+        "GLRMK": 18.85,
+        "TKFEN": 17.59,
+        "TRALT": 17.11,
+        "CVKMD": 16.63,
+        "ARDYZ": 16.25,
+        "DOHOL": 13.96,
+        "GUBRF": 13.94,
+        "SKBNK": 8.0,
+        "NETAS": 7.18,
+        "PASEU": 7.1,
+        "TURSG": 7.03,
+        "VAKBN": 7.02,
+        "GESAN": 6.41
+      }
     }
   ],
   "active": [
-    "IN:TCELL",
-    "OUT:SAHOL"
+    "IN:PGSUS"
   ],
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
