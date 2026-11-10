@@ -351,7 +351,7 @@ def main():
     def bolum_yaz(baslik, kayitlar):
         if not kayitlar:
             return ""
-        sirali = sorted(kayitlar.items(), key=lambda kv: (not kv[1][3], -kv[1][0]))[:MAX_HISSE_BLOK]
+        sirali = sorted(kayitlar.items(), key=lambda kv: -kv[1][0])[:MAX_HISSE_BLOK]
         satirlar = [baslik]
         for kod, (_, hisse_adi, detaylar) in sirali:
             satirlar.append(f"\n{kod} - {hisse_adi}\n" + "\n".join(f"  • {d}" for d in detaylar))
