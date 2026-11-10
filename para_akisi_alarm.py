@@ -61,6 +61,32 @@ def telegram_gonder(mesaj):
         raise RuntimeError("Telegram mesaj gonderilemedi.")
 
 
+
+def ai_desk_tetikle(candidates):
+    """Guclu para akisi adaylarini BIST AI Trading Desk'e gonderir."""
+    token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("AI_DESK_DISPATCH_TOKEN Secret bulunamadi.")
+
+    url = "https://api.github.com/repos/skuroglu/BIST_AI_TRADING_DESK/dispatches"
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "Content-Type": "application/json",
+    }
+    payload = {
+        "event_type": "para_akisi_adaylari",
+        "client_payload": {"candidates": candidates},
+    }
+    response = requests.post(url, headers=headers, json=payload, timeout=30)
+    if response.status_code != 204:
+        raise RuntimeError(
+            f"AI Desk tetikleme basarisiz: HTTP {response.status_code} - "
+            f"{response.text[:500]}"
+        )
+    print("AI Desk tetiklendi. Gonderilen aday:", len(candidates))
+
 def miktar(item):
     for alan in ("tutar", "amount", "value"):
         try:
@@ -371,6 +397,38 @@ def main():
     print("Cikis alarmi:", len(cikis_detay))
 
     if bolumler:
+        # Yalnizca alarm kosulunu gecen hisseler AI Desk'e aktarilir.
+        ai_candidates = []
+        for kod, (tutar, hisse_adi, _detaylar) in giris_detay.items():
+            piy = piyasa(kod) or {}
+            onceki_tutar = (onceki or {}).get("inflow", {}).get(kod) if onceki_gecerli else None
+            degisim = (tutar - float(onceki_tutar)) if onceki_tutar is not None else None
+            ai_candidates.append({
+                "symbol": kod,
+                "name": hisse_adi,
+                "direction": "IN",
+                "amount_mn": round(tutar, 2),
+                "change_5m_mn": round(degisim, 2) if degisim is not None else None,
+                "daily_pct": round(piy["daily_pct"], 2) if piy.get("daily_pct") is not None else None,
+                "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
+            })
+        for kod, (tutar, hisse_adi, _detaylar) in cikis_detay.items():
+            piy = piyasa(kod) or {}
+            onceki_tutar = (onceki or {}).get("outflow", {}).get(kod) if onceki_gecerli else None
+            degisim = (tutar - float(onceki_tutar)) if onceki_tutar is not None else None
+            ai_candidates.append({
+                "symbol": kod,
+                "name": hisse_adi,
+                "direction": "OUT",
+                "amount_mn": round(tutar, 2),
+                "change_5m_mn": round(degisim, 2) if degisim is not None else None,
+                "daily_pct": round(piy["daily_pct"], 2) if piy.get("daily_pct") is not None else None,
+                "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
+            })
+
+        # Once AI Desk'e gonder, sonra mevcut alarm Telegram mesajini gonder.
+        # Entegrasyon test edilene kadar mevcut mesaj kapatilmaz.
+        ai_desk_tetikle(ai_candidates)
         telegram_gonder("📊 BIST PARA AKIŞI\n\n" + "\n\n━━━━━━━━━━━━\n\n".join(bolumler))
         print("Telegram mesaji gonderildi.")
     else:
