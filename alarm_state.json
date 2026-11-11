@@ -892,172 +892,224 @@
         "TCKRC": 6.06,
         "TCELL": 5.31
       }
+    },
+    {
+      "time": "2026-11-11T08:35:31.791841+00:00",
+      "inflow": {
+        "TUPRS": 163.52,
+        "ASELS": 105.83,
+        "ASTOR": 57.51,
+        "THYAO": 26.99,
+        "BIMAS": 24.5,
+        "TKFEN": 23.05,
+        "PASEU": 17.18,
+        "KRDMD": 13.24,
+        "AKBNK": 11.65,
+        "PETKM": 9.86,
+        "PEKGY": 8.15,
+        "AYGAZ": 6.84,
+        "EKGYO": 6.2,
+        "INFO": 5.34,
+        "PGSUS": 4.62,
+        "TTKOM": 4.05,
+        "TRALT": 3.88,
+        "TUKAS": 3.39,
+        "KARCL": 3.18,
+        "BTCIM": 3.03
+      },
+      "outflow": {
+        "KCHOL": 208.82,
+        "EREGL": 93.28,
+        "EUPWR": 49.66,
+        "KTLEV": 38.83,
+        "YKBNK": 27.94,
+        "GLRMK": 17.66,
+        "KRDMB": 16.93,
+        "GARAN": 16.74,
+        "SISE": 14.92,
+        "VAKBN": 14.55,
+        "GUBRF": 13.9,
+        "TURSG": 12.24,
+        "SAHOL": 11.58,
+        "ARDYZ": 9.04,
+        "INDES": 7.58,
+        "FROTO": 7.17,
+        "DOHOL": 6.42,
+        "TCKRC": 6.07,
+        "NETAS": 5.92,
+        "CWENE": 5.72
+      }
     }
   ],
   "active": {
     "IN:TUPRS": {
       "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 168.8,
-      "threshold": 16.86
+      "amount": 163.52,
+      "threshold": 17.31
     },
     "IN:ASELS": {
       "since": "2026-11-11T08:10:35.350166+00:00",
-      "amount": 130.15,
-      "threshold": 13.71
+      "amount": 105.83,
+      "threshold": 14.72
     },
     "IN:ASTOR": {
       "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 63.51,
-      "threshold": 10.57
+      "amount": 57.51,
+      "threshold": 10.86
+    },
+    "IN:THYAO": {
+      "since": "2026-11-11T08:35:31.791841+00:00",
+      "amount": 26.99,
+      "threshold": 12.32
+    },
+    "IN:BIMAS": {
+      "since": "2026-11-11T08:25:23.913061+00:00",
+      "amount": 24.5,
+      "threshold": 5.0
     },
     "IN:TKFEN": {
       "since": "2026-11-11T07:35:31.802085+00:00",
-      "amount": 22.2,
+      "amount": 23.05,
       "threshold": 5.0
     },
     "IN:PASEU": {
       "since": "2026-11-11T08:10:35.350166+00:00",
-      "amount": 16.71,
-      "threshold": 5.0
-    },
-    "IN:PETKM": {
-      "since": "2026-11-11T07:40:40.292445+00:00",
-      "amount": 11.39,
-      "threshold": 5.0
-    },
-    "IN:BIMAS": {
-      "since": "2026-11-11T08:25:23.913061+00:00",
-      "amount": 9.64,
-      "threshold": 5.0
-    },
-    "IN:PEKGY": {
-      "since": "2026-11-11T08:00:57.143950+00:00",
-      "amount": 8.39,
-      "threshold": 5.0
-    },
-    "IN:EKGYO": {
-      "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 7.21,
+      "amount": 17.18,
       "threshold": 5.0
     },
     "IN:KRDMD": {
       "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 7.07,
+      "amount": 13.24,
       "threshold": 5.0
     },
-    "IN:TRALT": {
-      "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 6.58,
+    "IN:AKBNK": {
+      "since": "2026-11-11T08:35:31.791841+00:00",
+      "amount": 11.65,
+      "threshold": 6.75
+    },
+    "IN:PETKM": {
+      "since": "2026-11-11T07:40:40.292445+00:00",
+      "amount": 9.86,
       "threshold": 5.0
     },
-    "IN:PGSUS": {
-      "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 6.45,
+    "IN:PEKGY": {
+      "since": "2026-11-11T08:00:57.143950+00:00",
+      "amount": 8.15,
       "threshold": 5.0
     },
     "IN:AYGAZ": {
       "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 5.99,
+      "amount": 6.84,
+      "threshold": 5.0
+    },
+    "IN:EKGYO": {
+      "since": "2026-11-11T08:30:44.958619+00:00",
+      "amount": 6.2,
       "threshold": 5.0
     },
     "IN:INFO": {
       "since": "2026-11-11T07:30:44.864882+00:00",
-      "amount": 5.33,
+      "amount": 5.34,
       "threshold": 5.0
     },
     "OUT:KCHOL": {
       "since": "2026-11-11T07:05:25.016291+00:00",
-      "amount": 207.76,
-      "threshold": 11.52
+      "amount": 208.82,
+      "threshold": 11.84
     },
     "OUT:EREGL": {
       "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 113.69,
-      "threshold": 9.99
+      "amount": 93.28,
+      "threshold": 10.31
     },
     "OUT:EUPWR": {
       "since": "2026-11-10T11:40:30.994910+00:00",
-      "amount": 49.99,
+      "amount": 49.66,
       "threshold": 5.0
-    },
-    "OUT:YKBNK": {
-      "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 41.5,
-      "threshold": 7.43
     },
     "OUT:KTLEV": {
       "since": "2026-11-11T07:05:25.016291+00:00",
-      "amount": 38.84,
+      "amount": 38.83,
       "threshold": 13.7
     },
-    "OUT:VAKBN": {
-      "since": "2026-11-11T07:40:40.292445+00:00",
-      "amount": 16.66,
-      "threshold": 5.0
+    "OUT:YKBNK": {
+      "since": "2026-11-11T07:10:32.368857+00:00",
+      "amount": 27.94,
+      "threshold": 7.69
     },
     "OUT:GLRMK": {
       "since": "2026-11-11T07:15:31.192914+00:00",
-      "amount": 16.46,
+      "amount": 17.66,
       "threshold": 5.0
     },
     "OUT:KRDMB": {
       "since": "2026-11-11T07:05:25.016291+00:00",
-      "amount": 15.25,
-      "threshold": 5.0
-    },
-    "OUT:SAHOL": {
-      "since": "2026-11-11T07:20:32.659124+00:00",
-      "amount": 14.24,
-      "threshold": 5.0
-    },
-    "OUT:SISE": {
-      "since": "2026-11-11T08:20:31.181413+00:00",
-      "amount": 13.03,
-      "threshold": 5.0
-    },
-    "OUT:TURSG": {
-      "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 12.97,
-      "threshold": 5.0
-    },
-    "OUT:GUBRF": {
-      "since": "2026-11-11T07:45:31.476111+00:00",
-      "amount": 12.86,
+      "amount": 16.93,
       "threshold": 5.0
     },
     "OUT:GARAN": {
       "since": "2026-11-11T07:10:32.368857+00:00",
-      "amount": 12.49,
-      "threshold": 5.49
+      "amount": 16.74,
+      "threshold": 5.7
+    },
+    "OUT:SISE": {
+      "since": "2026-11-11T08:20:31.181413+00:00",
+      "amount": 14.92,
+      "threshold": 5.0
+    },
+    "OUT:VAKBN": {
+      "since": "2026-11-11T07:40:40.292445+00:00",
+      "amount": 14.55,
+      "threshold": 5.0
+    },
+    "OUT:GUBRF": {
+      "since": "2026-11-11T07:45:31.476111+00:00",
+      "amount": 13.9,
+      "threshold": 5.0
+    },
+    "OUT:TURSG": {
+      "since": "2026-11-11T07:10:32.368857+00:00",
+      "amount": 12.24,
+      "threshold": 5.0
+    },
+    "OUT:SAHOL": {
+      "since": "2026-11-11T07:20:32.659124+00:00",
+      "amount": 11.58,
+      "threshold": 5.0
     },
     "OUT:ARDYZ": {
       "since": "2026-11-11T07:20:32.659124+00:00",
-      "amount": 9.15,
+      "amount": 9.04,
       "threshold": 5.0
     },
     "OUT:INDES": {
       "since": "2026-11-11T07:45:31.476111+00:00",
-      "amount": 6.76,
+      "amount": 7.58,
       "threshold": 5.0
     },
     "OUT:FROTO": {
       "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 6.68,
+      "amount": 7.17,
       "threshold": 5.0
     },
     "OUT:DOHOL": {
       "since": "2026-11-11T07:55:29.051215+00:00",
-      "amount": 6.62,
+      "amount": 6.42,
       "threshold": 5.0
     },
     "OUT:TCKRC": {
       "since": "2026-11-11T08:00:57.143950+00:00",
-      "amount": 6.06,
+      "amount": 6.07,
       "threshold": 5.0
     },
-    "OUT:TCELL": {
-      "since": "2026-11-11T08:30:44.958619+00:00",
-      "amount": 5.31,
+    "OUT:NETAS": {
+      "since": "2026-11-11T08:35:31.791841+00:00",
+      "amount": 5.92,
+      "threshold": 5.0
+    },
+    "OUT:CWENE": {
+      "since": "2026-11-11T08:35:31.791841+00:00",
+      "amount": 5.72,
       "threshold": 5.0
     }
   },
@@ -1119,7 +1171,7 @@
     "IN:YKBNK": "2026-11-10T14:30:49.868765+00:00",
     "IN:PGSUS": "2026-11-11T08:30:44.958619+00:00",
     "IN:AKBNK": "2026-11-10T14:25:56.994593+00:00",
-    "IN:EKGYO": "2026-11-10T14:25:56.994593+00:00",
+    "IN:EKGYO": "2026-11-11T08:35:31.791841+00:00",
     "OUT:TKFEN": "2026-11-10T14:25:56.994593+00:00",
     "OUT:TURSG": "2026-11-10T14:25:56.994593+00:00",
     "IN:THYAO": "2026-11-11T08:10:35.350166+00:00",
@@ -1140,9 +1192,9 @@
     "OUT:INDES": "2026-11-11T08:20:31.181413+00:00",
     "IN:SASA": "2026-11-11T07:55:29.051215+00:00",
     "IN:TRALT": "2026-11-11T08:30:44.958619+00:00",
-    "IN:TKFEN": "2026-11-11T08:00:57.143950+00:00",
+    "IN:TKFEN": "2026-11-11T08:35:31.791841+00:00",
     "OUT:AKBNK": "2026-11-11T08:00:57.143950+00:00",
-    "IN:PEKGY": "2026-11-11T08:05:30.350317+00:00",
+    "IN:PEKGY": "2026-11-11T08:35:31.791841+00:00",
     "OUT:GARAN": "2026-11-11T08:10:35.350166+00:00",
     "IN:PASEU": "2026-11-11T08:15:39.111088+00:00",
     "OUT:VAKBN": "2026-11-11T08:15:39.111088+00:00",
@@ -1161,7 +1213,7 @@
     "IN:EREGL": 26.36,
     "IN:YEOTK": 26.35,
     "IN:KTLEV": 24.9,
-    "IN:EKGYO": 24.19,
+    "IN:EKGYO": 6.2,
     "IN:TUKAS": 21.85,
     "IN:SISE": 17.96,
     "IN:ALARK": 17.35,
@@ -1188,9 +1240,9 @@
     "OUT:INDES": 6.72,
     "IN:SASA": 5.92,
     "IN:TRALT": 6.58,
-    "IN:TKFEN": 13.83,
+    "IN:TKFEN": 23.05,
     "OUT:AKBNK": 25.47,
-    "IN:PEKGY": 5.64,
+    "IN:PEKGY": 8.15,
     "OUT:GARAN": 13.76,
     "IN:PASEU": 12.22,
     "OUT:VAKBN": 17.06,
