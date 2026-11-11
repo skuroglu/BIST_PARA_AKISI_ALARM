@@ -426,11 +426,13 @@ def main():
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
             })
 
-        # Once AI Desk'e gonder, sonra mevcut alarm Telegram mesajini gonder.
-        # Entegrasyon test edilene kadar mevcut mesaj kapatilmaz.
-        ai_desk_tetikle(ai_candidates)
-        telegram_gonder("📊 BIST PARA AKIŞI\n\n" + "\n\n━━━━━━━━━━━━\n\n".join(bolumler))
-        print("Telegram mesaji gonderildi.")
+        # Adaylari AI Trading Desk'e aktar.
+        # Para Akisi Alarmindan dogrudan Telegram mesaji gonderilmez.
+        # Dispatch hatasi mevcut tarama ve durum kaydini durdurmaz.
+        try:
+            ai_desk_tetikle(ai_candidates)
+        except Exception as e:
+            print(f"AI Desk gonderim hatasi: {e}")
     else:
         print("Yeni guclu hareket yok; Telegram mesaji gonderilmedi.")
 
