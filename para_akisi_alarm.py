@@ -298,7 +298,7 @@ def _xlsx_hisse_kodlarini_oku(dosya_bytes):
 
 def takip_listesini_oku():
     """Portfoy Excel'ini GitHub'dan okur. Hata halinde None doner (cikislar kapali)."""
-    token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
+    token = os.environ.get("PORTFOY_READ_TOKEN", "").strip()
     if not token:
         print("UYARI: PORTFOY_READ_TOKEN yok; portfoy listesi okunamadi.")
         return None
