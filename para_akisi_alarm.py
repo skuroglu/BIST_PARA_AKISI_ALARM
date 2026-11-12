@@ -105,6 +105,21 @@ def ad(item):
     return str(item.get("ad") or item.get("name") or sembol(item))
 
 
+def gunluk_yuzde(item, piy=None):
+    """Gunluk fiyat degisimini once BorsaKaynak farkP alanindan alir."""
+    try:
+        deger = item.get("farkP")
+        if deger is not None:
+            return float(str(deger).replace(",", "."))
+    except (TypeError, ValueError):
+        pass
+
+    if piy:
+        return piy.get("daily_pct")
+
+    return None
+
+
 def durum_oku():
     try:
         durum = json.loads(STATE_FILE.read_text(encoding="utf-8"))
