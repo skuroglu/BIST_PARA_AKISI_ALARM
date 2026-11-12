@@ -566,7 +566,7 @@ def main():
                 "direction": "IN",
                 "amount_mn": round(tutar, 2),
                 "change_5m_mn": round(degisim, 2) if degisim is not None else None,
-                "daily_pct": round(piy["daily_pct"], 2) if piy.get("daily_pct") is not None else None,
+                "daily_pct": round(gunluk_yuzde(giris_itemleri[kod], piy), 2) if gunluk_yuzde(giris_itemleri[kod], piy) is not None else None,
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
             })
         for kod, (tutar, hisse_adi, _detaylar) in cikis_detay.items():
@@ -579,7 +579,7 @@ def main():
                 "direction": "OUT",
                 "amount_mn": round(tutar, 2),
                 "change_5m_mn": round(degisim, 2) if degisim is not None else None,
-                "daily_pct": round(piy["daily_pct"], 2) if piy.get("daily_pct") is not None else None,
+                "daily_pct": round(gunluk_yuzde(cikis_itemleri[kod], piy), 2) if gunluk_yuzde(cikis_itemleri[kod], piy) is not None else None,
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
             })
 
