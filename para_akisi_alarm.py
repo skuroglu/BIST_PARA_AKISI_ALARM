@@ -343,6 +343,7 @@ def main():
     print("API HTTP:", r.status_code)
     r.raise_for_status()
     data = r.json()
+    print("API HAM VERI:", json.dumps(data, ensure_ascii=False)[:12000])
     if data.get("success") is not True:
         raise RuntimeError("API basari bilgisi dogrulanamadi.")
     if data.get("veriDurdu") is True:
