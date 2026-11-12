@@ -563,67 +563,124 @@
         "ARDYZ": 4.97,
         "EFOR": 4.84
       }
+    },
+    {
+      "time": "2026-11-12T07:55:24.810471+00:00",
+      "inflow": {
+        "ASTOR": 97.95,
+        "VAKBN": 82.13,
+        "SAHOL": 63.19,
+        "ASELS": 52.7,
+        "EREGL": 46.01,
+        "BIMAS": 44.89,
+        "TUPRS": 25.26,
+        "KRDMD": 17.25,
+        "TURSG": 11.14,
+        "SISE": 10.96,
+        "PETKM": 7.3,
+        "FROTO": 7.08,
+        "TTKOM": 6.31,
+        "SASA": 6.04,
+        "SKBNK": 4.89,
+        "GUBRF": 4.6,
+        "SELEC": 4.04,
+        "HALKB": 3.76,
+        "PAHOL": 3.48,
+        "TCELL": 3.38
+      },
+      "outflow": {
+        "YKBNK": 73.35,
+        "AKBNK": 55.8,
+        "GARAN": 38.34,
+        "OZATD": 37.06,
+        "KCHOL": 36.63,
+        "KTLEV": 27.68,
+        "THYAO": 23.69,
+        "TRALT": 16.29,
+        "GLRMK": 14.59,
+        "TKFEN": 13.33,
+        "HRKET": 10.95,
+        "ODINE": 10.17,
+        "EKGYO": 8.96,
+        "PASEU": 8.94,
+        "EUPWR": 8.29,
+        "KRDMB": 6.22,
+        "MCARD": 5.5,
+        "PGSUS": 5.31,
+        "EFOR": 5.04,
+        "ISVEA": 4.95
+      }
     }
   ],
   "active": {
     "IN:ASTOR": {
       "since": "2026-11-12T07:10:33.826899+00:00",
-      "amount": 101.89,
-      "threshold": 8.55
+      "amount": 97.95,
+      "threshold": 8.97
     },
     "IN:VAKBN": {
       "since": "2026-11-12T07:15:40.167296+00:00",
-      "amount": 68.82,
+      "amount": 82.13,
       "threshold": 5.0
     },
     "IN:SAHOL": {
       "since": "2026-11-12T07:10:33.826899+00:00",
-      "amount": 55.07,
-      "threshold": 6.19
+      "amount": 63.19,
+      "threshold": 6.33
     },
     "IN:ASELS": {
       "since": "2026-11-12T07:45:33.557561+00:00",
-      "amount": 54.87,
-      "threshold": 9.05
+      "amount": 52.7,
+      "threshold": 9.64
     },
     "IN:EREGL": {
       "since": "2026-11-12T07:30:42.014888+00:00",
-      "amount": 43.61,
+      "amount": 46.01,
       "threshold": 5.0
     },
     "IN:BIMAS": {
       "since": "2026-11-12T07:15:40.167296+00:00",
-      "amount": 41.28,
+      "amount": 44.89,
       "threshold": 5.0
     },
     "IN:TUPRS": {
       "since": "2026-11-12T07:40:33.595146+00:00",
-      "amount": 17.78,
-      "threshold": 10.44
+      "amount": 25.26,
+      "threshold": 11.24
     },
     "IN:KRDMD": {
       "since": "2026-11-12T07:25:23.733845+00:00",
-      "amount": 14.26,
-      "threshold": 5.0
-    },
-    "IN:SISE": {
-      "since": "2026-11-12T07:10:33.826899+00:00",
-      "amount": 12.56,
+      "amount": 17.25,
       "threshold": 5.0
     },
     "IN:TURSG": {
       "since": "2026-11-12T07:40:33.595146+00:00",
-      "amount": 10.64,
+      "amount": 11.14,
+      "threshold": 5.0
+    },
+    "IN:SISE": {
+      "since": "2026-11-12T07:10:33.826899+00:00",
+      "amount": 10.96,
       "threshold": 5.0
     },
     "IN:PETKM": {
       "since": "2026-11-12T07:35:25.418584+00:00",
-      "amount": 7.23,
+      "amount": 7.3,
       "threshold": 5.0
     },
     "IN:FROTO": {
       "since": "2026-11-12T07:40:33.595146+00:00",
-      "amount": 6.96,
+      "amount": 7.08,
+      "threshold": 5.0
+    },
+    "IN:TTKOM": {
+      "since": "2026-11-12T07:55:24.810471+00:00",
+      "amount": 6.31,
+      "threshold": 5.0
+    },
+    "IN:SASA": {
+      "since": "2026-11-12T07:55:24.810471+00:00",
+      "amount": 6.04,
       "threshold": 5.0
     }
   },
@@ -728,7 +785,7 @@
     "OUT:GUBRF": "2026-11-11T14:45:31.355882+00:00",
     "OUT:OZATD": "2026-11-12T07:05:25.928406+00:00",
     "IN:SELEC": "2026-11-12T07:10:33.826899+00:00",
-    "IN:VAKBN": "2026-11-12T07:28:43.039470+00:00",
+    "IN:VAKBN": "2026-11-12T07:55:24.810471+00:00",
     "IN:HALKB": "2026-11-12T07:15:40.167296+00:00",
     "IN:PETKM": "2026-11-12T07:28:43.039470+00:00",
     "IN:BRSAN": "2026-11-12T07:30:42.014888+00:00",
@@ -798,7 +855,7 @@
     "OUT:OZATD": 22.8,
     "IN:SELEC": 5.29,
     "OUT:ASELS": 51.02,
-    "IN:VAKBN": 47.06,
+    "IN:VAKBN": 82.13,
     "IN:HALKB": 5.13,
     "IN:PETKM": 6.17,
     "IN:BRSAN": 6.26,
