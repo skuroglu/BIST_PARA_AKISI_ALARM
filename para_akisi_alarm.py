@@ -438,7 +438,7 @@ def main():
                 onceki_tutar = float(onceki_tutar)
 
         degisim_5dk = (tutar - onceki_tutar) if onceki_tutar is not None else None
-        fiyat_yuzde = piy.get("daily_pct")
+        fiyat_yuzde = gunluk_yuzde(item, piy)
         fiyat_teyit = (
             fiyat_yuzde is not None
             and ((fiyat_yuzde > 0) if yon == "IN" else (fiyat_yuzde < 0))
