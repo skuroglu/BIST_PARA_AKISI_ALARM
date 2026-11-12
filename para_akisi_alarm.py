@@ -1,5 +1,6 @@
 import os
 import json
+import re
 import requests
 from pathlib import Path
 from datetime import datetime, timezone, time
@@ -64,7 +65,7 @@ def telegram_gonder(mesaj):
 
 def ai_desk_tetikle(candidates):
     """Guclu para akisi adaylarini BIST AI Trading Desk'e gonderir."""
-    token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
+    token = os.environ.get("PORTFOY_READ_TOKEN", "").strip()
     if not token:
         raise RuntimeError("AI_DESK_DISPATCH_TOKEN Secret bulunamadi.")
 
@@ -299,7 +300,7 @@ def takip_listesini_oku():
     """Portfoy Excel'ini GitHub'dan okur. Hata halinde None doner (cikislar kapali)."""
     token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
     if not token:
-        print("UYARI: AI_DESK_DISPATCH_TOKEN yok; portfoy listesi okunamadi.")
+        print("UYARI: PORTFOY_READ_TOKEN yok; portfoy listesi okunamadi.")
         return None
 
     url = f"https://api.github.com/repos/{TAKIP_REPO}/contents/{TAKIP_DOSYA}"
