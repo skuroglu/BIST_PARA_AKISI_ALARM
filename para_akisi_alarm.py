@@ -65,7 +65,7 @@ def telegram_gonder(mesaj):
 
 def ai_desk_tetikle(candidates):
     """Guclu para akisi adaylarini BIST AI Trading Desk'e gonderir."""
-    token = os.environ.get("PORTFOY_READ_TOKEN", "").strip()
+    token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
     if not token:
         raise RuntimeError("AI_DESK_DISPATCH_TOKEN Secret bulunamadi.")
 
