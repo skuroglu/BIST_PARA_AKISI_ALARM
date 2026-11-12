@@ -3,6 +3,8 @@ name: Para Akisi Alarm
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 7-15 * * 1-5'
 
 permissions:
   contents: write
