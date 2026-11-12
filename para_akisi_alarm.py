@@ -193,6 +193,138 @@ def son_snapshot(history):
     return None
 
 
+
+# Takip listesi: BIST_ROBOT_SONAY deposundaki Excel'den her calismada okunur.
+TAKIP_REPO = "skuroglu/BIST_ROBOT_SONAY"
+TAKIP_DOSYA = "BIST100_Takip_Hisseleri.xlsx"
+TAKIP_SAYFA = "HISSELERIM"
+
+
+def _xlsx_hisse_kodlarini_oku(dosya_bytes):
+    """XLSX dosyasini ek paket gerektirmeden okuyup HISSELERIM kodlarini bulur."""
+    import zipfile
+    import posixpath
+    import xml.etree.ElementTree as ET
+    from io import BytesIO
+
+    ns = {
+        "main": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+        "rel": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+        "pkg": "http://schemas.openxmlformats.org/package/2006/relationships",
+    }
+
+    with zipfile.ZipFile(BytesIO(dosya_bytes)) as z:
+        names = set(z.namelist())
+        shared = []
+        if "xl/sharedStrings.xml" in names:
+            root = ET.fromstring(z.read("xl/sharedStrings.xml"))
+            for si in root.findall("main:si", ns):
+                shared.append("".join(t.text or "" for t in si.findall(".//main:t", ns)))
+
+        workbook = ET.fromstring(z.read("xl/workbook.xml"))
+        sheet_rel_id = None
+        for sheet in workbook.findall("main:sheets/main:sheet", ns):
+            if (sheet.attrib.get("name") or "").strip().upper() == TAKIP_SAYFA:
+                sheet_rel_id = sheet.attrib.get(
+                    "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+                )
+                break
+        if not sheet_rel_id:
+            raise RuntimeError(f"Excel icinde {TAKIP_SAYFA} sayfasi bulunamadi.")
+
+        rels = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
+        target = None
+        for rel in rels.findall("pkg:Relationship", ns):
+            if rel.attrib.get("Id") == sheet_rel_id:
+                target = rel.attrib.get("Target")
+                break
+        if not target:
+            raise RuntimeError("Takip Excel sayfasi yolu bulunamadi.")
+
+        sheet_path = target.lstrip("/")
+        if not sheet_path.startswith("xl/"):
+            sheet_path = posixpath.normpath(posixpath.join("xl", sheet_path))
+        if sheet_path not in names:
+            raise RuntimeError("Takip Excel sayfa dosyasi bulunamadi.")
+
+        sheet_root = ET.fromstring(z.read(sheet_path))
+        rows = []
+        for row in sheet_root.findall(".//main:sheetData/main:row", ns):
+            values = {}
+            for cell in row.findall("main:c", ns):
+                ref = cell.attrib.get("r", "")
+                col = re.match(r"[A-Z]+", ref)
+                if not col:
+                    continue
+                col_name = col.group(0)
+                cell_type = cell.attrib.get("t")
+                value_node = cell.find("main:v", ns)
+                value = value_node.text if value_node is not None else ""
+                if cell_type == "s" and value != "":
+                    value = shared[int(value)]
+                elif cell_type == "inlineStr":
+                    value = "".join(t.text or "" for t in cell.findall(".//main:t", ns))
+                values[col_name] = str(value or "").strip()
+            rows.append(values)
+
+    if not rows:
+        raise RuntimeError("Takip Excel sayfasi bos.")
+
+    header_row = None
+    symbol_col = "A"
+    for i, row in enumerate(rows[:10]):
+        for col, value in row.items():
+            normalized = value.strip().lower().replace("ı", "i")
+            if normalized in {"hisse", "hisse kodu", "sembol", "kod"}:
+                header_row = i
+                symbol_col = col
+                break
+        if header_row is not None:
+            break
+
+    start = (header_row + 1) if header_row is not None else 0
+    symbols = set()
+    for row in rows[start:]:
+        code = str(row.get(symbol_col, "")).strip().upper()
+        if code and code not in {"HISSE", "HISSE KODU", "SEMBOL", "KOD"}:
+            if code.replace(".", "").isalnum():
+                symbols.add(code)
+
+    if not symbols:
+        raise RuntimeError("HISSELERIM sayfasinda hisse kodu bulunamadi.")
+    return symbols
+
+
+def takip_listesini_oku():
+    """Portfoy Excel'ini GitHub'dan okur. Hata halinde None doner (cikislar kapali)."""
+    token = os.environ.get("AI_DESK_DISPATCH_TOKEN", "").strip()
+    if not token:
+        print("UYARI: AI_DESK_DISPATCH_TOKEN yok; portfoy listesi okunamadi.")
+        return None
+
+    url = f"https://api.github.com/repos/{TAKIP_REPO}/contents/{TAKIP_DOSYA}"
+    headers = {
+        "Authorization": f"Bearer {token}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    try:
+        response = requests.get(url, headers=headers, params={"ref": "main"}, timeout=30)
+        response.raise_for_status()
+        result = response.json()
+        if result.get("encoding") != "base64" or not result.get("content"):
+            raise RuntimeError("GitHub Excel icerigi base64 olarak donmedi.")
+        import base64
+        raw = base64.b64decode(result["content"])
+        symbols = _xlsx_hisse_kodlarini_oku(raw)
+        print(f"Takip listesi okundu: {len(symbols)} hisse ({', '.join(sorted(symbols))})")
+        return symbols
+    except Exception as error:
+        print(f"UYARI: Takip Excel'i okunamadi: {error}")
+        print("Guvenlik nedeniyle portfoy disi para cikislari gonderilmeyecek.")
+        return None
+
+
 def main():
     print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 5 DK HAREKET")
     simdi = datetime.now(timezone.utc)
@@ -226,6 +358,9 @@ def main():
 
     print("Para girisi hissesi:", len(girisler))
     print("Para cikisi hissesi:", len(cikislar))
+
+    # Para girisleri tum hisselerde izlenir; para cikislari yalnizca portfoydekilerde.
+    takip_hisseleri = takip_listesini_oku()
 
     durum = durum_oku()
     history = durum.get("history", [])
@@ -262,6 +397,11 @@ def main():
     yeni_active = {}
 
     def hareketi_degerlendir(kod, yon, tutar, item):
+        # Portfoy disindaki cikislar tamamen atlanir; girislerde boyle bir filtre yoktur.
+        if yon == "OUT" and (takip_hisseleri is None or kod not in takip_hisseleri):
+            print(f"{kod}: Portfoyde degil veya takip listesi okunamadi; para cikisi bildirimi atlandi.")
+            return
+
         alan = "inflow" if yon == "IN" else "outflow"
         anahtar = f"{yon}:{kod}"
         piy = piyasa(kod)
