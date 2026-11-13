@@ -375,43 +375,90 @@
         "PETKM": 4.83,
         "TRMET": 4.56
       }
+    },
+    {
+      "time": "2026-11-13T08:05:28.138247+00:00",
+      "inflow": {
+        "THYAO": 73.47,
+        "EUPWR": 23.97,
+        "CWENE": 16.32,
+        "HEDEF": 11.48,
+        "EREGL": 8.98,
+        "AKSEN": 8.92,
+        "KCHOL": 8.26,
+        "EKGYO": 4.34,
+        "LIDER": 4.22,
+        "AYGAZ": 3.52,
+        "TUKAS": 3.1,
+        "TURSG": 2.91,
+        "MIATK": 2.45,
+        "MGROS": 2.41,
+        "GESAN": 2.39,
+        "ALKLC": 2.2,
+        "MARTI": 2.11,
+        "BSOKE": 2.08,
+        "GEREL": 2.08,
+        "TMPOL": 2.06
+      },
+      "outflow": {
+        "ASELS": 96.17,
+        "ASTOR": 72.94,
+        "TUPRS": 61.74,
+        "KTLEV": 40.19,
+        "KRDMB": 29.85,
+        "GLRMK": 17.45,
+        "TRALT": 13.6,
+        "EFOR": 11.6,
+        "CVKMD": 10.2,
+        "SISE": 10.02,
+        "BIMAS": 8.86,
+        "PASEU": 7.43,
+        "MAGEN": 7.29,
+        "ISCTR": 6.46,
+        "PETKM": 5.39,
+        "YKBNK": 5.25,
+        "ARCLK": 5.16,
+        "PATEK": 5.1,
+        "TRMET": 4.94,
+        "TAVHL": 4.57
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-11-12T10:42:02.422991+00:00",
-      "amount": 58.37,
-      "threshold": 11.95
+      "amount": 73.47,
+      "threshold": 12.22
     },
     "IN:EUPWR": {
       "since": "2026-11-13T07:05:33.730276+00:00",
-      "amount": 24.3,
+      "amount": 23.97,
       "threshold": 5.0
     },
     "IN:CWENE": {
       "since": "2026-11-13T07:35:26.231378+00:00",
-      "amount": 17.65,
+      "amount": 16.32,
       "threshold": 5.0
     },
     "IN:HEDEF": {
       "since": "2026-11-13T07:10:30.927080+00:00",
-      "amount": 14.16,
+      "amount": 11.48,
       "threshold": 5.0
     },
     "IN:EREGL": {
       "since": "2026-11-13T08:00:48.311912+00:00",
-      "amount": 10.26,
+      "amount": 8.98,
       "threshold": 5.0
     },
     "IN:AKSEN": {
       "since": "2026-11-13T07:35:26.231378+00:00",
-      "amount": 8.72,
+      "amount": 8.92,
       "threshold": 5.0
     },
-    "IN:GARAN": {
-      "since": "2026-11-13T08:00:48.311912+00:00",
-      "amount": 6.48,
-      "threshold": 5.0
+    "IN:KCHOL": {
+      "since": "2026-11-13T08:05:28.138247+00:00",
+      "amount": 8.26,
+      "threshold": 7.7
     }
   },
   "last_alert": {
