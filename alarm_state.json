@@ -1080,97 +1080,149 @@
         "PASEU": 10.51,
         "TUKAS": 8.94
       }
+    },
+    {
+      "time": "2026-11-13T12:00:51.837265+00:00",
+      "inflow": {
+        "THYAO": 272.8,
+        "ASELS": 87.97,
+        "EREGL": 84.84,
+        "EUPWR": 65.96,
+        "BIMAS": 39.43,
+        "KCHOL": 36.78,
+        "FROTO": 32.8,
+        "TTKOM": 28.46,
+        "AKSA": 11.64,
+        "TCKRC": 10.02,
+        "SELEC": 9.99,
+        "ENJSA": 9.91,
+        "PGSUS": 8.48,
+        "MPARK": 7.33,
+        "AKSEN": 6.82,
+        "AKFIS": 6.17,
+        "ULKER": 5.24,
+        "LIDER": 5.15,
+        "MGROS": 4.73,
+        "ODINE": 4.27
+      },
+      "outflow": {
+        "TUPRS": 153.41,
+        "ASTOR": 148.88,
+        "KTLEV": 46.62,
+        "ISCTR": 43.21,
+        "EFOR": 41.17,
+        "RALYH": 36.15,
+        "KRDMB": 34.29,
+        "SASA": 31.84,
+        "GLRMK": 30.49,
+        "GARAN": 28.49,
+        "AKBNK": 27.11,
+        "TKFEN": 21.8,
+        "YKBNK": 17.08,
+        "KRDMD": 15.97,
+        "PASEU": 12.01,
+        "ORZAX": 11.61,
+        "TOASO": 11.38,
+        "TUKAS": 11.01,
+        "SISE": 9.96,
+        "EKGYO": 8.42
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-11-12T10:42:02.422991+00:00",
-      "amount": 265.73,
-      "threshold": 27.32
-    },
-    "IN:EREGL": {
-      "since": "2026-11-13T08:00:48.311912+00:00",
-      "amount": 88.42,
-      "threshold": 9.61
+      "amount": 272.8,
+      "threshold": 27.55
     },
     "IN:ASELS": {
       "since": "2026-11-13T11:50:30.618155+00:00",
-      "amount": 87.09,
-      "threshold": 37.14
+      "amount": 87.97,
+      "threshold": 37.23
+    },
+    "IN:EREGL": {
+      "since": "2026-11-13T08:00:48.311912+00:00",
+      "amount": 84.84,
+      "threshold": 9.78
     },
     "IN:EUPWR": {
       "since": "2026-11-13T07:05:33.730276+00:00",
-      "amount": 63.3,
-      "threshold": 6.19
+      "amount": 65.96,
+      "threshold": 6.25
     },
     "IN:BIMAS": {
       "since": "2026-11-13T11:45:41.840703+00:00",
-      "amount": 45.28,
-      "threshold": 11.05
+      "amount": 39.43,
+      "threshold": 11.65
     },
     "IN:KCHOL": {
       "since": "2026-11-13T08:05:28.138247+00:00",
-      "amount": 38.8,
-      "threshold": 27.4
+      "amount": 36.78,
+      "threshold": 27.53
     },
     "IN:FROTO": {
       "since": "2026-11-13T10:00:51.447285+00:00",
-      "amount": 33.2,
+      "amount": 32.8,
       "threshold": 5.0
     },
     "IN:TTKOM": {
       "since": "2026-11-13T09:00:52.828634+00:00",
-      "amount": 28.1,
+      "amount": 28.46,
       "threshold": 5.0
     },
     "IN:AKSA": {
       "since": "2026-11-13T09:40:33.367464+00:00",
-      "amount": 11.48,
+      "amount": 11.64,
       "threshold": 5.0
     },
     "IN:TCKRC": {
       "since": "2026-11-13T11:50:30.618155+00:00",
-      "amount": 9.22,
-      "threshold": 5.0
-    },
-    "IN:ENJSA": {
-      "since": "2026-11-13T10:30:41.474523+00:00",
-      "amount": 9.11,
+      "amount": 10.02,
       "threshold": 5.0
     },
     "IN:SELEC": {
       "since": "2026-11-13T10:12:59.044168+00:00",
-      "amount": 8.18,
+      "amount": 9.99,
       "threshold": 5.0
     },
-    "IN:MPARK": {
-      "since": "2026-11-13T11:10:44.049183+00:00",
-      "amount": 7.38,
+    "IN:ENJSA": {
+      "since": "2026-11-13T10:30:41.474523+00:00",
+      "amount": 9.91,
       "threshold": 5.0
     },
     "IN:PGSUS": {
       "since": "2026-11-13T11:40:32.781976+00:00",
-      "amount": 6.75,
+      "amount": 8.48,
+      "threshold": 5.0
+    },
+    "IN:MPARK": {
+      "since": "2026-11-13T11:10:44.049183+00:00",
+      "amount": 7.33,
+      "threshold": 5.0
+    },
+    "IN:AKSEN": {
+      "since": "2026-11-13T12:00:51.837265+00:00",
+      "amount": 6.82,
       "threshold": 5.0
     },
     "IN:AKFIS": {
       "since": "2026-11-13T09:40:33.367464+00:00",
-      "amount": 6.1,
-      "threshold": 5.0
-    },
-    "IN:CCOLA": {
-      "since": "2026-11-13T11:10:44.049183+00:00",
-      "amount": 5.12,
+      "amount": 6.17,
       "threshold": 5.0
     },
     "IN:ULKER": {
       "since": "2026-11-13T11:10:44.049183+00:00",
-      "amount": 5.12,
+      "amount": 5.24,
+      "threshold": 5.0
+    },
+    "IN:LIDER": {
+      "since": "2026-11-13T12:00:51.837265+00:00",
+      "amount": 5.15,
       "threshold": 5.0
     },
     "OUT:TOASO": {
       "since": "2026-11-13T09:40:33.367464+00:00",
-      "amount": 11.51,
+      "amount": 11.38,
       "threshold": 5.0
     }
   },
