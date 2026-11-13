@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-13T11:55:24.641658+00:00",
-      "inflow": {
-        "THYAO": 265.73,
-        "EREGL": 88.42,
-        "ASELS": 87.09,
-        "EUPWR": 63.3,
-        "BIMAS": 45.28,
-        "KCHOL": 38.8,
-        "FROTO": 33.2,
-        "TTKOM": 28.1,
-        "AKSA": 11.48,
-        "TCKRC": 9.22,
-        "ENJSA": 9.11,
-        "SELEC": 8.18,
-        "MPARK": 7.38,
-        "PGSUS": 6.75,
-        "AKFIS": 6.1,
-        "CCOLA": 5.12,
-        "ULKER": 5.12,
-        "LIDER": 4.69,
-        "MGROS": 4.5,
-        "SKBNK": 4.5
-      },
-      "outflow": {
-        "TUPRS": 149.55,
-        "ASTOR": 147.14,
-        "KTLEV": 46.43,
-        "ISCTR": 40.9,
-        "EFOR": 40.25,
-        "RALYH": 36.15,
-        "GARAN": 35.34,
-        "KRDMB": 34.25,
-        "AKBNK": 33.22,
-        "SASA": 31.97,
-        "GLRMK": 30.02,
-        "YKBNK": 27.64,
-        "TKFEN": 21.79,
-        "KRDMD": 17.73,
-        "TRALT": 16.09,
-        "ORZAX": 11.65,
-        "TOASO": 11.51,
-        "SISE": 10.88,
-        "PASEU": 10.51,
-        "TUKAS": 8.94
-      }
-    },
-    {
       "time": "2026-11-13T12:00:51.837265+00:00",
       "inflow": {
         "THYAO": 272.8,
@@ -1691,108 +1644,160 @@
         "KCHOL": 12.74,
         "HALKB": 12.35
       }
+    },
+    {
+      "time": "2026-11-13T14:55:27.721955+00:00",
+      "inflow": {
+        "THYAO": 223.6,
+        "EREGL": 123.17,
+        "EUPWR": 85.27,
+        "ASELS": 85.15,
+        "BIMAS": 60.13,
+        "TRALT": 36.6,
+        "TTKOM": 32.02,
+        "SAHOL": 30.69,
+        "TCKRC": 26.57,
+        "ENJSA": 25.91,
+        "ENKAI": 16.0,
+        "MPARK": 15.91,
+        "CCOLA": 14.09,
+        "AKSA": 13.18,
+        "AKFIS": 12.94,
+        "BRSAN": 11.8,
+        "FROTO": 9.95,
+        "SELEC": 9.37,
+        "METRO": 6.44,
+        "TAVHL": 6.19
+      },
+      "outflow": {
+        "ASTOR": 293.93,
+        "TUPRS": 79.89,
+        "ISCTR": 78.83,
+        "KTLEV": 50.26,
+        "TKFEN": 49.89,
+        "KRDMB": 40.13,
+        "EFOR": 37.58,
+        "RALYH": 36.15,
+        "YKBNK": 35.89,
+        "HEDEF": 34.03,
+        "AKBNK": 32.91,
+        "SASA": 29.59,
+        "KCHOL": 23.49,
+        "TUKAS": 22.71,
+        "PETKM": 17.4,
+        "PASEU": 16.13,
+        "TOASO": 14.75,
+        "ORZAX": 13.82,
+        "HALKB": 13.22,
+        "YEOTK": 12.39
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-11-12T10:42:02.422991+00:00",
-      "amount": 230.39,
-      "threshold": 41.55
+      "amount": 223.6,
+      "threshold": 42.18
     },
     "IN:EREGL": {
       "since": "2026-11-13T08:00:48.311912+00:00",
-      "amount": 118.05,
-      "threshold": 13.36
+      "amount": 123.17,
+      "threshold": 13.49
     },
     "IN:EUPWR": {
       "since": "2026-11-13T07:05:33.730276+00:00",
-      "amount": 84.91,
-      "threshold": 7.46
+      "amount": 85.27,
+      "threshold": 7.5
     },
     "IN:ASELS": {
       "since": "2026-11-13T11:50:30.618155+00:00",
-      "amount": 76.27,
-      "threshold": 58.86
+      "amount": 85.15,
+      "threshold": 59.14
     },
     "IN:BIMAS": {
       "since": "2026-11-13T13:20:38.696589+00:00",
-      "amount": 54.79,
-      "threshold": 18.61
+      "amount": 60.13,
+      "threshold": 18.71
     },
     "IN:TRALT": {
       "since": "2026-11-13T12:20:35.856285+00:00",
-      "amount": 36.83,
-      "threshold": 15.17
+      "amount": 36.6,
+      "threshold": 15.25
     },
     "IN:TTKOM": {
       "since": "2026-11-13T09:00:52.828634+00:00",
-      "amount": 30.34,
+      "amount": 32.02,
       "threshold": 5.0
     },
     "IN:SAHOL": {
       "since": "2026-11-13T13:40:31.031864+00:00",
-      "amount": 29.34,
-      "threshold": 9.47
+      "amount": 30.69,
+      "threshold": 9.56
     },
     "IN:TCKRC": {
       "since": "2026-11-13T11:50:30.618155+00:00",
-      "amount": 27.1,
+      "amount": 26.57,
       "threshold": 5.0
     },
     "IN:ENJSA": {
       "since": "2026-11-13T10:30:41.474523+00:00",
-      "amount": 26.33,
+      "amount": 25.91,
       "threshold": 5.0
     },
     "IN:ENKAI": {
       "since": "2026-11-13T13:00:58.636014+00:00",
-      "amount": 16.16,
+      "amount": 16.0,
       "threshold": 5.0
     },
     "IN:MPARK": {
       "since": "2026-11-13T11:10:44.049183+00:00",
-      "amount": 15.97,
+      "amount": 15.91,
       "threshold": 5.0
     },
     "IN:CCOLA": {
       "since": "2026-11-13T12:50:32.552340+00:00",
-      "amount": 15.35,
+      "amount": 14.09,
       "threshold": 5.0
     },
     "IN:AKSA": {
       "since": "2026-11-13T09:40:33.367464+00:00",
-      "amount": 12.6,
-      "threshold": 5.0
-    },
-    "IN:BRSAN": {
-      "since": "2026-11-13T13:40:31.031864+00:00",
-      "amount": 10.48,
+      "amount": 13.18,
       "threshold": 5.0
     },
     "IN:AKFIS": {
       "since": "2026-11-13T09:40:33.367464+00:00",
-      "amount": 10.23,
+      "amount": 12.94,
+      "threshold": 5.0
+    },
+    "IN:BRSAN": {
+      "since": "2026-11-13T13:40:31.031864+00:00",
+      "amount": 11.8,
       "threshold": 5.0
     },
     "IN:FROTO": {
       "since": "2026-11-13T10:00:51.447285+00:00",
-      "amount": 9.48,
-      "threshold": 6.46
+      "amount": 9.95,
+      "threshold": 6.49
     },
     "IN:SELEC": {
       "since": "2026-11-13T10:12:59.044168+00:00",
-      "amount": 9.36,
+      "amount": 9.37,
       "threshold": 5.0
     },
     "IN:METRO": {
       "since": "2026-11-13T14:50:35.958521+00:00",
-      "amount": 6.51,
+      "amount": 6.44,
+      "threshold": 5.0
+    },
+    "IN:TAVHL": {
+      "since": "2026-11-13T14:55:27.721955+00:00",
+      "amount": 6.19,
       "threshold": 5.0
     },
     "OUT:TOASO": {
       "since": "2026-11-13T14:50:35.958521+00:00",
-      "amount": 13.13,
-      "threshold": 5.62
+      "amount": 14.75,
+      "threshold": 5.66
     }
   },
   "last_alert": {
@@ -1921,7 +1926,8 @@
     "IN:AKFIS": "2026-11-13T14:35:28.980104+00:00",
     "IN:ENJSA": "2026-11-13T14:35:28.980104+00:00",
     "IN:CCOLA": "2026-11-13T14:35:28.980104+00:00",
-    "IN:TAVHL": "2026-11-13T14:30:47.365125+00:00"
+    "IN:TAVHL": "2026-11-13T14:30:47.365125+00:00",
+    "IN:METRO": "2026-11-13T14:55:27.721955+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 9.74,
@@ -2012,6 +2018,7 @@
     "IN:AKFIS": 10.01,
     "IN:ENJSA": 27.39,
     "IN:CCOLA": 10.1,
-    "IN:TAVHL": 5.68
+    "IN:TAVHL": 5.68,
+    "IN:METRO": 6.44
   }
 }
