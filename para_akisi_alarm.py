@@ -361,11 +361,11 @@ def main():
     print("API HAM VERI:", json.dumps(data, ensure_ascii=False)[:12000])
     if data.get("success") is not True:
         raise RuntimeError("API basari bilgisi dogrulanamadi.")
-    if data.get("veriDurdu") is True:
     print("VERIDURDU:", data.get("veriDurdu"))
     print("VERIDURUMU:", data.get("veriDurumu"))
-        raise RuntimeError("Kaynak verisi durmus; islem durduruldu.")
 
+    if data.get("veriDurdu") is True:
+        raise RuntimeError("Kaynak verisi durmus; islem durduruldu.")
     girisler = data.get("inflow")
     cikislar = data.get("outflow")
     if not isinstance(girisler, list) or not isinstance(cikislar, list):
