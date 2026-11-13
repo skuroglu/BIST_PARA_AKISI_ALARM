@@ -93,22 +93,94 @@
         "SISE": 2.23,
         "TCELL": 2.08
       }
+    },
+    {
+      "time": "2026-11-13T07:35:26.231378+00:00",
+      "inflow": {
+        "THYAO": 35.98,
+        "HEDEF": 14.18,
+        "CWENE": 12.19,
+        "EUPWR": 11.98,
+        "SASA": 10.2,
+        "EREGL": 10.15,
+        "AKSEN": 8.21,
+        "GARAN": 7.61,
+        "AKBNK": 4.85,
+        "ISCTR": 4.48,
+        "MIATK": 3.42,
+        "AYGAZ": 2.6,
+        "TOASO": 2.33,
+        "AKSA": 2.31,
+        "GEREL": 2.16,
+        "ODINE": 2.14,
+        "TUKAS": 2.07,
+        "ALKLC": 1.99,
+        "HOROZ": 1.96,
+        "KATMR": 1.78
+      },
+      "outflow": {
+        "TUPRS": 64.62,
+        "ASELS": 60.7,
+        "ASTOR": 51.76,
+        "KCHOL": 46.03,
+        "KTLEV": 40.66,
+        "KRDMB": 33.47,
+        "BIMAS": 21.88,
+        "GLRMK": 11.29,
+        "SISE": 8.96,
+        "MAGEN": 6.02,
+        "EFOR": 4.79,
+        "PATEK": 4.75,
+        "KRDMD": 4.43,
+        "PGSUS": 4.08,
+        "VESTL": 3.89,
+        "YKBNK": 3.77,
+        "CVKMD": 3.72,
+        "FZLGY": 3.7,
+        "BETAE": 3.4,
+        "INFO": 3.38
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-11-12T10:42:02.422991+00:00",
-      "amount": 68.31,
+      "amount": 35.98,
+      "threshold": 9.59
+    },
+    "IN:HEDEF": {
+      "since": "2026-11-13T07:10:30.927080+00:00",
+      "amount": 14.18,
+      "threshold": 5.0
+    },
+    "IN:CWENE": {
+      "since": "2026-11-13T07:35:26.231378+00:00",
+      "amount": 12.19,
       "threshold": 5.0
     },
     "IN:EUPWR": {
       "since": "2026-11-13T07:05:33.730276+00:00",
-      "amount": 15.49,
+      "amount": 11.98,
       "threshold": 5.0
     },
-    "IN:HEDEF": {
-      "since": "2026-11-13T07:10:30.927080+00:00",
-      "amount": 5.0,
+    "IN:SASA": {
+      "since": "2026-11-13T07:35:26.231378+00:00",
+      "amount": 10.2,
+      "threshold": 5.0
+    },
+    "IN:EREGL": {
+      "since": "2026-11-13T07:35:26.231378+00:00",
+      "amount": 10.15,
+      "threshold": 5.0
+    },
+    "IN:AKSEN": {
+      "since": "2026-11-13T07:35:26.231378+00:00",
+      "amount": 8.21,
+      "threshold": 5.0
+    },
+    "IN:GARAN": {
+      "since": "2026-11-13T07:35:26.231378+00:00",
+      "amount": 7.61,
       "threshold": 5.0
     }
   },
