@@ -362,6 +362,8 @@ def main():
     if data.get("success") is not True:
         raise RuntimeError("API basari bilgisi dogrulanamadi.")
     if data.get("veriDurdu") is True:
+    print("VERIDURDU:", data.get("veriDurdu"))
+    print("VERIDURUMU:", data.get("veriDurumu"))
         raise RuntimeError("Kaynak verisi durmus; islem durduruldu.")
 
     girisler = data.get("inflow")
