@@ -46,15 +46,56 @@
         "ANELE": 1.05,
         "PEKGY": 1.04
       }
+    },
+    {
+      "time": "2026-11-16T07:05:25.648854+00:00",
+      "inflow": {
+        "PGSUS": 4.84,
+        "GESAN": 4.33,
+        "FROTO": 4.24,
+        "MIATK": 3.37,
+        "GLRMK": 2.62,
+        "BTCIM": 1.77,
+        "BALSU": 1.62,
+        "MRGYO": 1.58,
+        "KARCL": 1.49,
+        "IHLAS": 1.36,
+        "ISKPL": 1.28,
+        "TCKRC": 1.22,
+        "CWENE": 1.19,
+        "IZFAS": 1.12,
+        "SEGMN": 1.04,
+        "BINHO": 0.94,
+        "INFO": 0.94,
+        "SISE": 0.87,
+        "YEOTK": 0.86,
+        "OZATD": 0.75
+      },
+      "outflow": {
+        "KCHOL": 50.91,
+        "ASELS": 32.03,
+        "ASTOR": 23.05,
+        "TUPRS": 22.55,
+        "GARAN": 18.79,
+        "THYAO": 16.6,
+        "EREGL": 10.93,
+        "KTLEV": 10.55,
+        "YKBNK": 7.92,
+        "BIMAS": 7.24,
+        "SASA": 5.03,
+        "EUPWR": 3.98,
+        "KLRHO": 3.88,
+        "EKGYO": 3.14,
+        "ISVEA": 2.72,
+        "ENKAI": 2.58,
+        "IEYHO": 2.58,
+        "SARAE": 2.58,
+        "BRSAN": 2.57,
+        "SELEC": 2.53
+      }
     }
   ],
-  "active": {
-    "IN:KTLEV": {
-      "since": "2026-11-16T07:01:01.959582+00:00",
-      "amount": 20.81,
-      "threshold": 15.68
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
