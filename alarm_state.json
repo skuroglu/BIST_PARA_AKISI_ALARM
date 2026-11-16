@@ -563,42 +563,74 @@
         "SAHOL": 7.4,
         "PETKM": 7.38
       }
+    },
+    {
+      "time": "2026-11-16T08:00:53.948843+00:00",
+      "inflow": {
+        "BIMAS": 20.48,
+        "SASA": 19.5,
+        "INFO": 5.9,
+        "GESAN": 5.37,
+        "MIATK": 4.88,
+        "MGROS": 4.37,
+        "OTKAR": 4.25,
+        "BRSAN": 3.91,
+        "FROTO": 3.66,
+        "ISKPL": 3.31,
+        "ALCAR": 2.73,
+        "HDFGS": 2.54,
+        "IZFAS": 2.48,
+        "MARTI": 2.48,
+        "TUKAS": 2.29,
+        "PGSUS": 2.23,
+        "EREGL": 2.22,
+        "IHLAS": 2.21,
+        "BSOKE": 2.19,
+        "BTCIM": 2.14
+      },
+      "outflow": {
+        "ASELS": 183.61,
+        "KCHOL": 113.05,
+        "ASTOR": 36.63,
+        "AKBNK": 28.4,
+        "THYAO": 27.82,
+        "YKBNK": 24.98,
+        "TUPRS": 24.18,
+        "HEDEF": 22.33,
+        "SARAE": 19.52,
+        "SISE": 17.83,
+        "GARAN": 14.38,
+        "EKGYO": 12.16,
+        "EUPWR": 10.81,
+        "SELEC": 10.2,
+        "CVKMD": 9.17,
+        "KRDMD": 9.12,
+        "EFOR": 8.87,
+        "ISCTR": 8.87,
+        "ALARK": 7.95,
+        "KTLEV": 7.71
+      }
     }
   ],
   "active": {
     "IN:BIMAS": {
       "since": "2026-11-16T07:45:31.764577+00:00",
-      "amount": 24.9,
-      "threshold": 5.0
+      "amount": 20.48,
+      "threshold": 5.85
     },
     "IN:SASA": {
       "since": "2026-11-16T07:55:25.249037+00:00",
-      "amount": 8.95,
-      "threshold": 5.0
-    },
-    "IN:MGROS": {
-      "since": "2026-11-16T07:30:45.877541+00:00",
-      "amount": 6.13,
+      "amount": 19.5,
       "threshold": 5.0
     },
     "IN:INFO": {
       "since": "2026-11-16T07:35:24.355458+00:00",
-      "amount": 5.86,
-      "threshold": 5.0
-    },
-    "IN:MIATK": {
-      "since": "2026-11-16T07:40:32.300771+00:00",
-      "amount": 5.41,
+      "amount": 5.9,
       "threshold": 5.0
     },
     "IN:GESAN": {
       "since": "2026-11-16T07:50:34.962164+00:00",
-      "amount": 5.36,
-      "threshold": 5.0
-    },
-    "IN:BTCIM": {
-      "since": "2026-11-16T07:15:34.239804+00:00",
-      "amount": 5.16,
+      "amount": 5.37,
       "threshold": 5.0
     }
   },
