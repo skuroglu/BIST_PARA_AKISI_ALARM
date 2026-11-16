@@ -93,6 +93,53 @@
         "BRSAN": 2.57,
         "SELEC": 2.53
       }
+    },
+    {
+      "time": "2026-11-16T07:10:38.701556+00:00",
+      "inflow": {
+        "GESAN": 3.96,
+        "PGSUS": 3.66,
+        "MRGYO": 2.73,
+        "AKBNK": 2.31,
+        "TURSG": 2.16,
+        "IZFAS": 1.99,
+        "FROTO": 1.88,
+        "INFO": 1.75,
+        "GLRMK": 1.74,
+        "SEGMN": 1.5,
+        "KARCL": 1.49,
+        "BALSU": 1.39,
+        "MIATK": 1.24,
+        "IHLAS": 1.18,
+        "TCKRC": 1.07,
+        "EFOR": 1.05,
+        "CCOLA": 1.03,
+        "HDFGS": 1.01,
+        "EGEGY": 0.99,
+        "ENERY": 0.93
+      },
+      "outflow": {
+        "ASELS": 93.97,
+        "KCHOL": 75.87,
+        "ASTOR": 26.95,
+        "GARAN": 26.78,
+        "TUPRS": 26.09,
+        "THYAO": 14.31,
+        "EREGL": 12.32,
+        "TRALT": 8.67,
+        "YKBNK": 6.99,
+        "KTLEV": 6.35,
+        "SASA": 6.0,
+        "KLRHO": 4.81,
+        "SELEC": 4.79,
+        "BIMAS": 4.72,
+        "TCELL": 4.48,
+        "SAHOL": 4.45,
+        "ENKAI": 4.38,
+        "TTKOM": 4.11,
+        "EUPWR": 3.98,
+        "GUNDG": 3.93
+      }
     }
   ],
   "active": {},
