@@ -422,32 +422,84 @@
         "TTKOM": 7.19,
         "ENKAI": 6.99
       }
+    },
+    {
+      "time": "2026-11-16T07:45:31.764577+00:00",
+      "inflow": {
+        "BIMAS": 12.02,
+        "BTCIM": 8.72,
+        "MGROS": 6.5,
+        "OTKAR": 5.81,
+        "INFO": 5.59,
+        "MIATK": 5.46,
+        "GESAN": 4.96,
+        "FROTO": 3.85,
+        "BRSAN": 3.51,
+        "TRALT": 3.38,
+        "ISKPL": 2.43,
+        "IZFAS": 2.19,
+        "HDFGS": 2.14,
+        "ENERY": 2.04,
+        "MARTI": 1.99,
+        "TOASO": 1.93,
+        "PGSUS": 1.88,
+        "IHLAS": 1.81,
+        "FZLGY": 1.76,
+        "MRGYO": 1.74
+      },
+      "outflow": {
+        "ASELS": 195.7,
+        "KCHOL": 136.85,
+        "ASTOR": 50.66,
+        "AKBNK": 44.06,
+        "HEDEF": 26.46,
+        "THYAO": 26.17,
+        "SISE": 19.18,
+        "YKBNK": 18.99,
+        "ISCTR": 16.05,
+        "SAHOL": 14.24,
+        "SARAE": 13.89,
+        "GARAN": 13.3,
+        "TUPRS": 12.71,
+        "EKGYO": 11.85,
+        "SELEC": 9.61,
+        "TCELL": 8.57,
+        "TTKOM": 8.45,
+        "EUPWR": 8.06,
+        "KRDMD": 7.96,
+        "KTLEV": 7.28
+      }
     }
   ],
   "active": {
+    "IN:BIMAS": {
+      "since": "2026-11-16T07:45:31.764577+00:00",
+      "amount": 12.02,
+      "threshold": 5.0
+    },
     "IN:BTCIM": {
       "since": "2026-11-16T07:15:34.239804+00:00",
-      "amount": 7.03,
+      "amount": 8.72,
       "threshold": 5.0
     },
     "IN:MGROS": {
       "since": "2026-11-16T07:30:45.877541+00:00",
-      "amount": 6.06,
+      "amount": 6.5,
       "threshold": 5.0
     },
     "IN:OTKAR": {
       "since": "2026-11-16T07:40:32.300771+00:00",
-      "amount": 5.84,
-      "threshold": 5.0
-    },
-    "IN:MIATK": {
-      "since": "2026-11-16T07:40:32.300771+00:00",
-      "amount": 5.45,
+      "amount": 5.81,
       "threshold": 5.0
     },
     "IN:INFO": {
       "since": "2026-11-16T07:35:24.355458+00:00",
-      "amount": 5.35,
+      "amount": 5.59,
+      "threshold": 5.0
+    },
+    "IN:MIATK": {
+      "since": "2026-11-16T07:40:32.300771+00:00",
+      "amount": 5.46,
       "threshold": 5.0
     }
   },
@@ -578,7 +630,9 @@
     "IN:ENJSA": "2026-11-13T14:35:28.980104+00:00",
     "IN:CCOLA": "2026-11-13T14:35:28.980104+00:00",
     "IN:TAVHL": "2026-11-13T14:30:47.365125+00:00",
-    "IN:METRO": "2026-11-13T14:55:27.721955+00:00"
+    "IN:METRO": "2026-11-13T14:55:27.721955+00:00",
+    "IN:OTKAR": "2026-11-16T07:45:31.764577+00:00",
+    "IN:MIATK": "2026-11-16T07:45:31.764577+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 9.74,
@@ -670,6 +724,8 @@
     "IN:ENJSA": 27.39,
     "IN:CCOLA": 10.1,
     "IN:TAVHL": 5.68,
-    "IN:METRO": 6.44
+    "IN:METRO": 6.44,
+    "IN:OTKAR": 5.81,
+    "IN:MIATK": 5.46
   }
 }
