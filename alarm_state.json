@@ -610,52 +610,94 @@
         "PETKM": 7.86,
         "EKGYO": 7.44
       }
+    },
+    {
+      "time": "2026-11-17T08:25:25.876236+00:00",
+      "inflow": {
+        "KTLEV": 72.13,
+        "THYAO": 34.79,
+        "GARAN": 29.36,
+        "TCELL": 23.81,
+        "SARAE": 11.06,
+        "OZATD": 6.79,
+        "BRSAN": 5.71,
+        "BETAE": 5.18,
+        "METEN": 3.92,
+        "LYDYE": 3.58,
+        "ENERY": 3.48,
+        "PEKGY": 3.25,
+        "IEYHO": 3.0,
+        "SEGMN": 2.8,
+        "FZLGY": 2.7,
+        "GLRMK": 2.66,
+        "MANAS": 2.54,
+        "GESAN": 2.52,
+        "KARCL": 2.42,
+        "TUKAS": 2.36
+      },
+      "outflow": {
+        "ASELS": 250.82,
+        "KCHOL": 170.0,
+        "TUPRS": 152.4,
+        "AKBNK": 32.67,
+        "ISCTR": 31.97,
+        "HEDEF": 26.93,
+        "PGSUS": 26.64,
+        "YKBNK": 24.14,
+        "ENKAI": 23.94,
+        "SAHOL": 22.51,
+        "SISE": 17.94,
+        "SASA": 17.76,
+        "PASEU": 12.45,
+        "ODINE": 12.2,
+        "VESTL": 9.63,
+        "TURSG": 9.35,
+        "EKGYO": 9.28,
+        "PETKM": 7.58,
+        "ARDYZ": 7.41,
+        "SELEC": 7.19
+      }
     }
   ],
   "active": {
     "IN:KTLEV": {
       "since": "2026-11-17T07:05:30.265651+00:00",
-      "amount": 67.44,
-      "threshold": 9.45
+      "amount": 72.13,
+      "threshold": 11.53
     },
     "IN:THYAO": {
       "since": "2026-11-17T07:35:25.218861+00:00",
-      "amount": 42.33,
-      "threshold": 17.98
+      "amount": 34.79,
+      "threshold": 18.65
     },
     "IN:GARAN": {
       "since": "2026-11-17T07:25:25.285656+00:00",
-      "amount": 29.96,
-      "threshold": 5.68
+      "amount": 29.36,
+      "threshold": 6.22
     },
     "IN:TCELL": {
       "since": "2026-11-17T08:00:54.358752+00:00",
-      "amount": 18.92,
+      "amount": 23.81,
       "threshold": 5.0
     },
     "IN:SARAE": {
       "since": "2026-11-17T07:05:30.265651+00:00",
-      "amount": 10.84,
-      "threshold": 5.0
-    },
-    "IN:PEKGY": {
-      "since": "2026-11-17T08:20:29.127345+00:00",
-      "amount": 7.15,
-      "threshold": 5.0
-    },
-    "IN:BRSAN": {
-      "since": "2026-11-17T08:15:31.982322+00:00",
-      "amount": 5.96,
+      "amount": 11.06,
       "threshold": 5.0
     },
     "IN:OZATD": {
       "since": "2026-11-17T08:00:54.358752+00:00",
-      "amount": 5.87,
+      "amount": 6.79,
+      "threshold": 5.0
+    },
+    "IN:BRSAN": {
+      "since": "2026-11-17T08:15:31.982322+00:00",
+      "amount": 5.71,
       "threshold": 5.0
     },
     "IN:BETAE": {
       "since": "2026-11-17T08:15:31.982322+00:00",
-      "amount": 5.42,
+      "amount": 5.18,
       "threshold": 5.0
     }
   },
