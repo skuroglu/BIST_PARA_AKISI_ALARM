@@ -350,26 +350,62 @@ def main():
         print("Telegram mesaji gonderilmedi; API ve eski veriler kontrol edilmedi.")
         return
 
-    r = requests.get(
-        URL,
-        headers={"User-Agent": "Mozilla/5.0", "Referer": "https://borsakaynak.com/"},
-        timeout=25
-    )
-    print("API HTTP:", r.status_code)
-    r.raise_for_status()
-    data = r.json()
-    print("API HAM VERI:", json.dumps(data, ensure_ascii=False)[:12000])
-    if data.get("success") is not True:
-        raise RuntimeError("API basari bilgisi dogrulanamadi.")
-    print("VERIDURDU:", data.get("veriDurdu"))
-    print("VERIDURUMU:", data.get("veriDurumu"))
+    # BorsaKaynak gecici olarak cevap vermezse veya eski veri bildirirse
+    # bu tur guvenli sekilde atlanir. Boylece GitHub Actions gereksiz yere
+    # kirmiziya dusmez ve eski veriden Telegram alarmi uretilmez.
+    try:
+        r = requests.get(
+            URL,
+            headers={"User-Agent": "Mozilla/5.0", "Referer": "https://borsakaynak.com/"},
+            timeout=25
+        )
+        print("API HTTP:", r.status_code)
+        r.raise_for_status()
+        data = r.json()
+    except requests.RequestException as error:
+        print(
+            "UYARI: BorsaKaynak API gecici olarak erisilemiyor; "
+            f"bu tur atlandi ({type(error).__name__}). Telegram alarmi gonderilmedi."
+        )
+        return
+    except ValueError:
+        print(
+            "UYARI: BorsaKaynak API gecerli JSON dondurmedi; "
+            "bu tur atlandi. Telegram alarmi gonderilmedi."
+        )
+        return
 
-    if data.get("veriDurdu") is True:
-        raise RuntimeError("Kaynak verisi durmus; islem durduruldu.")
+    if not isinstance(data, dict) or data.get("success") is not True:
+        print(
+            "UYARI: BorsaKaynak API veri basarisini dogrulamadi; "
+            "bu tur atlandi. Telegram alarmi gonderilmedi."
+        )
+        return
+
+    # API'nin eski surumdeki boolean alani ve yeni nested durum alani birlikte desteklenir.
+    veri_durumu = data.get("veriDurumu")
+    durum_durdu = (
+        isinstance(veri_durumu, dict)
+        and veri_durumu.get("durdu") is True
+    )
+    if data.get("veriDurdu") is True or durum_durdu:
+        son_veri = veri_durumu.get("sonVeriUtc") if isinstance(veri_durumu, dict) else None
+        neden = veri_durumu.get("neden") if isinstance(veri_durumu, dict) else None
+        print(
+            "UYARI: BorsaKaynak verisi guncel degil; bu tur guvenlik nedeniyle atlandi. "
+            f"Son veri: {son_veri or 'bilinmiyor'}; neden: {neden or 'kaynak eski veri bildirdi'}. "
+            "Telegram alarmi gonderilmedi."
+        )
+        return
+
     girisler = data.get("inflow")
     cikislar = data.get("outflow")
     if not isinstance(girisler, list) or not isinstance(cikislar, list):
-        raise RuntimeError("API giris/cikis listeleri bulunamadi.")
+        print(
+            "UYARI: BorsaKaynak giris/cikis listeleri eksik; "
+            "bu tur atlandi. Telegram alarmi gonderilmedi."
+        )
+        return
 
     if data.get("seansAcik") is not True:
         print("API seansi kapali bildiriyor; eski verilerle alarm uretilmedi.")
