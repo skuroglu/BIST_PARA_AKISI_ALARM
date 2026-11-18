@@ -1,10 +1,10 @@
+
 name: BIST Para Akisi Alarm
 
 on:
   schedule:
-    # UTC 07:00-14:45 her 15 dk = Turkiye 10:00-17:45
+    # Hafta ici 15 dakikada bir
     - cron: '*/15 7-14 * * 1-5'
-  workflow_dispatch:
 
 permissions:
   contents: write
