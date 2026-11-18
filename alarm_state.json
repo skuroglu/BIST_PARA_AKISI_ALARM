@@ -892,47 +892,99 @@
         "AYDEM": 6.73,
         "ALKLC": 5.87
       }
+    },
+    {
+      "time": "2026-11-18T08:45:35.612978+00:00",
+      "inflow": {
+        "THYAO": 113.91,
+        "ASELS": 89.88,
+        "GARAN": 14.32,
+        "SAHOL": 12.94,
+        "FROTO": 7.81,
+        "TEHOL": 7.08,
+        "GLRMK": 6.8,
+        "TCELL": 6.69,
+        "SISE": 5.71,
+        "KRDMD": 4.38,
+        "ULKER": 4.18,
+        "SASA": 3.8,
+        "OZATD": 3.77,
+        "TRMET": 2.83,
+        "VAKBN": 2.82,
+        "TMPOL": 2.58,
+        "YEOTK": 2.57,
+        "TKFEN": 2.55,
+        "ALARK": 2.41,
+        "PRZMA": 2.09
+      },
+      "outflow": {
+        "KCHOL": 143.75,
+        "TTKOM": 38.81,
+        "ASTOR": 37.93,
+        "KTLEV": 37.08,
+        "HEDEF": 36.81,
+        "ISCTR": 28.74,
+        "PASEU": 23.65,
+        "PGSUS": 17.92,
+        "MGROS": 15.08,
+        "AKBNK": 13.24,
+        "BIMAS": 12.59,
+        "KARCL": 11.05,
+        "TAVHL": 11.05,
+        "ODINE": 8.19,
+        "TCKRC": 7.88,
+        "TRALT": 7.75,
+        "YKBNK": 7.36,
+        "PETKM": 6.95,
+        "AYDEM": 6.45,
+        "ALKLC": 5.45
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-11-18T07:10:33.521107+00:00",
-      "amount": 96.67,
-      "threshold": 15.38
+      "amount": 113.91,
+      "threshold": 18.38
     },
     "IN:ASELS": {
       "since": "2026-11-18T07:10:33.521107+00:00",
-      "amount": 67.2,
-      "threshold": 17.11
+      "amount": 89.88,
+      "threshold": 19.1
     },
     "IN:GARAN": {
       "since": "2026-11-18T07:30:44.837555+00:00",
-      "amount": 17.51,
-      "threshold": 5.0
+      "amount": 14.32,
+      "threshold": 5.62
     },
     "IN:SAHOL": {
       "since": "2026-11-18T08:25:30.010223+00:00",
-      "amount": 14.2,
+      "amount": 12.94,
       "threshold": 5.0
     },
     "IN:FROTO": {
       "since": "2026-11-18T08:15:32.014811+00:00",
-      "amount": 9.11,
+      "amount": 7.81,
       "threshold": 5.0
     },
     "IN:TEHOL": {
       "since": "2026-11-18T07:15:36.797793+00:00",
-      "amount": 7.06,
-      "threshold": 5.0
-    },
-    "IN:ULKER": {
-      "since": "2026-11-18T08:10:36.636322+00:00",
-      "amount": 5.36,
+      "amount": 7.08,
       "threshold": 5.0
     },
     "IN:GLRMK": {
       "since": "2026-11-18T07:45:32.697806+00:00",
-      "amount": 5.2,
+      "amount": 6.8,
+      "threshold": 5.0
+    },
+    "IN:TCELL": {
+      "since": "2026-11-18T08:45:35.612978+00:00",
+      "amount": 6.69,
+      "threshold": 5.0
+    },
+    "IN:SISE": {
+      "since": "2026-11-18T08:45:35.612978+00:00",
+      "amount": 5.71,
       "threshold": 5.0
     }
   },
