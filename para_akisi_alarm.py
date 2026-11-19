@@ -12,7 +12,7 @@ STATE_FILE = Path("alarm_state.json")
 # Esikler sabit 50 milyon TL degil; hissenin tahmini gunluk islem hacmine gore hesaplanir.
 # Ornek: Gunluk 1 milyar TL islem hacmi olan hissede giris esigi 5 milyon TL olur.
 MIN_FLOW_TURNOVER_RATIO = 0.005       # Gunluk TL hacminin %0,50'si
-MIN_CHANGE_TURNOVER_RATIO = 0.001     # 5 dakikalik artisin gunluk TL hacminin %0,10'u
+MIN_CHANGE_TURNOVER_RATIO = 0.001     # 15 dakikalik artisin gunluk TL hacminin %0,10'u
 MIN_FLOW_FLOOR_MN = 5.0              # Dusuk hacimli hisseler icin alt sinir (milyon TL)
 MIN_CHANGE_FLOOR_MN = 2.0            # 5 dakikalik degisim alt siniri (milyon TL)
 STRONG_CHANGE_MULTIPLIER = 3.0       # Esigin 3 kati yeni guclu hareket sayilir
@@ -184,7 +184,7 @@ def yahoo_piyasa_verisi(kod):
 
 
 def esikleri_hesapla(piy):
-    """Hisseye ozel giris/cikis ve 5 dakikalik degisim esikleri."""
+    """Hisseye ozel giris/cikis ve 15 dakikalik degisim esikleri."""
     if not piy or not piy.get("daily_turnover_mn") or piy["daily_turnover_mn"] <= 0:
         return None
     gunluk_hacim = piy["daily_turnover_mn"]
@@ -342,7 +342,7 @@ def takip_listesini_oku():
 
 
 def main():
-    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 5 DK HAREKET")
+    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 15 DK HAREKET")
     simdi = datetime.now(timezone.utc)
     calis, neden = seans_kontrolu(simdi)
     print(neden)
@@ -438,8 +438,16 @@ def main():
     onceki = son_snapshot(history)
     onceki_zaman = durum_zamani(onceki.get("time")) if onceki else None
     onceki_yas_dk = (simdi - onceki_zaman).total_seconds() / 60 if onceki_zaman else None
-    onceki_gecerli = onceki is not None and onceki_yas_dk is not None and 0 <= onceki_yas_dk <= 10
-    print("5 dk karsilastirmasi:", "uygun" if onceki_gecerli else "onceki 5 dk kaydi yok/eskimis")
+    MAX_SNAPSHOT_AGE_MIN = 25  # 15 dk Cron araligi + olasi GitHub/Cron gecikmesi
+    onceki_gecerli = (
+        onceki is not None
+        and onceki_yas_dk is not None
+        and 0 <= onceki_yas_dk <= MAX_SNAPSHOT_AGE_MIN
+    )
+    print(
+        "15 dk karsilastirmasi:",
+        "uygun" if onceki_gecerli else "onceki 15 dk kaydi yok/eskimis"
+    )
 
     piyasa_cache = {}
 
@@ -475,7 +483,7 @@ def main():
             if onceki_tutar is not None:
                 onceki_tutar = float(onceki_tutar)
 
-        degisim_5dk = (tutar - onceki_tutar) if onceki_tutar is not None else None
+        degisim_15dk = (tutar - onceki_tutar) if onceki_tutar is not None else None
         fiyat_yuzde = gunluk_yuzde(item, piy)
         fiyat_teyit = (
             fiyat_yuzde is not None
@@ -485,11 +493,11 @@ def main():
         if tutar < flow_esigi:
             return
 
-        ani_hareket = degisim_5dk is not None and degisim_5dk >= degisim_esigi
+        ani_hareket = degisim_15dk is not None and degisim_15dk >= degisim_esigi
         onceki_durum = active_once.get(anahtar)
         devam_eden = onceki_durum is not None
 
-        # Ilk alarm: 5 dk'da esik ustu artis veya iki ard arda kontrolde esik ustu akim + fiyat teyidi.
+        # Ilk alarm: son 15 dk'da esik ustu artis veya iki ard arda kontrolde esik ustu akim + fiyat teyidi.
         onceki_akim = onceki_tutar is not None and onceki_tutar >= flow_esigi
         devam_teyidi = onceki_gecerli and onceki_akim and fiyat_teyit
         ilk_alarm_kosulu = (ani_hareket or devam_teyidi) and fiyat_teyit
@@ -515,7 +523,7 @@ def main():
         cok_guclu_yeni_hareket = (
             devam_eden
             and ani_hareket
-            and degisim_5dk >= degisim_esigi * STRONG_CHANGE_MULTIPLIER
+            and degisim_15dk >= degisim_esigi * STRONG_CHANGE_MULTIPLIER
             and (
                 onceki_bildirilen_tutar is None
                 or tutar - onceki_bildirilen_tutar >= degisim_esigi * STRONG_CHANGE_MULTIPLIER
@@ -528,7 +536,7 @@ def main():
             or cok_guclu_yeni_hareket
         )
 
-        # Hareket halen esik ustundeyse aktif tut; boylece sonraki 5 dk kontrollerinde
+        # Hareket halen esik ustundeyse aktif tut; boylece sonraki 15 dk kontrollerinde
         # ayni olay tekrar tekrar Telegram'a gitmez.
         yeni_active[anahtar] = {
             "since": (onceki_durum or {}).get("since", simdi.isoformat()),
@@ -542,11 +550,11 @@ def main():
         detaylar = [
             f"Gunluk TL islem hacmi: {piy['daily_turnover_mn']:.1f} M TL",
             f"Hisseye ozel akim esigi: {flow_esigi:.1f} M TL",
-            f"5 dk degisim esigi: {degisim_esigi:.1f} M TL",
+            f"15 dk degisim esigi: {degisim_esigi:.1f} M TL",
             f"Guncel para {'girisi' if yon == 'IN' else 'cikisi'}: {tutar:.1f} M TL"
         ]
-        if degisim_5dk is not None:
-            detaylar.append(f"Son kontrol sonrasi degisim: {degisim_5dk:+.1f} M TL")
+        if degisim_15dk is not None:
+            detaylar.append(f"Son 15 dk kontrolu sonrasi degisim: {degisim_15dk:+.1f} M TL")
         if fiyat_yuzde is not None:
             detaylar.append(f"Gunluk fiyat degisimi: {fiyat_yuzde:+.2f}%")
         if piy.get("volume_ratio") is not None:
