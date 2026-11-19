@@ -2,9 +2,7 @@
 name: BIST Para Akisi Alarm
 
 on:
-  schedule:
-    # Hafta ici 15 dakikada bir
-    - cron: '*/15 7-14 * * 1-5'
+  workflow_dispatch:
 
 permissions:
   contents: write
