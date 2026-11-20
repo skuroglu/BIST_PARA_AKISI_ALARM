@@ -187,37 +187,89 @@
         "FROTO": 5.76,
         "MAGEN": 5.2
       }
+    },
+    {
+      "time": "2026-11-20T08:00:53.754718+00:00",
+      "inflow": {
+        "KTLEV": 33.56,
+        "ISCTR": 10.22,
+        "PETKM": 9.58,
+        "TOASO": 6.24,
+        "AKBNK": 6.21,
+        "TRALT": 5.9,
+        "SASA": 5.02,
+        "EFOR": 4.89,
+        "GLRMK": 4.49,
+        "AKFIS": 4.34,
+        "METEN": 3.33,
+        "LYDYE": 2.71,
+        "SELEC": 2.69,
+        "ATATR": 2.58,
+        "TAVHL": 2.5,
+        "CRFSA": 2.35,
+        "ENERY": 2.16,
+        "KUYAS": 2.03,
+        "ANELE": 1.95,
+        "EKGYO": 1.95
+      },
+      "outflow": {
+        "ASELS": 88.09,
+        "KCHOL": 72.92,
+        "ASTOR": 62.35,
+        "TUPRS": 39.39,
+        "GARAN": 29.68,
+        "BIMAS": 21.74,
+        "HEDEF": 19.66,
+        "SAHOL": 18.7,
+        "CVKMD": 18.12,
+        "SISE": 16.15,
+        "YKBNK": 14.92,
+        "EREGL": 13.6,
+        "KARCL": 13.6,
+        "TCELL": 12.58,
+        "MARTI": 11.41,
+        "PEKGY": 9.2,
+        "EUPWR": 6.84,
+        "OZATD": 6.13,
+        "THYAO": 5.97,
+        "FROTO": 5.82
+      }
     }
   ],
   "active": {
     "IN:KTLEV": {
       "since": "2026-11-20T07:15:33.979136+00:00",
-      "amount": 28.75,
-      "threshold": 6.23
+      "amount": 33.56,
+      "threshold": 8.26
+    },
+    "IN:ISCTR": {
+      "since": "2026-11-20T07:45:37.226885+00:00",
+      "amount": 10.22,
+      "threshold": 5.0
     },
     "IN:PETKM": {
       "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 10.86,
-      "threshold": 5.0
-    },
-    "IN:SASA": {
-      "since": "2026-11-20T07:45:37.226885+00:00",
-      "amount": 8.66,
-      "threshold": 5.0
-    },
-    "IN:EFOR": {
-      "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 7.23,
+      "amount": 9.58,
       "threshold": 5.0
     },
     "IN:TOASO": {
       "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 7.11,
+      "amount": 6.24,
       "threshold": 5.0
     },
-    "IN:ISCTR": {
+    "IN:AKBNK": {
+      "since": "2026-11-20T08:00:53.754718+00:00",
+      "amount": 6.21,
+      "threshold": 5.0
+    },
+    "IN:TRALT": {
+      "since": "2026-11-20T08:00:53.754718+00:00",
+      "amount": 5.9,
+      "threshold": 5.0
+    },
+    "IN:SASA": {
       "since": "2026-11-20T07:45:37.226885+00:00",
-      "amount": 6.88,
+      "amount": 5.02,
       "threshold": 5.0
     }
   },
