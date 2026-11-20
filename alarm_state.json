@@ -140,27 +140,84 @@
         "HEDEF": 4.95,
         "PEKGY": 4.9
       }
+    },
+    {
+      "time": "2026-11-20T07:45:37.226885+00:00",
+      "inflow": {
+        "KTLEV": 28.75,
+        "PETKM": 10.86,
+        "SASA": 8.66,
+        "EFOR": 7.23,
+        "TOASO": 7.11,
+        "ISCTR": 6.88,
+        "AKBNK": 4.75,
+        "AKFIS": 4.66,
+        "GLRMK": 4.51,
+        "TRALT": 4.12,
+        "EKGYO": 2.82,
+        "LYDYE": 2.74,
+        "ATATR": 2.59,
+        "METEN": 2.54,
+        "TAVHL": 2.54,
+        "TKFEN": 2.34,
+        "ENERY": 2.2,
+        "TCKRC": 2.11,
+        "DOHOL": 1.95,
+        "HRKET": 1.85
+      },
+      "outflow": {
+        "ASTOR": 69.59,
+        "KCHOL": 48.81,
+        "ASELS": 47.32,
+        "TUPRS": 28.06,
+        "GARAN": 22.74,
+        "CVKMD": 21.78,
+        "SISE": 18.2,
+        "YKBNK": 18.04,
+        "TCELL": 15.09,
+        "BIMAS": 12.14,
+        "KRDMD": 11.47,
+        "SAHOL": 10.7,
+        "MARTI": 10.33,
+        "THYAO": 9.34,
+        "VAKBN": 7.08,
+        "EREGL": 6.3,
+        "KARCL": 6.03,
+        "EUPWR": 5.93,
+        "FROTO": 5.76,
+        "MAGEN": 5.2
+      }
     }
   ],
   "active": {
     "IN:KTLEV": {
       "since": "2026-11-20T07:15:33.979136+00:00",
-      "amount": 31.32,
+      "amount": 28.75,
+      "threshold": 6.23
+    },
+    "IN:PETKM": {
+      "since": "2026-11-20T07:30:43.981213+00:00",
+      "amount": 10.86,
       "threshold": 5.0
     },
-    "IN:TOASO": {
-      "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 8.19,
+    "IN:SASA": {
+      "since": "2026-11-20T07:45:37.226885+00:00",
+      "amount": 8.66,
       "threshold": 5.0
     },
     "IN:EFOR": {
       "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 6.53,
+      "amount": 7.23,
       "threshold": 5.0
     },
-    "IN:PETKM": {
+    "IN:TOASO": {
       "since": "2026-11-20T07:30:43.981213+00:00",
-      "amount": 5.6,
+      "amount": 7.11,
+      "threshold": 5.0
+    },
+    "IN:ISCTR": {
+      "since": "2026-11-20T07:45:37.226885+00:00",
+      "amount": 6.88,
       "threshold": 5.0
     }
   },
