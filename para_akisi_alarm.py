@@ -615,27 +615,20 @@ def main():
                 "daily_pct": round(gunluk_yuzde(giris_itemleri[kod], piy), 2) if gunluk_yuzde(giris_itemleri[kod], piy) is not None else None,
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
             })
-        for kod, (tutar, hisse_adi, _detaylar) in cikis_detay.items():
-            piy = piyasa(kod) or {}
-            onceki_tutar = (onceki or {}).get("outflow", {}).get(kod) if onceki_gecerli else None
-            degisim = (tutar - float(onceki_tutar)) if onceki_tutar is not None else None
-            ai_candidates.append({
-                "symbol": kod,
-                "name": hisse_adi,
-                "direction": "OUT",
-                "amount_mn": round(tutar, 2),
-                "change_5m_mn": round(degisim, 2) if degisim is not None else None,
-                "daily_pct": round(gunluk_yuzde(cikis_itemleri[kod], piy), 2) if gunluk_yuzde(cikis_itemleri[kod], piy) is not None else None,
-                "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
-            })
-
-        # Adaylari AI Trading Desk'e aktar.
-        # Para Akisi Alarmindan dogrudan Telegram mesaji gonderilmez.
-        # Dispatch hatasi mevcut tarama ve durum kaydini durdurmaz.
-        try:
-            ai_desk_tetikle(ai_candidates)
-        except Exception as e:
-            print(f"AI Desk gonderim hatasi: {e}")
+        # AI Desk'e yalnizca guclu PARA GIRISI adaylari gonderilir.
+        # PARA CIKISI sinyalleri bu dosyada izlenmeye devam eder ancak
+        # AI Desk tarafinda zaten RED olacagi icin 8 uzmanli analizi tetiklemez.
+        # Boylece para cikisi hareketleri gereksiz Actions dakikasi tuketmez.
+        #
+        # Aday listesi bos ise repository_dispatch gonderilmez.
+        # Para Akisi Alarm'in 15 dakikalik kontrolu ve state kaydi aynen surer.
+        if ai_candidates:
+            try:
+                ai_desk_tetikle(ai_candidates)
+            except Exception as e:
+                print(f"AI Desk gonderim hatasi: {e}")
+        else:
+            print("AI Desk'e gonderilecek guclu para girisi adayi yok; tetikleme yapilmadi.")
     else:
         print("Yeni guclu hareket yok; Telegram mesaji gonderilmedi.")
 
