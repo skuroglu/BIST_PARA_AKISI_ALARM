@@ -183,6 +183,59 @@ def yahoo_piyasa_verisi(kod):
         return None
 
 
+# 5 dakikalik fiyat teyidi: yalnizca para akisi esigini gecen IN adaylarinda cagrilir.
+INTRADAY_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}.IS?interval=5m&range=1d"
+
+
+def yahoo_5dk_fiyat_teyidi(kod):
+    """Son tamamlanmis 5dk mumlarda yukari momentum ve sureklilik arar."""
+    try:
+        url = INTRADAY_URL.format(symbol=kod)
+        response = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=15
+        )
+        response.raise_for_status()
+        results = response.json().get("chart", {}).get("result") or []
+        if not results:
+            return {"ok": False, "reason": "5dk veri donmedi"}
+
+        result = results[0]
+        timestamps = result.get("timestamp") or []
+        quote = (result.get("indicators", {}).get("quote") or [{}])[0]
+        closes = quote.get("close") or []
+        now_epoch = datetime.now(timezone.utc).timestamp()
+
+        # Acik olan son mum kullanilmaz; yalnizca kapanmis 5dk mumlar degerlendirilir.
+        completed = []
+        for stamp, close in zip(timestamps, closes):
+            if stamp is None or close is None:
+                continue
+            if float(stamp) + 300 <= now_epoch:
+                completed.append((int(stamp), float(close)))
+
+        if len(completed) < 3:
+            return {"ok": False, "reason": "Yeterli tamamlanmis 5dk mum yok"}
+
+        last_three = completed[-3:]
+        c1, c2, c3 = [item[1] for item in last_three]
+        # Son kapanis iki mum oncekinden yuksek ve son mumda geri donus olmamali.
+        rising = c3 > c1 and c3 >= c2
+        change_pct = ((c3 / c1) - 1) * 100 if c1 else 0.0
+        return {
+            "ok": rising,
+            "reason": "5dk fiyat momentumu pozitif" if rising else "5dk fiyat yukari teyidi yok",
+            "last_close": c3,
+            "change_pct": change_pct,
+            "candles": len(completed),
+            "last_candle_utc": datetime.fromtimestamp(completed[-1][0], timezone.utc).isoformat()
+        }
+    except Exception as error:
+        print(f"5dk fiyat teyidi hatasi {kod}: {error}")
+        return {"ok": False, "reason": f"5dk veri alinamadi: {type(error).__name__}"}
+
+
 def esikleri_hesapla(piy):
     """Hisseye ozel giris/cikis ve 15 dakikalik degisim esikleri."""
     if not piy or not piy.get("daily_turnover_mn") or piy["daily_turnover_mn"] <= 0:
@@ -342,7 +395,7 @@ def takip_listesini_oku():
 
 
 def main():
-    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 15 DK HAREKET")
+    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 15 DK AKIS + 5 DK FIYAT TEYIDI")
     simdi = datetime.now(timezone.utc)
     calis, neden = seans_kontrolu(simdi)
     print(neden)
@@ -456,6 +509,13 @@ def main():
             piyasa_cache[kod] = yahoo_piyasa_verisi(kod)
         return piyasa_cache[kod]
 
+    intraday_cache = {}
+
+    def intraday(kod):
+        if kod not in intraday_cache:
+            intraday_cache[kod] = yahoo_5dk_fiyat_teyidi(kod)
+        return intraday_cache[kod]
+
     giris_detay, cikis_detay = {}, {}
     yeni_active = {}
 
@@ -492,6 +552,14 @@ def main():
 
         if tutar < flow_esigi:
             return
+
+        # Para girisi tek basina yeterli degil: son tamamlanmis 5dk mumlar fiyatla teyit etmeli.
+        intraday_info = None
+        if yon == "IN":
+            intraday_info = intraday(kod)
+            if not intraday_info.get("ok"):
+                print(f"{kod}: AL alarmi engellendi - {intraday_info.get('reason', '5dk teyit yok')}.")
+                return
 
         ani_hareket = degisim_15dk is not None and degisim_15dk >= degisim_esigi
         onceki_durum = active_once.get(anahtar)
@@ -557,6 +625,11 @@ def main():
             detaylar.append(f"Son 15 dk kontrolu sonrasi degisim: {degisim_15dk:+.1f} M TL")
         if fiyat_yuzde is not None:
             detaylar.append(f"Gunluk fiyat degisimi: {fiyat_yuzde:+.2f}%")
+        if yon == "IN" and intraday_info:
+            detaylar.append(
+                f"5dk fiyat teyidi: POZITIF | Son fiyat: {intraday_info['last_close']:.2f} | "
+                f"Son 3 tamamlanmis mum degisimi: {intraday_info['change_pct']:+.2f}%"
+            )
         if piy.get("volume_ratio") is not None:
             detaylar.append(f"Hacim / onceki gunler ort.: {piy['volume_ratio']:.2f}x")
         if yon == "IN":
@@ -614,6 +687,9 @@ def main():
                 "change_5m_mn": round(degisim, 2) if degisim is not None else None,
                 "daily_pct": round(gunluk_yuzde(giris_itemleri[kod], piy), 2) if gunluk_yuzde(giris_itemleri[kod], piy) is not None else None,
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
+                "intraday_5m_confirmed": True,
+                "intraday_5m_change_pct": round(intraday(kod)["change_pct"], 3),
+                "intraday_5m_last_close": round(intraday(kod)["last_close"], 4),
             })
         # AI Desk'e yalnizca guclu PARA GIRISI adaylari gonderilir.
         # PARA CIKISI sinyalleri bu dosyada izlenmeye devam eder ancak
