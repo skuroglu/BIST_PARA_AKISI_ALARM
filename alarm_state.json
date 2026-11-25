@@ -140,22 +140,69 @@
         "LIDER": 3.09,
         "ARMGD": 2.55
       }
+    },
+    {
+      "time": "2026-11-25T07:45:31.694297+00:00",
+      "inflow": {
+        "KTLEV": 24.52,
+        "ASTOR": 10.43,
+        "EFOR": 7.0,
+        "MANAS": 4.78,
+        "TRALT": 4.73,
+        "PASEU": 4.01,
+        "ALKLC": 3.91,
+        "DSTKF": 3.68,
+        "ULKER": 2.96,
+        "ALARK": 2.21,
+        "IEYHO": 2.14,
+        "CATES": 1.87,
+        "SARAE": 1.81,
+        "HRKET": 1.79,
+        "KLRHO": 1.74,
+        "GEREL": 1.69,
+        "IHLGM": 1.41,
+        "ANELE": 1.38,
+        "CWENE": 1.36,
+        "HEKTS": 1.36
+      },
+      "outflow": {
+        "YKBNK": 56.52,
+        "KCHOL": 49.31,
+        "EREGL": 46.66,
+        "SASA": 26.33,
+        "TUPRS": 12.43,
+        "SISE": 12.26,
+        "TCELL": 12.17,
+        "THYAO": 11.22,
+        "KARCL": 9.25,
+        "TTKOM": 6.64,
+        "KRDMD": 6.22,
+        "BIMAS": 6.05,
+        "MAGEN": 5.79,
+        "EKGYO": 5.53,
+        "ASELS": 5.23,
+        "FZLGY": 4.72,
+        "ISCTR": 4.41,
+        "EUPWR": 4.27,
+        "MGROS": 4.15,
+        "GARAN": 3.81
+      }
     }
   ],
   "active": {
     "IN:KTLEV": {
       "since": "2026-11-25T07:00:51.538530+00:00",
-      "amount": 28.43,
+      "amount": 24.52,
       "threshold": 5.0
     },
-    "IN:MANAS": {
-      "since": "2026-11-25T07:15:33.398010+00:00",
-      "amount": 6.05,
+    "IN:ASTOR": {
+      "since": "2026-11-25T07:45:31.694297+00:00",
+      "amount": 10.43,
       "threshold": 5.0
     },
     "IN:EFOR": {
       "since": "2026-11-25T07:30:44.673201+00:00",
-      "amount": 5.58,
+      "amount": 7.0,
       "threshold": 5.0
     }
   },
