@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-26T07:30:45.177657+00:00",
-      "inflow": {
-        "ISCTR": 20.61,
-        "TUPRS": 20.6,
-        "ASELS": 14.64,
-        "SASA": 10.59,
-        "KTLEV": 6.92,
-        "GARAN": 6.24,
-        "BRSAN": 5.85,
-        "KCHOL": 4.84,
-        "KATMR": 4.3,
-        "BIMAS": 3.6,
-        "TEHOL": 3.13,
-        "KARCL": 1.79,
-        "EKGYO": 1.78,
-        "OYAKC": 1.65,
-        "AYGAZ": 1.52,
-        "SARAE": 1.32,
-        "CWENE": 1.28,
-        "TKFEN": 1.14,
-        "TURSG": 1.14,
-        "IHLGM": 1.12
-      },
-      "outflow": {
-        "THYAO": 62.79,
-        "YKBNK": 42.34,
-        "HEDEF": 16.46,
-        "TTKOM": 15.86,
-        "ASTOR": 14.61,
-        "EREGL": 14.52,
-        "MGROS": 14.5,
-        "TCELL": 12.31,
-        "TRALT": 10.15,
-        "EUPWR": 9.85,
-        "GEREL": 7.72,
-        "LYDHO": 7.61,
-        "PGSUS": 7.07,
-        "OZATD": 5.78,
-        "TRMET": 4.96,
-        "AKBNK": 4.84,
-        "DOHOL": 4.25,
-        "SOKM": 4.2,
-        "HALKB": 4.05,
-        "EFOR": 3.98
-      }
-    },
-    {
       "time": "2026-11-26T07:45:32.115211+00:00",
       "inflow": {
         "TUPRS": 27.66,
@@ -563,47 +516,59 @@
         "CVKMD": 6.78,
         "GENIL": 5.63
       }
+    },
+    {
+      "time": "2026-11-26T10:30:48.845770+00:00",
+      "inflow": {
+        "SISE": 31.33,
+        "EKGYO": 23.55,
+        "TOASO": 22.82,
+        "KCHOL": 20.49,
+        "BRSAN": 19.63,
+        "GARAN": 16.84,
+        "KRDMD": 15.22,
+        "AEFES": 15.18,
+        "PETKM": 11.99,
+        "KATMR": 11.12,
+        "HEKTS": 10.4,
+        "TRALT": 10.35,
+        "KTLEV": 8.38,
+        "SASA": 7.25,
+        "SAHOL": 6.98,
+        "AKSA": 5.74,
+        "VAKBN": 5.68,
+        "OYAKC": 4.74,
+        "TEHOL": 4.05,
+        "FZLGY": 4.03
+      },
+      "outflow": {
+        "YKBNK": 249.79,
+        "ASELS": 92.37,
+        "BIMAS": 75.88,
+        "TCELL": 52.88,
+        "ASTOR": 42.4,
+        "MGROS": 40.37,
+        "ISCTR": 39.08,
+        "TUPRS": 26.96,
+        "HEDEF": 26.33,
+        "AKBNK": 22.65,
+        "LYDHO": 19.72,
+        "TTKOM": 17.52,
+        "THYAO": 14.54,
+        "SOKM": 10.49,
+        "GEREL": 9.35,
+        "PASEU": 8.7,
+        "PGSUS": 8.19,
+        "EGGUB": 7.5,
+        "FROTO": 7.3,
+        "CVKMD": 6.86
+      }
     }
   ],
   "active": {
-    "IN:GARAN": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 22.14,
-      "threshold": 9.74
-    },
-    "IN:TOASO": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 21.89,
-      "threshold": 5.0
-    },
     "IN:AEFES": {
       "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 16.33,
-      "threshold": 5.0
-    },
-    "IN:PETKM": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 12.4,
-      "threshold": 5.0
-    },
-    "IN:HEKTS": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 12.29,
-      "threshold": 5.0
-    },
-    "IN:KRDMD": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 10.11,
-      "threshold": 5.0
-    },
-    "IN:SAHOL": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 6.63,
-      "threshold": 5.0
-    },
-    "IN:AKSA": {
-      "since": "2026-11-26T10:15:34.057292+00:00",
-      "amount": 5.83,
+      "amount": 15.18,
       "threshold": 5.0
     }
   },
