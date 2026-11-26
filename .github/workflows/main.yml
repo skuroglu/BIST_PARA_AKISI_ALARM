@@ -1,4 +1,3 @@
-
 name: BIST Para Akisi Alarm
 
 on:
@@ -28,7 +27,7 @@ jobs:
           python-version: '3.11'
 
       - name: Gerekli paketi kur
-        run: pip install requests
+        run: pip install requests mcp
 
       - name: Para akis alarm kontrolu
         env:
@@ -36,6 +35,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AI_DESK_DISPATCH_TOKEN: ${{ secrets.AI_DESK_DISPATCH_TOKEN }}
           PORTFOY_READ_TOKEN: ${{ secrets.PORTFOY_READ_TOKEN }}
+          BIST_MCP_URL: https://borsa.surucu.dev/mcp
+          BIST_MCP_TOKEN: ${{ secrets.BIST_MCP_TOKEN }}
+          BIST_MCP_MUM_ZAMAN: baslangic
         run: python para_akisi_alarm.py
 
       - name: Alarm durumunu GitHub'a kaydet
