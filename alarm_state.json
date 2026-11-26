@@ -187,12 +187,59 @@
         "EGGUB": 4.22,
         "VAKBN": 4.19
       }
+    },
+    {
+      "time": "2026-11-26T08:00:57.366425+00:00",
+      "inflow": {
+        "KCHOL": 16.29,
+        "TUPRS": 11.34,
+        "ASELS": 9.39,
+        "KATMR": 9.01,
+        "BRSAN": 7.7,
+        "KTLEV": 7.28,
+        "TOASO": 6.66,
+        "EKGYO": 6.48,
+        "ISVEA": 3.72,
+        "TEHOL": 3.42,
+        "AKSA": 2.79,
+        "KCAER": 2.76,
+        "OYAKC": 2.07,
+        "GARAN": 2.03,
+        "PETKM": 2.03,
+        "FZLGY": 1.92,
+        "AYGAZ": 1.84,
+        "CCOLA": 1.01,
+        "HEKTS": 1.0,
+        "IHLGM": 1.0
+      },
+      "outflow": {
+        "YKBNK": 40.56,
+        "THYAO": 38.05,
+        "AKBNK": 33.55,
+        "MGROS": 27.19,
+        "HEDEF": 19.51,
+        "TCELL": 19.07,
+        "ISCTR": 17.2,
+        "TTKOM": 14.74,
+        "EREGL": 14.01,
+        "ASTOR": 12.69,
+        "LYDHO": 11.51,
+        "BIMAS": 10.34,
+        "EUPWR": 8.93,
+        "TRALT": 8.86,
+        "GEREL": 6.67,
+        "SOKM": 5.77,
+        "PGSUS": 5.64,
+        "TURSG": 4.88,
+        "OZATD": 4.7,
+        "EGGUB": 4.2
+      }
     }
   ],
   "active": {
-    "IN:KATMR": {
-      "since": "2026-11-26T07:45:32.115211+00:00",
-      "amount": 7.59,
+    "IN:EKGYO": {
+      "since": "2026-11-26T08:00:57.366425+00:00",
+      "amount": 6.48,
       "threshold": 5.0
     }
   },
