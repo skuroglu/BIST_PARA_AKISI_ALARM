@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-11-26T07:00:54.167360+00:00",
-      "inflow": {
-        "SASA": 4.81,
-        "KTLEV": 4.13,
-        "IEYHO": 3.09,
-        "EFOR": 1.8,
-        "ISCTR": 1.61,
-        "FROTO": 1.26,
-        "IHLGM": 1.0,
-        "BIMAS": 0.85,
-        "SISE": 0.7,
-        "AKENR": 0.6,
-        "TKFEN": 0.57,
-        "KRDMD": 0.39,
-        "SMRVA": 0.36,
-        "ODINE": 0.34,
-        "EUPWR": 0.31,
-        "ENJSA": 0.27,
-        "MGROS": 0.25,
-        "GLRMK": 0.23,
-        "MARTI": 0.23,
-        "PETKM": 0.21
-      },
-      "outflow": {
-        "THYAO": 11.04,
-        "ASELS": 5.19,
-        "ASTOR": 4.26,
-        "BRSAN": 4.11,
-        "YKBNK": 3.78,
-        "OZATD": 3.77,
-        "TRALT": 3.07,
-        "GEREL": 2.9,
-        "GARAN": 2.02,
-        "LYDHO": 1.56,
-        "TOASO": 1.56,
-        "TUPRS": 1.43,
-        "PGSUS": 1.36,
-        "KCHOL": 0.73,
-        "REEDR": 0.67,
-        "EREGL": 0.65,
-        "MAGEN": 0.61,
-        "HALKB": 0.46,
-        "SEGMN": 0.43,
-        "CWENE": 0.35
-      }
-    },
-    {
       "time": "2026-11-26T07:15:31.122572+00:00",
       "inflow": {
         "ISCTR": 16.54,
@@ -563,52 +516,69 @@
         "DOHOL": 5.98,
         "PASEU": 5.87
       }
+    },
+    {
+      "time": "2026-11-26T10:00:54.662180+00:00",
+      "inflow": {
+        "SASA": 36.84,
+        "SISE": 30.23,
+        "KCHOL": 29.0,
+        "TOASO": 24.79,
+        "EKGYO": 23.44,
+        "AEFES": 16.87,
+        "PETKM": 13.62,
+        "TRALT": 12.38,
+        "GARAN": 11.93,
+        "HEKTS": 11.85,
+        "KATMR": 10.85,
+        "CWENE": 10.51,
+        "KTLEV": 8.3,
+        "KRDMD": 8.04,
+        "BRSAN": 7.6,
+        "AKSA": 5.42,
+        "KCAER": 4.84,
+        "OYAKC": 4.31,
+        "VAKBN": 4.31,
+        "TEHOL": 4.02
+      },
+      "outflow": {
+        "YKBNK": 215.94,
+        "BIMAS": 71.21,
+        "TCELL": 54.33,
+        "MGROS": 41.33,
+        "TUPRS": 31.3,
+        "ISCTR": 30.1,
+        "AKBNK": 28.93,
+        "HEDEF": 27.61,
+        "ASTOR": 25.25,
+        "PGSUS": 19.25,
+        "THYAO": 19.11,
+        "LYDHO": 17.38,
+        "ASELS": 15.02,
+        "TTKOM": 14.26,
+        "SOKM": 10.19,
+        "GEREL": 9.87,
+        "CVKMD": 7.09,
+        "PASEU": 6.56,
+        "TURSG": 6.54,
+        "EGGUB": 6.44
+      }
     }
   ],
   "active": {
-    "IN:SISE": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 25.94,
-      "threshold": 5.0
-    },
-    "IN:EKGYO": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 25.53,
-      "threshold": 5.0
-    },
-    "IN:GARAN": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 17.07,
-      "threshold": 8.3
-    },
-    "IN:TOASO": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 16.85,
-      "threshold": 5.0
-    },
     "IN:AEFES": {
       "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 15.36,
+      "amount": 16.87,
       "threshold": 5.0
-    },
-    "IN:TRALT": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 13.54,
-      "threshold": 5.77
     },
     "IN:CWENE": {
       "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 12.51,
+      "amount": 10.51,
       "threshold": 5.0
     },
-    "IN:KRDMD": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 5.32,
-      "threshold": 5.0
-    },
-    "IN:VAKBN": {
-      "since": "2026-11-26T09:45:32.246482+00:00",
-      "amount": 5.14,
+    "IN:BRSAN": {
+      "since": "2026-11-26T10:00:54.662180+00:00",
+      "amount": 7.6,
       "threshold": 5.0
     }
   },
@@ -716,7 +686,7 @@
     "IN:VAKBN": "2026-11-26T09:45:32.246482+00:00",
     "IN:HALKB": "2026-11-23T14:45:37.334185+00:00",
     "IN:PETKM": "2026-11-25T12:45:33.767083+00:00",
-    "IN:BRSAN": "2026-11-24T14:45:32.257698+00:00",
+    "IN:BRSAN": "2026-11-26T10:00:54.662180+00:00",
     "IN:TURSG": "2026-11-12T07:50:38.850010+00:00",
     "IN:SKBNK": "2026-11-12T11:35:34.638427+00:00",
     "IN:GUBRF": "2026-11-16T12:25:23.525690+00:00",
@@ -844,7 +814,7 @@
     "IN:VAKBN": 5.14,
     "IN:HALKB": 16.85,
     "IN:PETKM": 9.6,
-    "IN:BRSAN": 14.8,
+    "IN:BRSAN": 7.6,
     "IN:TURSG": 10.64,
     "IN:SKBNK": 7.53,
     "IN:GUBRF": 6.08,
