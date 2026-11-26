@@ -6,6 +6,16 @@ from pathlib import Path
 from datetime import datetime, timezone, time
 from zoneinfo import ZoneInfo
 
+# MCP 5m/15m mum teyidi (opsiyonel). Ayni klasorde mcp_mum_teyit.py ve 'mcp' paketi
+# varsa kullanilir; yoksa veya veri alinamazsa eski Yahoo 5dk teyidine donulur.
+try:
+    from mcp_mum_teyit import mum_teyidi as _mcp_mum_teyidi
+except Exception as _mcp_import_error:  # ImportError dahil her turlu yukleme hatasi
+    _mcp_mum_teyidi = None
+    print(f"BILGI: MCP mum teyidi modulu yuklenemedi ({type(_mcp_import_error).__name__}); Yahoo yedegi kullanilacak.")
+
+MCP_KULLAN = os.environ.get("PARA_AKISI_MCP_KULLAN", "1").strip() != "0"
+
 URL = "https://borsakaynak.com/api/money-flow"
 STATE_FILE = Path("alarm_state.json")
 
@@ -188,7 +198,7 @@ INTRADAY_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}.IS?in
 
 
 def yahoo_5dk_fiyat_teyidi(kod):
-    """Son tamamlanmis 5dk mumlarda yukari momentum ve sureklilik arar."""
+    """Son tamamlanmis 5dk mumlarda yukari momentum ve sureklilik arar (Yahoo yedegi)."""
     try:
         url = INTRADAY_URL.format(symbol=kod)
         response = requests.get(
@@ -234,6 +244,68 @@ def yahoo_5dk_fiyat_teyidi(kod):
     except Exception as error:
         print(f"5dk fiyat teyidi hatasi {kod}: {error}")
         return {"ok": False, "reason": f"5dk veri alinamadi: {type(error).__name__}"}
+
+
+def mcp_fiyat_teyidi(kod):
+    """MCP 5m/15m mum teyidi. Kullanilamazsa None doner (Yahoo yedegine gecilir).
+
+    Gecis kurali (eski 5dk kuralindan gevsek degil):
+      - MCP 5dk yon YUKARI olmali (eski Yahoo kuraliyla ayni olcut)
+      - MCP 15dk yon ASAGI ise aday engellenir
+    Hacim zayifligi ve 5m/15m karisikligi burada engel degildir; AI Desk
+    tarafindaki MCP katmani AL'i AL ADAYI'na indirir veya RED'e ceker.
+    """
+    if not MCP_KULLAN or _mcp_mum_teyidi is None:
+        return None
+    try:
+        sonuc = _mcp_mum_teyidi(kod)
+    except Exception as error:
+        print(f"MCP teyidi hatasi {kod}: {error}; Yahoo yedegine geciliyor.")
+        return None
+
+    if not isinstance(sonuc, dict) or str(sonuc.get("status", "UNKNOWN")).upper() == "UNKNOWN":
+        hata = sonuc.get("error") if isinstance(sonuc, dict) else None
+        print(f"MCP verisi yok/bayat {kod} ({hata}); Yahoo yedegine geciliyor.")
+        return None
+
+    d5 = sonuc.get("direction_5m")
+    d15 = sonuc.get("direction_15m")
+    oklar = {"UP": "↑", "DOWN": "↓", "FLAT": "→"}
+    oran = sonuc.get("volume_ratio_5m")
+    etiket = f"5m{oklar.get(d5, '?')} 15m{oklar.get(d15, '?')}"
+    if oran is not None:
+        etiket += f" hacim {float(oran):.1f}x".replace(".", ",")
+
+    ok = d5 == "UP" and d15 != "DOWN"
+    if ok:
+        neden = "MCP 5dk yukari, 15dk ters degil"
+    elif d5 != "UP":
+        neden = "MCP 5dk yukari teyidi yok"
+    else:
+        neden = "MCP 15dk asagi yonlu"
+
+    return {
+        "ok": ok,
+        "reason": neden,
+        "source": "MCP",
+        "label": etiket,
+        "mcp_status": sonuc.get("status"),
+        "direction_5m": d5,
+        "direction_15m": d15,
+        "volume_ratio_5m": oran,
+        "last_close": sonuc.get("price"),
+        "change_pct": None,  # MCP sonucu 3 mumluk degisimi vermez
+    }
+
+
+def fiyat_teyidi_al(kod):
+    """5dk fiyat teyidi: once MCP, yoksa Yahoo yedegi."""
+    mcp = mcp_fiyat_teyidi(kod)
+    if mcp is not None:
+        return mcp
+    yahoo = yahoo_5dk_fiyat_teyidi(kod)
+    yahoo.setdefault("source", "YAHOO")
+    return yahoo
 
 
 def esikleri_hesapla(piy):
@@ -395,13 +467,18 @@ def takip_listesini_oku():
 
 
 def main():
-    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 15 DK AKIS + 5 DK FIYAT TEYIDI")
+    print("BIST PARA AKISI ALARMI - HISSEYE OZEL ESİK / 15 DK AKIS + 5 DK FIYAT TEYIDI (MCP / Yahoo yedek)")
     simdi = datetime.now(timezone.utc)
     calis, neden = seans_kontrolu(simdi)
     print(neden)
     if not calis:
         print("Telegram mesaji gonderilmedi; API ve eski veriler kontrol edilmedi.")
         return
+
+    print(
+        "Fiyat teyidi kaynagi:",
+        "MCP (yedek: Yahoo)" if (MCP_KULLAN and _mcp_mum_teyidi is not None) else "Yahoo (MCP kapali/yuklu degil)"
+    )
 
     # BorsaKaynak gecici olarak cevap vermezse veya eski veri bildirirse
     # bu tur guvenli sekilde atlanir. Boylece GitHub Actions gereksiz yere
@@ -513,7 +590,7 @@ def main():
 
     def intraday(kod):
         if kod not in intraday_cache:
-            intraday_cache[kod] = yahoo_5dk_fiyat_teyidi(kod)
+            intraday_cache[kod] = fiyat_teyidi_al(kod)
         return intraday_cache[kod]
 
     giris_detay, cikis_detay = {}, {}
@@ -554,9 +631,11 @@ def main():
             return
 
         # Para girisi tek basina yeterli degil: son tamamlanmis 5dk mumlar fiyatla teyit etmeli.
+        # Kaynak once MCP 5m/15m, kullanilamazsa Yahoo 5dk.
         intraday_info = None
         if yon == "IN":
             intraday_info = intraday(kod)
+            print(f"{kod}: fiyat teyidi kaynagi={intraday_info.get('source')} ok={intraday_info.get('ok')} ({intraday_info.get('reason')})")
             if not intraday_info.get("ok"):
                 print(f"{kod}: AL alarmi engellendi - {intraday_info.get('reason', '5dk teyit yok')}.")
                 return
@@ -626,10 +705,21 @@ def main():
         if fiyat_yuzde is not None:
             detaylar.append(f"Gunluk fiyat degisimi: {fiyat_yuzde:+.2f}%")
         if yon == "IN" and intraday_info:
-            detaylar.append(
-                f"5dk fiyat teyidi: POZITIF | Son fiyat: {intraday_info['last_close']:.2f} | "
-                f"Son 3 tamamlanmis mum degisimi: {intraday_info['change_pct']:+.2f}%"
-            )
+            if intraday_info.get("source") == "MCP":
+                son_fiyat = intraday_info.get("last_close")
+                son_fiyat_metni = f"{son_fiyat:.2f}" if son_fiyat is not None else "—"
+                detaylar.append(
+                    f"MCP 5m/15m teyidi: {intraday_info.get('label', '—')} | Son fiyat: {son_fiyat_metni}"
+                )
+            else:
+                degisim_metni = (
+                    f"{intraday_info['change_pct']:+.2f}%"
+                    if intraday_info.get("change_pct") is not None else "—"
+                )
+                detaylar.append(
+                    f"5dk fiyat teyidi: POZITIF | Son fiyat: {intraday_info['last_close']:.2f} | "
+                    f"Son 3 tamamlanmis mum degisimi: {degisim_metni}"
+                )
         if piy.get("volume_ratio") is not None:
             detaylar.append(f"Hacim / onceki gunler ort.: {piy['volume_ratio']:.2f}x")
         if yon == "IN":
@@ -679,17 +769,24 @@ def main():
             piy = piyasa(kod) or {}
             onceki_tutar = (onceki or {}).get("inflow", {}).get(kod) if onceki_gecerli else None
             degisim = (tutar - float(onceki_tutar)) if onceki_tutar is not None else None
+            gunluk = gunluk_yuzde(giris_itemleri[kod], piy)
+            teyit = intraday(kod)
+            teyit_degisim = teyit.get("change_pct")
+            teyit_fiyat = teyit.get("last_close")
             ai_candidates.append({
                 "symbol": kod,
                 "name": hisse_adi,
                 "direction": "IN",
                 "amount_mn": round(tutar, 2),
                 "change_5m_mn": round(degisim, 2) if degisim is not None else None,
-                "daily_pct": round(gunluk_yuzde(giris_itemleri[kod], piy), 2) if gunluk_yuzde(giris_itemleri[kod], piy) is not None else None,
+                "daily_pct": round(gunluk, 2) if gunluk is not None else None,
                 "volume_ratio": round(piy["volume_ratio"], 2) if piy.get("volume_ratio") is not None else None,
                 "intraday_5m_confirmed": True,
-                "intraday_5m_change_pct": round(intraday(kod)["change_pct"], 3),
-                "intraday_5m_last_close": round(intraday(kod)["last_close"], 4),
+                "intraday_5m_change_pct": round(teyit_degisim, 3) if teyit_degisim is not None else None,
+                "intraday_5m_last_close": round(teyit_fiyat, 4) if teyit_fiyat is not None else None,
+                "intraday_source": teyit.get("source"),
+                "mcp_status": teyit.get("mcp_status"),
+                "mcp_direction_15m": teyit.get("direction_15m"),
             })
         # AI Desk'e yalnizca guclu PARA GIRISI adaylari gonderilir.
         # PARA CIKISI sinyalleri bu dosyada izlenmeye devam eder ancak
