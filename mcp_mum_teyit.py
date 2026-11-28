@@ -15,8 +15,8 @@ Yalnizca 5m/15m mum verisini alir ve teyit sonucunu dondurur.
 Kurallar:
   - Yalnizca TAMAMLANMIS mumlar kullanilir (acik mum dislanir).
   - Mum verisi seans acikken bayatsa sonuc UNKNOWN olur.
-  - 5m yon: son 3 tamamlanmis mumun kapanisina bakilir.
-  - 15m yon: son 2 tamamlanmis mumun kapanisina bakilir (ayni gun).
+  - 5m ve 15m yon ORIJINAL kuralla bulunur: son 2 tamamlanmis mum (ayni gun);
+    son kapanis oncekinden yuksek VE son mum yesil ise UP, tersi DOWN, digeri FLAT.
   - 5m/15m ikisi de YUKARI olsa bile son 3 mum hacmi onceki mumlara gore
     belirgin zayifsa sonuc MIXED olur.
 
@@ -239,24 +239,22 @@ def _taze_mi(candles: List[Dict[str, Any]], dakika: int, now: datetime) -> bool:
 # Yon ve hacim
 # ---------------------------------------------------------------------------
 
-def _yon_5dk(candles: List[Dict[str, Any]]) -> str:
-    """Son 3 tamamlanmis 5dk mumun kapanisina gore yon."""
-    c1, c2, c3 = (c["close"] for c in candles[-3:])
-    if c3 > c1 and c3 >= c2:
-        return "UP"
-    if c3 < c1 and c3 <= c2:
-        return "DOWN"
-    return "FLAT"
-
-
-def _yon_15dk(candles: List[Dict[str, Any]]) -> str:
-    """Son iki tamamlanmis 15dk mumun kapanis yonu."""
+def _yon_iki_mum(candles: List[Dict[str, Any]]) -> str:
+    """Orijinal kural: son iki tamamlanmis mumun kapanis yonu (5dk ve 15dk icin ayni)."""
     previous, latest = candles[-2], candles[-1]
     if latest["close"] > previous["close"] and latest["close"] >= latest["open"]:
         return "UP"
     if latest["close"] < previous["close"] and latest["close"] <= latest["open"]:
         return "DOWN"
     return "FLAT"
+
+
+def _yon_5dk(candles: List[Dict[str, Any]]) -> str:
+    return _yon_iki_mum(candles)
+
+
+def _yon_15dk(candles: List[Dict[str, Any]]) -> str:
+    return _yon_iki_mum(candles)
 
 
 def _hacim_orani(candles: List[Dict[str, Any]]) -> Optional[float]:
@@ -299,8 +297,8 @@ def _degerlendir(
     five = _ayni_gun(five)
     fifteen = _ayni_gun(fifteen)
 
-    if len(five) < 3:
-        raise RuntimeError(f"Yeterli tamamlanmis 5dk mum yok ({len(five)}/3).")
+    if len(five) < 2:
+        raise RuntimeError(f"Yeterli tamamlanmis 5dk mum yok ({len(five)}/2).")
     if len(fifteen) < 2:
         raise RuntimeError(f"Yeterli tamamlanmis 15dk mum yok ({len(fifteen)}/2).")
     if not _taze_mi(five, 5, now):
