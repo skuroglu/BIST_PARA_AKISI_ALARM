@@ -16,6 +16,10 @@ except Exception as _mcp_import_error:  # ImportError dahil her turlu yukleme ha
 
 MCP_KULLAN = os.environ.get("PARA_AKISI_MCP_KULLAN", "1").strip() != "0"
 
+# Ön sinyal: alarm kosullari gecilir gecilmez, AI Desk teyidini beklemeden kisa bir
+# Telegram mesaji gonderir. Kapatmak icin ortam degiskeni: PARA_AKISI_ON_SINYAL=0
+ON_SINYAL_ACIK = os.environ.get("PARA_AKISI_ON_SINYAL", "1").strip() != "0"
+
 URL = "https://borsakaynak.com/api/money-flow"
 STATE_FILE = Path("alarm_state.json")
 
@@ -306,6 +310,63 @@ def fiyat_teyidi_al(kod):
     yahoo = yahoo_5dk_fiyat_teyidi(kod)
     yahoo.setdefault("source", "YAHOO")
     return yahoo
+
+
+def iso_zaman(deger):
+    """ISO bicimli zamani UTC bilgili datetime'a cevirir; olmazsa None."""
+    try:
+        if deger is None or deger == "":
+            return None
+        zaman = datetime.fromisoformat(str(deger).replace("Z", "+00:00"))
+        if zaman.tzinfo is None:
+            zaman = zaman.replace(tzinfo=timezone.utc)
+        return zaman
+    except (TypeError, ValueError):
+        return None
+
+
+def tr_saat_metni(zaman, saniye=True):
+    if zaman is None:
+        return "—"
+    try:
+        bicim = "%H:%M:%S" if saniye else "%H:%M"
+        return zaman.astimezone(TURKIYE).strftime(bicim)
+    except Exception:
+        return "—"
+
+
+def on_sinyal_mesaji(giris_detay, fiyat_bilgisi, api_veri_zamani, simdi):
+    """AI Desk teyidinden once gonderilen kisa on sinyal mesaji (duz metin).
+
+    giris_detay   : {kod: (tutar, ad, detaylar)}
+    fiyat_bilgisi : kod -> 5dk fiyat teyidi sozlugu (intraday)
+    api_veri_zamani: BorsaKaynak'in bildirdigi son veri zamani (datetime ya da None)
+    """
+    satirlar = [
+        f"⚡ ÖN SİNYAL | {tr_saat_metni(simdi)}",
+        "Güçlü para girişi + fiyat teyidi. AI Desk (8 uzman + MCP) sonucu bekleniyor.",
+        f"Para akışı veri zamanı: {tr_saat_metni(api_veri_zamani)}",
+    ]
+    sirali = sorted(giris_detay.items(), key=lambda kv: -kv[1][0])[:MAX_HISSE_BLOK]
+    for kod, (_tutar, hisse_adi, detaylar) in sirali:
+        satirlar.append(f"\n{kod} - {hisse_adi}")
+        for satir in detaylar:
+            if satir.startswith("🟢") or satir.startswith("Karar:"):
+                continue
+            satirlar.append(f"  • {satir}")
+        bilgi = fiyat_bilgisi(kod) or {}
+        mum = iso_zaman(bilgi.get("last_candle_utc"))
+        if mum is not None:
+            mum_bitis = mum.timestamp() + 300  # Yahoo mum zamani baslangictir; 5dk mum
+            gecikme_dk = max(0, int((simdi.timestamp() - mum_bitis) // 60))
+            satirlar.append(
+                f"  • Son tamamlanmış 5dk mum: {tr_saat_metni(mum, saniye=False)} "
+                f"(veri gecikmesi ~{gecikme_dk} dk)"
+            )
+    if len(giris_detay) > MAX_HISSE_BLOK:
+        satirlar.append(f"\n… ve {len(giris_detay) - MAX_HISSE_BLOK} diğer aday")
+    satirlar.append("\nNot: Bu alım sinyali değildir. AI Desk sonucu ayrı mesajla gelecek.")
+    return "\n".join(satirlar)
 
 
 def esikleri_hesapla(piy):
@@ -795,6 +856,17 @@ def main():
         #
         # Aday listesi bos ise repository_dispatch gonderilmez.
         # Para Akisi Alarm'in 15 dakikalik kontrolu ve state kaydi aynen surer.
+        # Ön sinyal: AI Desk'i beklemeden kisa Telegram mesaji (hata olursa akis durmaz).
+        if ON_SINYAL_ACIK and giris_detay:
+            try:
+                api_zamani = iso_zaman(
+                    veri_durumu.get("sonVeriUtc") if isinstance(veri_durumu, dict) else None
+                )
+                telegram_gonder(on_sinyal_mesaji(giris_detay, intraday, api_zamani, simdi))
+                print("On sinyal mesaji gonderildi:", len(giris_detay), "hisse")
+            except Exception as e:
+                print(f"On sinyal mesaji gonderilemedi: {e}")
+
         if ai_candidates:
             try:
                 ai_desk_tetikle(ai_candidates)
