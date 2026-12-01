@@ -16,9 +16,9 @@ except Exception as _mcp_import_error:  # ImportError dahil her turlu yukleme ha
 
 MCP_KULLAN = os.environ.get("PARA_AKISI_MCP_KULLAN", "1").strip() != "0"
 
-# Ön sinyal: alarm kosullari gecilir gecilmez, AI Desk teyidini beklemeden kisa bir
-# Telegram mesaji gonderir. Kapatmak icin ortam degiskeni: PARA_AKISI_ON_SINYAL=0
-ON_SINYAL_ACIK = os.environ.get("PARA_AKISI_ON_SINYAL", "1").strip() != "0"
+# Ön sinyal (AI Desk'ten once kisa Telegram mesaji) VARSAYILAN KAPALI: Telegram'a yalnizca
+# AI Desk'in net AL karari gider. Acmak icin ortam degiskeni: PARA_AKISI_ON_SINYAL=1
+ON_SINYAL_ACIK = os.environ.get("PARA_AKISI_ON_SINYAL", "0").strip() == "1"
 
 URL = "https://borsakaynak.com/api/money-flow"
 STATE_FILE = Path("alarm_state.json")
