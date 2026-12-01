@@ -563,22 +563,59 @@
         "BINBN": 6.58,
         "TAVHL": 5.62
       }
+    },
+    {
+      "time": "2026-12-01T10:15:32.641403+00:00",
+      "inflow": {
+        "TUPRS": 100.75,
+        "SAHOL": 89.35,
+        "SISE": 25.89,
+        "VAKBN": 23.97,
+        "THYAO": 23.56,
+        "CWENE": 21.38,
+        "PGSUS": 18.59,
+        "BRSAN": 17.59,
+        "KRDMD": 16.48,
+        "PETKM": 13.83,
+        "AEFES": 13.05,
+        "HEDEF": 12.35,
+        "TRALT": 11.99,
+        "FROTO": 11.59,
+        "GUBRF": 9.39,
+        "EUPWR": 9.19,
+        "ASELS": 9.06,
+        "ULKER": 7.6,
+        "SASA": 6.72,
+        "CCOLA": 5.26
+      },
+      "outflow": {
+        "AKBNK": 236.88,
+        "EREGL": 204.71,
+        "YKBNK": 106.87,
+        "GARAN": 41.21,
+        "BIMAS": 39.38,
+        "ASTOR": 37.88,
+        "KCHOL": 36.28,
+        "ISCTR": 33.46,
+        "LYDHO": 15.75,
+        "BTCIM": 14.93,
+        "AKSEN": 11.73,
+        "EKGYO": 10.51,
+        "TTKOM": 10.45,
+        "SELEC": 9.85,
+        "TCELL": 7.0,
+        "BINBN": 6.58,
+        "NETCD": 5.88,
+        "BSOKE": 5.3,
+        "BJKAS": 4.84,
+        "ONCSM": 4.34
+      }
     }
   ],
   "active": {
     "IN:BRSAN": {
       "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 17.2,
-      "threshold": 5.0
-    },
-    "IN:ULKER": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 5.65,
-      "threshold": 5.0
-    },
-    "IN:HRKET": {
-      "since": "2026-12-01T10:00:57.272538+00:00",
-      "amount": 5.43,
+      "amount": 17.59,
       "threshold": 5.0
     }
   },
