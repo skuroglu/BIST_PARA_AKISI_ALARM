@@ -46,6 +46,53 @@
         "UFUK": 0.36,
         "SOKM": 0.31
       }
+    },
+    {
+      "time": "2026-12-01T07:15:36.708468+00:00",
+      "inflow": {
+        "SAHOL": 74.41,
+        "TUPRS": 52.0,
+        "ASELS": 36.5,
+        "ASTOR": 30.58,
+        "SASA": 16.11,
+        "ISCTR": 14.19,
+        "YKBNK": 14.0,
+        "BIMAS": 13.93,
+        "BRSAN": 10.01,
+        "PGSUS": 9.51,
+        "KRDMD": 8.82,
+        "FROTO": 4.55,
+        "HEDEF": 3.94,
+        "MGROS": 3.31,
+        "SISE": 3.3,
+        "PETKM": 3.08,
+        "VAKBN": 2.99,
+        "CWENE": 2.67,
+        "EUPWR": 2.59,
+        "TUKAS": 2.38
+      },
+      "outflow": {
+        "EREGL": 83.56,
+        "AKBNK": 51.58,
+        "KCHOL": 39.79,
+        "THYAO": 23.79,
+        "GARAN": 13.12,
+        "ONCSM": 3.52,
+        "LYDHO": 3.27,
+        "A1CAP": 2.98,
+        "MOPAS": 2.93,
+        "BJKAS": 2.6,
+        "SELEC": 2.43,
+        "BSOKE": 1.84,
+        "TTKOM": 1.84,
+        "TKFEN": 1.7,
+        "BINBN": 1.36,
+        "BAHKM": 1.27,
+        "BTCIM": 1.24,
+        "TTRAK": 1.17,
+        "AHGAZ": 1.14,
+        "AKSEN": 1.06
+      }
     }
   ],
   "active": {},
