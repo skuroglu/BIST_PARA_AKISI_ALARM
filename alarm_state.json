@@ -563,47 +563,69 @@
         "NETCD": 5.79,
         "BTCIM": 5.68
       }
+    },
+    {
+      "time": "2026-12-01T14:45:33.826568+00:00",
+      "inflow": {
+        "THYAO": 136.88,
+        "ASELS": 97.79,
+        "TUPRS": 88.35,
+        "VAKBN": 69.96,
+        "SAHOL": 63.99,
+        "BRSAN": 59.67,
+        "ISCTR": 47.33,
+        "SISE": 45.98,
+        "YKBNK": 28.54,
+        "KTLEV": 27.11,
+        "ENKAI": 24.97,
+        "CWENE": 24.57,
+        "PETKM": 23.76,
+        "FROTO": 22.26,
+        "TKFEN": 21.59,
+        "KRDMD": 21.54,
+        "TRALT": 21.14,
+        "TAVHL": 19.02,
+        "PGSUS": 17.16,
+        "GENIL": 15.91
+      },
+      "outflow": {
+        "EREGL": 489.13,
+        "AKBNK": 252.43,
+        "BIMAS": 210.39,
+        "GARAN": 67.39,
+        "ASTOR": 65.53,
+        "KCHOL": 43.6,
+        "EKGYO": 22.43,
+        "AKSEN": 18.41,
+        "LYDHO": 17.61,
+        "SELEC": 15.89,
+        "TCELL": 12.96,
+        "TOASO": 9.72,
+        "BSOKE": 9.65,
+        "MPARK": 7.24,
+        "DMRGD": 6.8,
+        "NETCD": 6.41,
+        "BINBN": 6.18,
+        "MAGEN": 5.95,
+        "PASEU": 5.95,
+        "KAPLM": 5.85
+      }
     }
   ],
   "active": {
-    "IN:TUPRS": {
-      "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 91.44,
-      "threshold": 21.48
-    },
     "IN:ASELS": {
       "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 71.4,
-      "threshold": 45.08
-    },
-    "IN:SISE": {
-      "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 47.7,
-      "threshold": 5.0
-    },
-    "IN:PETKM": {
-      "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 25.11,
-      "threshold": 5.0
-    },
-    "IN:ENKAI": {
-      "since": "2026-12-01T14:15:33.863444+00:00",
-      "amount": 23.7,
-      "threshold": 5.0
+      "amount": 97.79,
+      "threshold": 45.91
     },
     "IN:FROTO": {
       "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 21.38,
-      "threshold": 5.0
-    },
-    "IN:KRDMD": {
-      "since": "2026-12-01T14:30:47.474267+00:00",
-      "amount": 20.08,
+      "amount": 22.26,
       "threshold": 5.0
     },
     "OUT:TOASO": {
       "since": "2026-12-01T10:30:50.697019+00:00",
-      "amount": 10.45,
+      "amount": 9.72,
       "threshold": 5.0
     }
   },
