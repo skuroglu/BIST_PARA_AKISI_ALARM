@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-01T07:00:55.188020+00:00",
-      "inflow": {
-        "YKBNK": 6.14,
-        "ISCTR": 5.0,
-        "AKBNK": 4.16,
-        "SASA": 2.72,
-        "SAHOL": 2.7,
-        "VAKBN": 2.04,
-        "PGSUS": 1.84,
-        "HEDEF": 1.46,
-        "TRALT": 1.24,
-        "OYAKC": 0.47,
-        "TTKOM": 0.46,
-        "BIENY": 0.45,
-        "QUAGR": 0.45,
-        "EKGYO": 0.39,
-        "BRSAN": 0.37,
-        "FROTO": 0.35,
-        "AKSA": 0.31,
-        "TTRAK": 0.24,
-        "HDFGS": 0.2,
-        "TCELL": 0.2
-      },
-      "outflow": {
-        "EREGL": 19.95,
-        "THYAO": 6.6,
-        "GARAN": 5.61,
-        "ASTOR": 3.87,
-        "BIMAS": 2.86,
-        "KCHOL": 2.62,
-        "ASELS": 2.21,
-        "A1CAP": 1.53,
-        "ONCSM": 1.42,
-        "BJKAS": 1.1,
-        "MOPAS": 0.96,
-        "TUPRS": 0.83,
-        "KTLEV": 0.81,
-        "SISE": 0.63,
-        "BINHO": 0.39,
-        "BINBN": 0.38,
-        "KARCL": 0.38,
-        "CWENE": 0.37,
-        "UFUK": 0.36,
-        "SOKM": 0.31
-      }
-    },
-    {
       "time": "2026-12-01T07:15:36.708468+00:00",
       "inflow": {
         "SAHOL": 74.41,
@@ -563,47 +516,69 @@
         "BJKAS": 5.14,
         "TAVHL": 4.76
       }
+    },
+    {
+      "time": "2026-12-01T10:00:57.272538+00:00",
+      "inflow": {
+        "TUPRS": 98.37,
+        "SAHOL": 84.12,
+        "SISE": 24.15,
+        "VAKBN": 23.66,
+        "CWENE": 22.05,
+        "PGSUS": 20.61,
+        "BRSAN": 17.2,
+        "KRDMD": 16.22,
+        "PETKM": 15.42,
+        "AEFES": 13.13,
+        "HEDEF": 12.33,
+        "TRALT": 10.46,
+        "EUPWR": 8.6,
+        "CCOLA": 6.89,
+        "GUBRF": 6.49,
+        "ALARK": 5.67,
+        "ULKER": 5.65,
+        "HRKET": 5.43,
+        "SASA": 5.16,
+        "SOKM": 4.72
+      },
+      "outflow": {
+        "AKBNK": 226.66,
+        "EREGL": 207.51,
+        "YKBNK": 106.32,
+        "ASTOR": 48.47,
+        "GARAN": 39.1,
+        "KCHOL": 35.57,
+        "BIMAS": 34.73,
+        "ISCTR": 31.51,
+        "ASELS": 20.3,
+        "LYDHO": 15.66,
+        "BTCIM": 14.77,
+        "TTKOM": 10.55,
+        "AKSEN": 10.4,
+        "SELEC": 10.26,
+        "EKGYO": 9.27,
+        "TCELL": 8.68,
+        "THYAO": 7.11,
+        "NETCD": 6.65,
+        "BINBN": 6.58,
+        "TAVHL": 5.62
+      }
     }
   ],
   "active": {
-    "IN:SAHOL": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 78.02,
-      "threshold": 12.56
-    },
-    "IN:VAKBN": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 22.92,
-      "threshold": 5.0
-    },
-    "IN:CWENE": {
-      "since": "2026-12-01T09:30:44.908068+00:00",
-      "amount": 21.42,
-      "threshold": 5.0
-    },
     "IN:BRSAN": {
       "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 15.85,
-      "threshold": 5.0
-    },
-    "IN:PETKM": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 15.49,
-      "threshold": 5.0
-    },
-    "IN:TRALT": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 8.87,
+      "amount": 17.2,
       "threshold": 5.0
     },
     "IN:ULKER": {
       "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 6.08,
+      "amount": 5.65,
       "threshold": 5.0
     },
-    "IN:ALARK": {
-      "since": "2026-12-01T09:45:40.077114+00:00",
-      "amount": 5.19,
+    "IN:HRKET": {
+      "since": "2026-12-01T10:00:57.272538+00:00",
+      "amount": 5.43,
       "threshold": 5.0
     }
   },
@@ -767,7 +742,7 @@
     "IN:DMRGD": "2026-11-25T14:45:31.591840+00:00",
     "IN:EFOR": "2026-11-25T13:00:55.382018+00:00",
     "IN:MCARD": "2026-11-23T14:45:37.334185+00:00",
-    "IN:HRKET": "2026-11-25T13:00:55.382018+00:00",
+    "IN:HRKET": "2026-12-01T10:00:57.272538+00:00",
     "IN:CRFSA": "2026-11-23T12:00:58.789654+00:00",
     "IN:AYDEM": "2026-11-24T14:45:32.257698+00:00",
     "IN:AEFES": "2026-11-26T12:00:58.222911+00:00"
@@ -895,7 +870,7 @@
     "IN:DMRGD": 11.33,
     "IN:EFOR": 18.04,
     "IN:MCARD": 12.26,
-    "IN:HRKET": 12.6,
+    "IN:HRKET": 5.43,
     "IN:CRFSA": 5.13,
     "IN:AYDEM": 13.87,
     "IN:AEFES": 17.64
