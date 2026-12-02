@@ -140,17 +140,64 @@
         "ISVEA": 2.12,
         "DSTKF": 1.7
       }
+    },
+    {
+      "time": "2026-12-02T07:45:31.561812+00:00",
+      "inflow": {
+        "BIMAS": 29.04,
+        "AKBNK": 19.97,
+        "HEDEF": 18.39,
+        "TRALT": 16.61,
+        "GARAN": 13.72,
+        "KCHOL": 11.92,
+        "YKBNK": 3.79,
+        "TKFEN": 3.5,
+        "KTLEV": 3.25,
+        "TAVHL": 2.84,
+        "EFOR": 2.7,
+        "GUBRF": 2.43,
+        "SAHOL": 2.41,
+        "GEREL": 1.95,
+        "SISE": 1.78,
+        "GRTHO": 1.65,
+        "AYDEM": 1.54,
+        "BAHKM": 1.26,
+        "MGROS": 1.15,
+        "QUAGR": 1.14
+      },
+      "outflow": {
+        "SASA": 65.47,
+        "ASELS": 51.8,
+        "EREGL": 17.84,
+        "TCELL": 17.18,
+        "TTKOM": 14.03,
+        "ISCTR": 11.52,
+        "TUPRS": 10.14,
+        "THYAO": 10.05,
+        "PASEU": 5.81,
+        "ASTOR": 5.52,
+        "PGSUS": 5.29,
+        "HEKTS": 4.03,
+        "VAKBN": 3.18,
+        "UFUK": 3.15,
+        "HDFGS": 2.96,
+        "BSOKE": 2.23,
+        "ALTNY": 2.14,
+        "CRFSA": 2.11,
+        "LYDHO": 1.95,
+        "EKGYO": 1.94
+      }
     }
   ],
   "active": {
-    "IN:KCHOL": {
-      "since": "2026-12-02T07:30:49.128594+00:00",
-      "amount": 22.82,
+    "IN:AKBNK": {
+      "since": "2026-12-02T07:45:31.561812+00:00",
+      "amount": 19.97,
       "threshold": 5.0
     },
     "IN:GARAN": {
       "since": "2026-12-02T07:30:49.128594+00:00",
-      "amount": 14.71,
+      "amount": 13.72,
       "threshold": 5.0
     }
   },
