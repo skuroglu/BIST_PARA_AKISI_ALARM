@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-02T10:01:03.314115+00:00",
-      "inflow": {
-        "BIMAS": 77.85,
-        "TUPRS": 43.55,
-        "HEDEF": 17.18,
-        "KTLEV": 14.47,
-        "TRALT": 12.75,
-        "GARAN": 12.43,
-        "TKFEN": 4.56,
-        "CVKMD": 2.97,
-        "THYAO": 2.81,
-        "AYDEM": 2.66,
-        "TAVHL": 2.65,
-        "BRSAN": 2.56,
-        "SMART": 2.28,
-        "FROTO": 2.25,
-        "ENERY": 1.88,
-        "LOGO": 1.86,
-        "AYGAZ": 1.79,
-        "AKFIS": 1.66,
-        "BLUME": 1.61,
-        "TKNSA": 1.58
-      },
-      "outflow": {
-        "YKBNK": 94.13,
-        "ASELS": 48.99,
-        "SASA": 45.68,
-        "ISCTR": 30.48,
-        "EKGYO": 25.13,
-        "ASTOR": 21.58,
-        "TCELL": 16.12,
-        "HEKTS": 11.88,
-        "BTCIM": 11.25,
-        "SAHOL": 9.86,
-        "KCHOL": 9.07,
-        "TTKOM": 7.33,
-        "AKBNK": 6.86,
-        "TCKRC": 6.71,
-        "ENJSA": 6.54,
-        "ALTNY": 6.38,
-        "BSOKE": 6.35,
-        "KRDMD": 5.3,
-        "EREGL": 4.97,
-        "AKSEN": 4.95
-      }
-    },
-    {
       "time": "2026-12-02T10:15:46.611916+00:00",
       "inflow": {
         "BIMAS": 86.95,
@@ -610,47 +563,64 @@
         "SOKM": 6.47,
         "AKSEN": 6.34
       }
+    },
+    {
+      "time": "2026-12-02T13:15:34.273826+00:00",
+      "inflow": {
+        "AKBNK": 105.95,
+        "THYAO": 52.25,
+        "BIMAS": 43.23,
+        "GARAN": 30.97,
+        "EREGL": 30.63,
+        "ISCTR": 20.43,
+        "HEDEF": 19.31,
+        "VAKBN": 17.39,
+        "KTLEV": 11.05,
+        "KRDMD": 10.56,
+        "YKBNK": 7.83,
+        "KCHOL": 7.43,
+        "AYDEM": 7.39,
+        "TRALT": 6.91,
+        "TAVHL": 6.82,
+        "CVKMD": 3.61,
+        "KUYAS": 3.3,
+        "MGROS": 3.26,
+        "LOGO": 3.18,
+        "RGYAS": 3.18
+      },
+      "outflow": {
+        "ASELS": 114.88,
+        "SASA": 63.88,
+        "EKGYO": 41.43,
+        "PGSUS": 27.05,
+        "TOASO": 16.23,
+        "TURSG": 16.11,
+        "TUPRS": 15.48,
+        "ASTOR": 14.17,
+        "HEKTS": 11.36,
+        "ENJSA": 10.66,
+        "AEFES": 10.58,
+        "TCKRC": 9.85,
+        "BTCIM": 9.66,
+        "KGYO": 9.56,
+        "GUBRF": 8.54,
+        "MAGEN": 8.32,
+        "CWENE": 7.72,
+        "ULKER": 7.38,
+        "SOKM": 6.6,
+        "AKSEN": 6.28
+      }
     }
   ],
   "active": {
-    "IN:AKBNK": {
-      "since": "2026-12-02T12:31:01.408322+00:00",
-      "amount": 91.1,
-      "threshold": 25.46
-    },
-    "IN:THYAO": {
-      "since": "2026-12-02T12:31:01.408322+00:00",
-      "amount": 57.17,
-      "threshold": 22.06
-    },
-    "IN:BIMAS": {
-      "since": "2026-12-02T12:45:32.846440+00:00",
-      "amount": 51.47,
-      "threshold": 14.33
-    },
-    "IN:GARAN": {
-      "since": "2026-12-02T12:31:01.408322+00:00",
-      "amount": 41.65,
-      "threshold": 9.65
-    },
-    "IN:ISCTR": {
-      "since": "2026-12-02T12:31:01.408322+00:00",
-      "amount": 30.03,
-      "threshold": 12.29
-    },
-    "IN:VAKBN": {
-      "since": "2026-12-02T12:45:32.846440+00:00",
-      "amount": 17.17,
+    "IN:AYDEM": {
+      "since": "2026-12-02T13:15:34.273826+00:00",
+      "amount": 7.39,
       "threshold": 5.0
-    },
-    "IN:TRALT": {
-      "since": "2026-12-02T12:31:01.408322+00:00",
-      "amount": 8.28,
-      "threshold": 6.84
     },
     "OUT:TOASO": {
       "since": "2026-12-02T11:00:56.919502+00:00",
-      "amount": 13.37,
+      "amount": 16.23,
       "threshold": 5.0
     }
   },
@@ -816,7 +786,7 @@
     "IN:MCARD": "2026-11-23T14:45:37.334185+00:00",
     "IN:HRKET": "2026-12-01T10:00:57.272538+00:00",
     "IN:CRFSA": "2026-11-23T12:00:58.789654+00:00",
-    "IN:AYDEM": "2026-12-02T12:45:32.846440+00:00",
+    "IN:AYDEM": "2026-12-02T13:15:34.273826+00:00",
     "IN:AEFES": "2026-12-01T13:45:33.538439+00:00"
   },
   "last_alert_amount": {
@@ -944,7 +914,7 @@
     "IN:MCARD": 12.26,
     "IN:HRKET": 5.43,
     "IN:CRFSA": 5.13,
-    "IN:AYDEM": 8.27,
+    "IN:AYDEM": 7.39,
     "IN:AEFES": 14.77
   }
 }
