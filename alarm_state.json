@@ -46,6 +46,53 @@
         "ISVEA": 0.55,
         "PETKM": 0.51
       }
+    },
+    {
+      "time": "2026-12-02T07:15:35.541624+00:00",
+      "inflow": {
+        "KCHOL": 17.83,
+        "KTLEV": 11.9,
+        "HEDEF": 11.84,
+        "TRALT": 7.93,
+        "SAHOL": 6.16,
+        "YKBNK": 5.93,
+        "GARAN": 5.73,
+        "BRSAN": 4.36,
+        "MGROS": 3.18,
+        "CWENE": 3.09,
+        "EFOR": 2.05,
+        "TKFEN": 1.6,
+        "AYGAZ": 1.22,
+        "AYDEM": 1.1,
+        "GUBRF": 1.07,
+        "SELEC": 1.06,
+        "TRMET": 1.04,
+        "QUAGR": 1.0,
+        "SAYAS": 0.9,
+        "TAVHL": 0.85
+      },
+      "outflow": {
+        "SASA": 12.61,
+        "TUPRS": 9.7,
+        "PGSUS": 9.01,
+        "THYAO": 7.62,
+        "ASELS": 6.93,
+        "EKGYO": 6.01,
+        "TCELL": 4.61,
+        "LYDHO": 4.52,
+        "TTKOM": 4.3,
+        "PASEU": 4.23,
+        "ISCTR": 4.08,
+        "BIMAS": 4.05,
+        "UFUK": 3.85,
+        "VAKBN": 3.78,
+        "ASTOR": 3.53,
+        "EREGL": 2.89,
+        "ISVEA": 2.73,
+        "HEKTS": 2.62,
+        "KRDMD": 2.28,
+        "TEHOL": 2.25
+      }
     }
   ],
   "active": {},
