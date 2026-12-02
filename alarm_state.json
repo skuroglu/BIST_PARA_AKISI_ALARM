@@ -516,30 +516,56 @@
         "BSOKE": 4.09,
         "TTKOM": 4.04
       }
+    },
+    {
+      "time": "2026-12-02T09:45:35.224515+00:00",
+      "inflow": {
+        "BIMAS": 84.19,
+        "TUPRS": 54.8,
+        "KTLEV": 21.64,
+        "HEDEF": 17.13,
+        "TRALT": 14.61,
+        "THYAO": 7.48,
+        "TKFEN": 4.82,
+        "VAKBN": 4.78,
+        "ODINE": 2.56,
+        "CVKMD": 2.5,
+        "TAVHL": 2.31,
+        "BRSAN": 2.3,
+        "SMART": 2.28,
+        "AKFIS": 1.92,
+        "GEREL": 1.88,
+        "LOGO": 1.74,
+        "CCOLA": 1.72,
+        "GRTHO": 1.64,
+        "QUAGR": 1.54,
+        "TKNSA": 1.48
+      },
+      "outflow": {
+        "YKBNK": 51.14,
+        "SASA": 46.85,
+        "ASELS": 21.23,
+        "TCELL": 18.73,
+        "EKGYO": 18.31,
+        "ASTOR": 15.99,
+        "ISCTR": 13.14,
+        "HEKTS": 11.7,
+        "SAHOL": 10.2,
+        "BTCIM": 9.62,
+        "TCKRC": 7.66,
+        "ENJSA": 6.66,
+        "MGROS": 6.41,
+        "EREGL": 5.54,
+        "TTKOM": 5.52,
+        "ALTNY": 5.31,
+        "CRFSA": 4.45,
+        "DOHOL": 4.11,
+        "KRDMD": 4.06,
+        "UFUK": 4.02
+      }
     }
   ],
-  "active": {
-    "IN:BIMAS": {
-      "since": "2026-12-02T08:30:44.653234+00:00",
-      "amount": 89.21,
-      "threshold": 8.6
-    },
-    "IN:TUPRS": {
-      "since": "2026-12-02T09:30:56.658979+00:00",
-      "amount": 41.53,
-      "threshold": 16.01
-    },
-    "IN:AKBNK": {
-      "since": "2026-12-02T09:30:56.658979+00:00",
-      "amount": 10.27,
-      "threshold": 7.33
-    },
-    "IN:VAKBN": {
-      "since": "2026-12-02T09:30:56.658979+00:00",
-      "amount": 5.45,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
