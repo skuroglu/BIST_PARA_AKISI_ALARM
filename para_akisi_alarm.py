@@ -42,14 +42,30 @@ BIST_TATIL_GUNLERI = {
     "2026-04-23", "2026-05-01", "2026-05-19",
     "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29", "2026-05-30",
     "2026-07-15", "2026-08-30", "2026-10-29",
+    # 2027: Diyanet takvimi ve 2429 sayili Kanun'a gore. Borsa Istanbul'un 2027
+    # tatil duyurusu (genelde Aralik basinda) yayimlaninca teyit edilmeli.
+    "2027-01-01",
+    "2027-03-09", "2027-03-10", "2027-03-11",
+    "2027-04-23", "2027-05-01",
+    "2027-05-16", "2027-05-17", "2027-05-18", "2027-05-19",
+    "2027-07-15", "2027-08-30", "2027-10-29",
 }
-BIST_YARIM_GUNLERI = {"2026-03-19", "2026-05-26", "2026-10-28"}
+# 2027-05-15 Kurban Bayrami arifesi cumartesiye denk geldigi icin listede yok.
+BIST_YARIM_GUNLERI = {
+    "2026-03-19", "2026-05-26", "2026-10-28",
+    "2027-03-08", "2027-10-28",
+}
 TURKIYE = ZoneInfo("Europe/Istanbul")
 
 
 def seans_kontrolu(simdi_utc):
     yerel = simdi_utc.astimezone(TURKIYE)
     tarih = yerel.date().isoformat()
+    if not any(gun.startswith(f"{yerel.year}-") for gun in BIST_TATIL_GUNLERI):
+        print(
+            f"UYARI: {yerel.year} yili icin BIST tatil listesi tanimli degil; "
+            "BIST_TATIL_GUNLERI ve BIST_YARIM_GUNLERI guncellenmeli."
+        )
     if yerel.weekday() >= 5:
         return False, f"Hafta sonu ({yerel:%d.%m.%Y}); alarm calistirilmadi."
     if tarih in BIST_TATIL_GUNLERI:
