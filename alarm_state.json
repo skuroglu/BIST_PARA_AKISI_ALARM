@@ -46,6 +46,53 @@
         "KARCL": 0.17,
         "TRMET": 0.16
       }
+    },
+    {
+      "time": "2026-12-03T07:15:36.232462+00:00",
+      "inflow": {
+        "KTLEV": 16.95,
+        "SASA": 13.39,
+        "ASTOR": 6.76,
+        "LYDHO": 2.62,
+        "BETAE": 2.17,
+        "BRSAN": 2.13,
+        "SELEC": 2.04,
+        "TAVHL": 1.43,
+        "SOKM": 1.31,
+        "HRKET": 1.22,
+        "CWENE": 1.02,
+        "UFUK": 0.94,
+        "DUNYH": 0.93,
+        "IHLGM": 0.9,
+        "GMTAS": 0.8,
+        "IHLAS": 0.8,
+        "GZNMI": 0.62,
+        "TURSG": 0.53,
+        "GLRMK": 0.49,
+        "ODINE": 0.42
+      },
+      "outflow": {
+        "AKBNK": 67.44,
+        "ASELS": 39.62,
+        "YKBNK": 36.01,
+        "ISCTR": 25.24,
+        "GARAN": 20.42,
+        "EREGL": 15.71,
+        "HEDEF": 13.9,
+        "SAHOL": 13.45,
+        "TRALT": 10.92,
+        "QUAGR": 7.7,
+        "BIMAS": 6.29,
+        "MGROS": 6.03,
+        "VAKBN": 4.99,
+        "TTKOM": 4.98,
+        "EKGYO": 4.56,
+        "KCHOL": 4.55,
+        "THYAO": 4.49,
+        "SDTTR": 3.99,
+        "PGSUS": 3.72,
+        "PASEU": 2.95
+      }
     }
   ],
   "active": {},
