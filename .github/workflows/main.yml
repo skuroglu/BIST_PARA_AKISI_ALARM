@@ -49,7 +49,18 @@ jobs:
               echo "Alarm durumunda yeni degisiklik yok."
             else
               git commit -m "Para akisi alarm durumu guncellendi"
-              git push origin HEAD:main
+              # Arada baska bir commit geldiyse once guncel hali al, sonra gonder.
+              for deneme in 1 2 3; do
+                if git pull --rebase origin main && git push origin HEAD:main; then
+                  echo "Alarm durumu kaydedildi."
+                  exit 0
+                fi
+                echo "Push denemesi $deneme basarisiz; tekrar deneniyor..."
+                git rebase --abort 2>/dev/null || true
+                sleep $((deneme * 5))
+              done
+              echo "HATA: alarm_state.json 3 denemede GitHub'a gonderilemedi."
+              exit 1
             fi
           else
             echo "alarm_state.json olusmadi; kaydedilecek durum yok."
