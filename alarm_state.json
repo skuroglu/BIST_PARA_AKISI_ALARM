@@ -563,22 +563,59 @@
         "ISCTR": 6.15,
         "HEKTS": 6.05
       }
+    },
+    {
+      "time": "2026-12-03T11:15:33.348149+00:00",
+      "inflow": {
+        "ASELS": 79.69,
+        "KTLEV": 64.06,
+        "YKBNK": 48.18,
+        "EREGL": 43.92,
+        "SASA": 26.12,
+        "THYAO": 17.92,
+        "TAVHL": 8.64,
+        "BETAE": 8.61,
+        "LYDHO": 6.25,
+        "PGSUS": 6.15,
+        "HALKB": 4.19,
+        "AKFIS": 3.95,
+        "EUPWR": 3.51,
+        "CCOLA": 3.49,
+        "TUPRS": 3.46,
+        "PASEU": 3.42,
+        "MPARK": 3.35,
+        "BTCIM": 3.2,
+        "GLRMK": 2.91,
+        "UFUK": 2.9
+      },
+      "outflow": {
+        "AKBNK": 76.04,
+        "GARAN": 41.95,
+        "MGROS": 36.66,
+        "SAHOL": 36.25,
+        "TRALT": 35.23,
+        "TCELL": 32.11,
+        "BIMAS": 31.75,
+        "ASTOR": 29.31,
+        "TTKOM": 28.54,
+        "KCHOL": 23.3,
+        "KRDMD": 17.92,
+        "SISE": 13.05,
+        "FROTO": 12.29,
+        "EKGYO": 10.93,
+        "PETKM": 9.44,
+        "TOASO": 8.85,
+        "EFOR": 7.29,
+        "AYGAZ": 7.03,
+        "HEKTS": 6.62,
+        "MAGEN": 6.1
+      }
     }
   ],
   "active": {
-    "IN:EREGL": {
-      "since": "2026-12-03T11:01:00.255416+00:00",
-      "amount": 42.33,
-      "threshold": 7.6
-    },
-    "IN:TAVHL": {
-      "since": "2026-12-03T11:01:00.255416+00:00",
-      "amount": 8.87,
-      "threshold": 5.0
-    },
-    "IN:HALKB": {
-      "since": "2026-12-03T11:01:00.255416+00:00",
-      "amount": 5.64,
+    "OUT:TOASO": {
+      "since": "2026-12-03T11:15:33.348149+00:00",
+      "amount": 8.85,
       "threshold": 5.0
     }
   },
