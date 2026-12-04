@@ -46,6 +46,53 @@
         "VAKBN": 0.25,
         "BTCIM": 0.24
       }
+    },
+    {
+      "time": "2026-12-04T07:15:35.357997+00:00",
+      "inflow": {
+        "PGSUS": 19.06,
+        "BIMAS": 11.41,
+        "ISCTR": 9.79,
+        "KTLEV": 9.45,
+        "EREGL": 6.43,
+        "ENKAI": 3.63,
+        "GARAN": 3.06,
+        "VAKBN": 2.4,
+        "TAVHL": 1.86,
+        "HEKTS": 1.67,
+        "FROTO": 1.44,
+        "TOASO": 1.43,
+        "TUCLK": 1.16,
+        "BRSAN": 1.14,
+        "HALKB": 0.91,
+        "TMPOL": 0.84,
+        "KATMR": 0.78,
+        "TRALT": 0.69,
+        "NETCD": 0.66,
+        "KRDMD": 0.65
+      },
+      "outflow": {
+        "YKBNK": 24.73,
+        "AKBNK": 13.47,
+        "GUBRF": 8.53,
+        "POLHO": 6.66,
+        "ASELS": 5.95,
+        "ASTOR": 5.85,
+        "THYAO": 3.82,
+        "VESTL": 3.66,
+        "KCHOL": 3.24,
+        "EKGYO": 2.05,
+        "PETKM": 2.04,
+        "TTKOM": 2.03,
+        "CVKMD": 1.95,
+        "MAGEN": 1.89,
+        "TCELL": 1.83,
+        "LYDHO": 1.82,
+        "KARCL": 1.47,
+        "GOLDA": 1.46,
+        "KUYAS": 1.37,
+        "PASEU": 1.31
+      }
     }
   ],
   "active": {},
