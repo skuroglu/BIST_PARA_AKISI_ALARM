@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-07T11:30:47.898862+00:00",
-      "inflow": {
-        "GARAN": 40.21,
-        "YKBNK": 36.46,
-        "THYAO": 30.59,
-        "EREGL": 29.66,
-        "TUPRS": 19.48,
-        "TOASO": 14.71,
-        "SARAE": 14.66,
-        "FZLGY": 13.54,
-        "TTKOM": 9.41,
-        "PGSUS": 8.36,
-        "AKENR": 7.98,
-        "EUPWR": 5.66,
-        "ODINE": 4.91,
-        "BAHKM": 4.42,
-        "PASEU": 3.49,
-        "ANELE": 3.22,
-        "GUNDG": 2.89,
-        "SELEC": 2.88,
-        "POLHO": 2.35,
-        "ENERY": 2.28
-      },
-      "outflow": {
-        "ISCTR": 98.84,
-        "ASELS": 77.11,
-        "ASTOR": 60.36,
-        "AKBNK": 50.16,
-        "BIMAS": 48.33,
-        "KCHOL": 35.94,
-        "TCELL": 31.44,
-        "AYDEM": 30.09,
-        "HEDEF": 26.66,
-        "GUBRF": 26.56,
-        "MGROS": 26.37,
-        "TRALT": 20.93,
-        "SKBNK": 15.69,
-        "EFOR": 11.76,
-        "SASA": 10.15,
-        "HALKB": 8.89,
-        "PETKM": 8.21,
-        "YEOTK": 6.99,
-        "TCKRC": 6.61,
-        "CWENE": 6.11
-      }
-    },
-    {
       "time": "2026-12-07T11:45:37.633755+00:00",
       "inflow": {
         "GARAN": 42.55,
@@ -563,30 +516,56 @@
         "PETKM": 9.76,
         "CWENE": 9.74
       }
+    },
+    {
+      "time": "2026-12-07T14:30:57.614708+00:00",
+      "inflow": {
+        "EREGL": 82.0,
+        "TUPRS": 75.72,
+        "THYAO": 56.65,
+        "GARAN": 40.03,
+        "PGSUS": 38.94,
+        "SARAE": 28.01,
+        "TOASO": 17.84,
+        "ASELS": 17.09,
+        "ENERY": 13.61,
+        "FZLGY": 10.42,
+        "AKENR": 8.39,
+        "AHGAZ": 7.69,
+        "SELEC": 6.51,
+        "TRMET": 5.91,
+        "AEFES": 5.78,
+        "ALARK": 4.99,
+        "PASEU": 4.09,
+        "BAHKM": 4.08,
+        "EUPWR": 3.91,
+        "ENKAI": 3.67
+      },
+      "outflow": {
+        "ISCTR": 56.75,
+        "AKBNK": 49.33,
+        "MGROS": 44.32,
+        "ASTOR": 44.17,
+        "HEDEF": 42.01,
+        "TRALT": 41.75,
+        "GESAN": 39.34,
+        "TCELL": 36.66,
+        "GUBRF": 35.67,
+        "AYDEM": 27.98,
+        "EFOR": 24.57,
+        "SKBNK": 15.86,
+        "SAHOL": 15.29,
+        "KCHOL": 14.33,
+        "KTLEV": 14.24,
+        "TCKRC": 13.52,
+        "BIMAS": 11.64,
+        "TTKOM": 11.27,
+        "TKFEN": 11.03,
+        "YEOTK": 10.41
+      }
     }
   ],
-  "active": {
-    "IN:EREGL": {
-      "since": "2026-12-07T14:15:43.194072+00:00",
-      "amount": 79.34,
-      "threshold": 8.95
-    },
-    "IN:GARAN": {
-      "since": "2026-12-07T14:15:43.194072+00:00",
-      "amount": 43.7,
-      "threshold": 11.52
-    },
-    "IN:ENERY": {
-      "since": "2026-12-07T14:15:43.194072+00:00",
-      "amount": 13.76,
-      "threshold": 5.0
-    },
-    "IN:FZLGY": {
-      "since": "2026-12-07T14:15:43.194072+00:00",
-      "amount": 10.38,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
