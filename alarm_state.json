@@ -516,25 +516,56 @@
         "ASTOR": 4.67,
         "IEYHO": 4.65
       }
+    },
+    {
+      "time": "2026-12-07T09:45:31.164616+00:00",
+      "inflow": {
+        "YKBNK": 75.39,
+        "GARAN": 29.17,
+        "TUPRS": 20.84,
+        "KTLEV": 20.35,
+        "THYAO": 18.91,
+        "TOASO": 11.16,
+        "AKENR": 8.09,
+        "BAHKM": 5.45,
+        "EUPWR": 5.28,
+        "SAHOL": 5.07,
+        "FZLGY": 4.91,
+        "EREGL": 4.65,
+        "TTKOM": 4.65,
+        "KRDMD": 3.85,
+        "BTCIM": 3.57,
+        "PASEU": 3.57,
+        "PGSUS": 3.31,
+        "INFO": 3.2,
+        "ODINE": 3.15,
+        "TRMET": 2.83
+      },
+      "outflow": {
+        "BIMAS": 56.68,
+        "ASELS": 38.19,
+        "TCELL": 25.83,
+        "AKBNK": 25.35,
+        "KCHOL": 25.26,
+        "ISCTR": 23.11,
+        "HEDEF": 18.45,
+        "GUBRF": 16.27,
+        "AYDEM": 13.17,
+        "MGROS": 12.41,
+        "EFOR": 9.63,
+        "BRSAN": 9.42,
+        "SKBNK": 6.57,
+        "TURSG": 6.09,
+        "HALKB": 5.79,
+        "SISE": 5.02,
+        "IEYHO": 5.0,
+        "CWENE": 4.84,
+        "EKGYO": 4.58,
+        "EGEEN": 4.36
+      }
     }
   ],
-  "active": {
-    "IN:GARAN": {
-      "since": "2026-12-07T09:30:44.799034+00:00",
-      "amount": 35.44,
-      "threshold": 6.12
-    },
-    "IN:TUPRS": {
-      "since": "2026-12-07T09:00:55.483176+00:00",
-      "amount": 22.6,
-      "threshold": 12.85
-    },
-    "IN:TTKOM": {
-      "since": "2026-12-07T09:15:31.725495+00:00",
-      "amount": 5.34,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
