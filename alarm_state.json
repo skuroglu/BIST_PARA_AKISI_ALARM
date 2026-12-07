@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-07T07:15:30.894349+00:00",
-      "inflow": {
-        "TUPRS": 26.42,
-        "GARAN": 11.98,
-        "KTLEV": 6.85,
-        "ASTOR": 6.1,
-        "SISE": 5.18,
-        "SARAE": 4.28,
-        "TRALT": 3.49,
-        "FROTO": 2.85,
-        "BRSAN": 2.72,
-        "THYAO": 2.36,
-        "BAHKM": 2.04,
-        "AKENR": 2.03,
-        "TOASO": 1.18,
-        "BTCIM": 1.0,
-        "EUPWR": 0.85,
-        "KARCL": 0.83,
-        "TTKOM": 0.79,
-        "ANELE": 0.69,
-        "GUNDG": 0.66,
-        "SELEC": 0.64
-      },
-      "outflow": {
-        "YKBNK": 17.18,
-        "ASELS": 11.99,
-        "EREGL": 11.43,
-        "AKBNK": 9.69,
-        "BIMAS": 8.6,
-        "EKGYO": 7.1,
-        "PGSUS": 5.84,
-        "KCHOL": 4.66,
-        "HALKB": 4.08,
-        "TCELL": 4.07,
-        "GUBRF": 3.86,
-        "BINHO": 3.32,
-        "SASA": 2.93,
-        "CWENE": 2.69,
-        "ISCTR": 2.69,
-        "MGROS": 2.63,
-        "ARDYZ": 1.7,
-        "HEDEF": 1.7,
-        "PETKM": 1.6,
-        "UFUK": 1.58
-      }
-    },
-    {
       "time": "2026-12-07T07:30:43.282886+00:00",
       "inflow": {
         "TUPRS": 35.19,
@@ -563,15 +516,56 @@
         "TKFEN": 4.68,
         "EKGYO": 4.54
       }
+    },
+    {
+      "time": "2026-12-07T10:15:40.548171+00:00",
+      "inflow": {
+        "YKBNK": 71.87,
+        "THYAO": 47.74,
+        "GARAN": 26.58,
+        "KTLEV": 22.84,
+        "SARAE": 15.38,
+        "TOASO": 11.88,
+        "PGSUS": 9.11,
+        "EREGL": 8.86,
+        "AKENR": 8.4,
+        "TUPRS": 7.81,
+        "TTKOM": 6.63,
+        "BAHKM": 5.48,
+        "FZLGY": 4.5,
+        "EUPWR": 4.16,
+        "INFO": 3.78,
+        "TRMET": 3.66,
+        "BTCIM": 3.6,
+        "ODINE": 3.58,
+        "KRDMD": 3.07,
+        "GUNDG": 3.01
+      },
+      "outflow": {
+        "BIMAS": 73.41,
+        "ASELS": 51.44,
+        "ISCTR": 47.41,
+        "AKBNK": 46.66,
+        "KCHOL": 40.44,
+        "TCELL": 29.27,
+        "HEDEF": 21.81,
+        "AYDEM": 21.09,
+        "MGROS": 17.82,
+        "GUBRF": 14.82,
+        "EFOR": 7.88,
+        "SISE": 7.22,
+        "SKBNK": 7.19,
+        "HALKB": 7.18,
+        "ENKAI": 6.74,
+        "ASTOR": 6.39,
+        "TURSG": 5.89,
+        "CWENE": 5.61,
+        "PETKM": 5.23,
+        "IEYHO": 5.2
+      }
     }
   ],
-  "active": {
-    "IN:SARAE": {
-      "since": "2026-12-07T10:01:07.401930+00:00",
-      "amount": 15.04,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
