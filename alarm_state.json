@@ -563,6 +563,53 @@
         "TKFEN": 11.03,
         "YEOTK": 10.41
       }
+    },
+    {
+      "time": "2026-12-07T14:45:33.834013+00:00",
+      "inflow": {
+        "TUPRS": 89.12,
+        "EREGL": 84.58,
+        "THYAO": 68.55,
+        "GARAN": 46.94,
+        "PGSUS": 37.84,
+        "SARAE": 28.25,
+        "TOASO": 20.06,
+        "ASELS": 16.25,
+        "ENERY": 12.66,
+        "AHGAZ": 8.7,
+        "YKBNK": 8.35,
+        "FZLGY": 7.44,
+        "AEFES": 7.18,
+        "AKENR": 6.81,
+        "SELEC": 5.71,
+        "ALARK": 5.14,
+        "TRMET": 4.88,
+        "BAHKM": 4.05,
+        "RGYAS": 3.86,
+        "ENKAI": 3.79
+      },
+      "outflow": {
+        "ISCTR": 71.09,
+        "MGROS": 50.91,
+        "TCELL": 40.4,
+        "TRALT": 39.28,
+        "HEDEF": 39.15,
+        "GESAN": 38.31,
+        "KTLEV": 37.17,
+        "GUBRF": 34.96,
+        "ASTOR": 30.55,
+        "AYDEM": 28.35,
+        "AKBNK": 26.32,
+        "SAHOL": 25.95,
+        "EFOR": 25.45,
+        "KCHOL": 21.16,
+        "SKBNK": 19.86,
+        "TTKOM": 15.3,
+        "TCKRC": 13.67,
+        "PETKM": 12.42,
+        "TKFEN": 12.04,
+        "YEOTK": 10.18
+      }
     }
   ],
   "active": {},
