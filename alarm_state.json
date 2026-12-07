@@ -328,17 +328,64 @@
         "EREGL": 5.58,
         "TURSG": 5.57
       }
+    },
+    {
+      "time": "2026-12-07T08:45:34.559625+00:00",
+      "inflow": {
+        "GARAN": 31.99,
+        "KTLEV": 19.45,
+        "TOASO": 10.5,
+        "AKENR": 7.91,
+        "EUPWR": 5.48,
+        "BAHKM": 5.4,
+        "TTKOM": 5.32,
+        "TUPRS": 3.96,
+        "SISE": 3.61,
+        "TRMET": 3.13,
+        "KRDMD": 2.91,
+        "ENERY": 2.76,
+        "FZLGY": 2.75,
+        "PASEU": 2.59,
+        "INFO": 2.49,
+        "TSPOR": 2.26,
+        "TAVHL": 2.24,
+        "BTCIM": 1.85,
+        "ANELE": 1.82,
+        "ODINE": 1.69
+      },
+      "outflow": {
+        "BIMAS": 44.96,
+        "ASELS": 38.91,
+        "ISCTR": 37.75,
+        "AKBNK": 36.38,
+        "KCHOL": 31.62,
+        "TCELL": 19.3,
+        "ASTOR": 17.84,
+        "HEDEF": 17.51,
+        "THYAO": 16.53,
+        "GUBRF": 14.16,
+        "AYDEM": 12.4,
+        "PGSUS": 12.28,
+        "MGROS": 10.76,
+        "VAKBN": 7.45,
+        "TURSG": 7.28,
+        "TRALT": 7.25,
+        "SKBNK": 6.74,
+        "ENKAI": 5.1,
+        "EKGYO": 5.05,
+        "BINHO": 4.85
+      }
     }
   ],
   "active": {
     "IN:GARAN": {
       "since": "2026-12-07T08:30:44.994253+00:00",
-      "amount": 33.19,
-      "threshold": 5.0
+      "amount": 31.99,
+      "threshold": 5.37
     },
     "IN:TOASO": {
       "since": "2026-12-07T08:30:44.994253+00:00",
-      "amount": 10.2,
+      "amount": 10.5,
       "threshold": 5.0
     }
   },
