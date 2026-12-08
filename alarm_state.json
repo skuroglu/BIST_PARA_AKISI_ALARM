@@ -563,22 +563,64 @@
         "VAKBN": 5.7,
         "ARMGD": 5.2
       }
+    },
+    {
+      "time": "2026-12-08T11:15:31.619412+00:00",
+      "inflow": {
+        "BIMAS": 100.97,
+        "TUPRS": 34.25,
+        "EREGL": 23.4,
+        "TCELL": 17.23,
+        "KTLEV": 13.38,
+        "SASA": 11.79,
+        "PETKM": 5.95,
+        "ENKAI": 5.8,
+        "GLRMK": 5.63,
+        "TOASO": 5.11,
+        "GUBRF": 4.72,
+        "HALKB": 3.85,
+        "GENIL": 3.03,
+        "TSPOR": 2.95,
+        "MPARK": 2.78,
+        "POLHO": 2.76,
+        "SAHOL": 2.71,
+        "QUAGR": 2.68,
+        "MAGEN": 2.57,
+        "ENERY": 2.5
+      },
+      "outflow": {
+        "GARAN": 75.9,
+        "ASELS": 56.25,
+        "KCHOL": 36.98,
+        "THYAO": 31.74,
+        "SARAE": 29.84,
+        "ISCTR": 27.93,
+        "YKBNK": 24.16,
+        "HEDEF": 20.55,
+        "SISE": 14.19,
+        "BRSAN": 12.62,
+        "AKENR": 10.4,
+        "ENJSA": 7.82,
+        "AKFIS": 7.41,
+        "EUPWR": 6.14,
+        "CWENE": 5.79,
+        "VAKBN": 5.69,
+        "TGSAS": 5.17,
+        "ARMGD": 5.07,
+        "TURSG": 4.64,
+        "TCKRC": 4.57
+      }
     }
   ],
   "active": {
-    "IN:TUPRS": {
-      "since": "2026-12-08T10:00:55.525375+00:00",
-      "amount": 38.93,
-      "threshold": 16.65
-    },
     "IN:EREGL": {
       "since": "2026-12-08T11:00:55.978761+00:00",
-      "amount": 12.12,
-      "threshold": 6.89
+      "amount": 23.4,
+      "threshold": 6.98
     },
-    "IN:PETKM": {
-      "since": "2026-12-08T11:00:55.978761+00:00",
-      "amount": 6.34,
+    "IN:TCELL": {
+      "since": "2026-12-08T11:15:31.619412+00:00",
+      "amount": 17.23,
       "threshold": 5.0
     }
   },
