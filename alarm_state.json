@@ -516,15 +516,56 @@
         "CWENE": 4.13,
         "EUPWR": 4.07
       }
+    },
+    {
+      "time": "2026-12-08T09:45:35.263000+00:00",
+      "inflow": {
+        "BIMAS": 77.59,
+        "TUPRS": 29.44,
+        "THYAO": 16.3,
+        "TCELL": 11.0,
+        "SAHOL": 9.7,
+        "PETKM": 7.27,
+        "HALKB": 6.65,
+        "GUBRF": 5.26,
+        "EREGL": 3.53,
+        "AKSA": 3.02,
+        "ENKAI": 3.0,
+        "MPARK": 2.99,
+        "GLRMK": 2.77,
+        "ENERY": 2.71,
+        "POLHO": 2.66,
+        "MAGEN": 2.57,
+        "QUAGR": 2.2,
+        "DSTKF": 1.78,
+        "OYAKC": 1.75,
+        "EFOR": 1.61
+      },
+      "outflow": {
+        "ASELS": 107.14,
+        "YKBNK": 40.92,
+        "KCHOL": 35.13,
+        "GARAN": 34.23,
+        "ISCTR": 21.29,
+        "AKBNK": 20.44,
+        "HEDEF": 15.49,
+        "SISE": 13.93,
+        "KTLEV": 13.91,
+        "BRSAN": 13.41,
+        "SASA": 12.61,
+        "AKENR": 11.66,
+        "SARAE": 7.8,
+        "MGROS": 6.79,
+        "ENJSA": 6.7,
+        "KRDMD": 6.63,
+        "AKFIS": 6.2,
+        "VAKBN": 6.11,
+        "ARMGD": 5.46,
+        "EKGYO": 5.4
+      }
     }
   ],
-  "active": {
-    "IN:BIMAS": {
-      "since": "2026-12-08T09:30:46.384096+00:00",
-      "amount": 67.99,
-      "threshold": 6.78
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
