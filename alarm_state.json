@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-08T07:45:32.096424+00:00",
-      "inflow": {
-        "KTLEV": 52.8,
-        "THYAO": 34.1,
-        "YKBNK": 20.72,
-        "TCELL": 18.29,
-        "TUPRS": 11.8,
-        "ISCTR": 7.96,
-        "PETKM": 5.01,
-        "PGSUS": 4.57,
-        "TRALT": 4.09,
-        "SAHOL": 3.88,
-        "EKGYO": 3.59,
-        "ENERY": 3.48,
-        "HALKB": 3.38,
-        "TKFEN": 2.29,
-        "MAGEN": 2.19,
-        "POLHO": 1.83,
-        "QUAGR": 1.73,
-        "ORZAX": 1.57,
-        "TAVHL": 1.53,
-        "TCKRC": 1.52
-      },
-      "outflow": {
-        "ASELS": 81.85,
-        "KCHOL": 33.36,
-        "SASA": 14.37,
-        "ASTOR": 12.37,
-        "GARAN": 12.05,
-        "AKENR": 9.25,
-        "HEDEF": 8.89,
-        "EREGL": 7.52,
-        "AKBNK": 6.31,
-        "MGROS": 6.03,
-        "AKFIS": 5.64,
-        "TTKOM": 4.75,
-        "KRDMD": 4.25,
-        "CWENE": 4.21,
-        "FZLGY": 3.36,
-        "ENKAI": 3.31,
-        "BRSAN": 2.56,
-        "GUBRF": 2.28,
-        "EUPWR": 2.18,
-        "BAHKM": 2.17
-      }
-    },
-    {
       "time": "2026-12-08T08:00:52.948969+00:00",
       "inflow": {
         "KTLEV": 57.72,
@@ -563,18 +516,60 @@
         "ARMGD": 5.38,
         "SKYMD": 3.71
       }
+    },
+    {
+      "time": "2026-12-08T10:45:44.609987+00:00",
+      "inflow": {
+        "BIMAS": 93.98,
+        "TUPRS": 38.33,
+        "TCELL": 19.8,
+        "SASA": 13.12,
+        "EREGL": 7.07,
+        "PETKM": 6.74,
+        "GUBRF": 5.84,
+        "SAHOL": 5.57,
+        "HALKB": 5.23,
+        "ENKAI": 4.99,
+        "KTLEV": 4.55,
+        "MPARK": 4.35,
+        "GLRMK": 3.39,
+        "TSPOR": 2.79,
+        "POLHO": 2.76,
+        "TTKOM": 2.74,
+        "ENERY": 2.61,
+        "QUAGR": 2.61,
+        "MAGEN": 2.59,
+        "GENIL": 2.46
+      },
+      "outflow": {
+        "ASELS": 70.03,
+        "GARAN": 67.48,
+        "KCHOL": 45.81,
+        "THYAO": 28.24,
+        "SARAE": 23.1,
+        "ISCTR": 21.52,
+        "HEDEF": 18.74,
+        "AKBNK": 16.66,
+        "SISE": 15.32,
+        "BRSAN": 13.88,
+        "YKBNK": 12.43,
+        "AKENR": 10.75,
+        "AKFIS": 8.6,
+        "ENJSA": 8.27,
+        "TURSG": 7.94,
+        "EUPWR": 7.09,
+        "CWENE": 6.04,
+        "TAVHL": 5.52,
+        "ARMGD": 5.29,
+        "VAKBN": 5.13
+      }
     }
   ],
   "active": {
     "IN:TUPRS": {
       "since": "2026-12-08T10:00:55.525375+00:00",
-      "amount": 34.19,
-      "threshold": 15.81
-    },
-    "IN:HALKB": {
-      "since": "2026-12-08T10:30:53.508321+00:00",
-      "amount": 5.26,
-      "threshold": 5.0
+      "amount": 38.33,
+      "threshold": 16.24
     }
   },
   "last_alert": {
