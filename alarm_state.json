@@ -1,100 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-08T10:45:44.609987+00:00",
-      "inflow": {
-        "BIMAS": 93.98,
-        "TUPRS": 38.33,
-        "TCELL": 19.8,
-        "SASA": 13.12,
-        "EREGL": 7.07,
-        "PETKM": 6.74,
-        "GUBRF": 5.84,
-        "SAHOL": 5.57,
-        "HALKB": 5.23,
-        "ENKAI": 4.99,
-        "KTLEV": 4.55,
-        "MPARK": 4.35,
-        "GLRMK": 3.39,
-        "TSPOR": 2.79,
-        "POLHO": 2.76,
-        "TTKOM": 2.74,
-        "ENERY": 2.61,
-        "QUAGR": 2.61,
-        "MAGEN": 2.59,
-        "GENIL": 2.46
-      },
-      "outflow": {
-        "ASELS": 70.03,
-        "GARAN": 67.48,
-        "KCHOL": 45.81,
-        "THYAO": 28.24,
-        "SARAE": 23.1,
-        "ISCTR": 21.52,
-        "HEDEF": 18.74,
-        "AKBNK": 16.66,
-        "SISE": 15.32,
-        "BRSAN": 13.88,
-        "YKBNK": 12.43,
-        "AKENR": 10.75,
-        "AKFIS": 8.6,
-        "ENJSA": 8.27,
-        "TURSG": 7.94,
-        "EUPWR": 7.09,
-        "CWENE": 6.04,
-        "TAVHL": 5.52,
-        "ARMGD": 5.29,
-        "VAKBN": 5.13
-      }
-    },
-    {
-      "time": "2026-12-08T11:00:55.978761+00:00",
-      "inflow": {
-        "BIMAS": 98.99,
-        "TUPRS": 38.93,
-        "TCELL": 20.26,
-        "SASA": 13.63,
-        "EREGL": 12.12,
-        "KTLEV": 8.62,
-        "PETKM": 6.34,
-        "GUBRF": 5.53,
-        "ENKAI": 4.84,
-        "HALKB": 4.81,
-        "SAHOL": 4.5,
-        "MPARK": 4.48,
-        "TTKOM": 3.84,
-        "GLRMK": 3.07,
-        "GENIL": 2.81,
-        "POLHO": 2.76,
-        "QUAGR": 2.68,
-        "ENERY": 2.6,
-        "TSPOR": 2.6,
-        "TRMET": 2.54
-      },
-      "outflow": {
-        "GARAN": 70.15,
-        "ASELS": 61.69,
-        "KCHOL": 41.6,
-        "THYAO": 33.17,
-        "SARAE": 30.86,
-        "ISCTR": 23.31,
-        "YKBNK": 21.31,
-        "HEDEF": 19.37,
-        "SISE": 15.88,
-        "BRSAN": 12.66,
-        "AKBNK": 11.23,
-        "AKENR": 10.75,
-        "TAVHL": 9.63,
-        "ENJSA": 7.71,
-        "AKFIS": 7.64,
-        "TURSG": 6.86,
-        "EUPWR": 6.05,
-        "CWENE": 5.91,
-        "VAKBN": 5.7,
-        "ARMGD": 5.2
-      }
-    },
-    {
       "time": "2026-12-08T11:15:31.619412+00:00",
       "inflow": {
         "BIMAS": 100.97,
@@ -610,30 +516,56 @@
         "BAHKM": 7.21,
         "VAKBN": 7.2
       }
+    },
+    {
+      "time": "2026-12-08T14:00:56.168063+00:00",
+      "inflow": {
+        "BIMAS": 176.04,
+        "THYAO": 53.68,
+        "TUPRS": 42.74,
+        "YKBNK": 38.16,
+        "EREGL": 25.8,
+        "PGSUS": 22.82,
+        "ASELS": 22.79,
+        "TOASO": 20.01,
+        "EFOR": 18.76,
+        "TCELL": 16.66,
+        "SAHOL": 15.43,
+        "TURSG": 14.44,
+        "TTKOM": 8.98,
+        "GLRMK": 5.89,
+        "TRMET": 4.99,
+        "PETKM": 4.67,
+        "ASTOR": 4.52,
+        "CVKMD": 4.46,
+        "KGYO": 4.28,
+        "TSPOR": 4.23
+      },
+      "outflow": {
+        "KCHOL": 86.89,
+        "GARAN": 63.37,
+        "SARAE": 32.96,
+        "AKBNK": 22.26,
+        "BRSAN": 21.1,
+        "TAVHL": 20.93,
+        "HEDEF": 19.7,
+        "SISE": 15.94,
+        "ISCTR": 15.42,
+        "KTLEV": 14.89,
+        "ENJSA": 12.28,
+        "AKENR": 9.99,
+        "TGSAS": 9.95,
+        "ALARK": 9.61,
+        "EUPWR": 8.25,
+        "VAKBN": 8.13,
+        "AKFIS": 7.24,
+        "BAHKM": 6.96,
+        "AYGAZ": 6.19,
+        "EKGYO": 6.0
+      }
     }
   ],
-  "active": {
-    "IN:BIMAS": {
-      "since": "2026-12-08T13:45:36.335969+00:00",
-      "amount": 173.95,
-      "threshold": 13.48
-    },
-    "IN:YKBNK": {
-      "since": "2026-12-08T13:45:36.335969+00:00",
-      "amount": 36.8,
-      "threshold": 21.81
-    },
-    "IN:EFOR": {
-      "since": "2026-12-08T13:30:47.056349+00:00",
-      "amount": 17.13,
-      "threshold": 5.0
-    },
-    "IN:TTKOM": {
-      "since": "2026-12-08T13:45:36.335969+00:00",
-      "amount": 5.7,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
