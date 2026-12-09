@@ -469,53 +469,60 @@
         "KUYAS": 4.04,
         "ULKER": 4.0
       }
+    },
+    {
+      "time": "2026-12-09T09:30:44.809987+00:00",
+      "inflow": {
+        "ASELS": 249.26,
+        "EREGL": 115.25,
+        "YKBNK": 86.64,
+        "TUPRS": 64.44,
+        "AKBNK": 52.59,
+        "BIMAS": 48.0,
+        "KTLEV": 45.54,
+        "ISCTR": 37.44,
+        "ASTOR": 26.59,
+        "GARAN": 14.94,
+        "KRDMD": 11.47,
+        "SASA": 10.75,
+        "ODINE": 6.44,
+        "MPARK": 5.88,
+        "PGSUS": 5.36,
+        "HALKB": 4.96,
+        "SELEC": 4.84,
+        "TOASO": 4.57,
+        "TRALT": 4.47,
+        "POLHO": 3.85
+      },
+      "outflow": {
+        "TCELL": 64.0,
+        "THYAO": 36.37,
+        "KCHOL": 34.25,
+        "EKGYO": 20.75,
+        "SAHOL": 13.14,
+        "MGROS": 13.07,
+        "ARMGD": 11.93,
+        "TURSG": 11.7,
+        "VAKBN": 9.05,
+        "TKFEN": 7.88,
+        "ENJSA": 7.51,
+        "FROTO": 7.47,
+        "DOHOL": 7.46,
+        "AYDEM": 5.74,
+        "GZNMI": 4.15,
+        "AYGAZ": 4.12,
+        "SOKM": 4.11,
+        "SISE": 4.07,
+        "QUAGR": 4.01,
+        "TCKRC": 3.85
+      }
     }
   ],
   "active": {
-    "IN:ASELS": {
-      "since": "2026-12-09T09:00:55.232196+00:00",
-      "amount": 216.05,
-      "threshold": 20.22
-    },
-    "IN:EREGL": {
-      "since": "2026-12-09T08:45:33.906713+00:00",
-      "amount": 100.67,
-      "threshold": 6.86
-    },
-    "IN:TUPRS": {
-      "since": "2026-12-09T09:15:35.530648+00:00",
-      "amount": 73.19,
-      "threshold": 10.36
-    },
-    "IN:YKBNK": {
-      "since": "2026-12-09T09:00:55.232196+00:00",
-      "amount": 71.34,
-      "threshold": 11.87
-    },
-    "IN:AKBNK": {
-      "since": "2026-12-09T09:00:55.232196+00:00",
-      "amount": 41.9,
-      "threshold": 16.19
-    },
     "IN:KTLEV": {
       "since": "2026-12-09T09:00:55.232196+00:00",
-      "amount": 40.09,
-      "threshold": 24.73
-    },
-    "IN:ISCTR": {
-      "since": "2026-12-09T09:00:55.232196+00:00",
-      "amount": 33.73,
-      "threshold": 9.91
-    },
-    "IN:KRDMD": {
-      "since": "2026-12-09T09:15:35.530648+00:00",
-      "amount": 9.34,
-      "threshold": 5.0
-    },
-    "IN:TRALT": {
-      "since": "2026-12-09T09:15:35.530648+00:00",
-      "amount": 9.22,
-      "threshold": 5.0
+      "amount": 45.54,
+      "threshold": 26.47
     }
   },
   "last_alert": {
