@@ -46,6 +46,53 @@
         "ENJSA": 0.25,
         "KTLEV": 0.2
       }
+    },
+    {
+      "time": "2026-12-09T07:15:32.567145+00:00",
+      "inflow": {
+        "KTLEV": 50.18,
+        "YKBNK": 25.71,
+        "EREGL": 19.1,
+        "ISCTR": 9.38,
+        "SAHOL": 9.02,
+        "ODINE": 4.88,
+        "PGSUS": 4.68,
+        "AKBNK": 3.22,
+        "SELEC": 2.6,
+        "INFO": 2.25,
+        "ASTOR": 2.0,
+        "BTCIM": 1.9,
+        "POLHO": 1.71,
+        "KRDMD": 1.65,
+        "ALARK": 0.93,
+        "TOASO": 0.88,
+        "HDFGS": 0.78,
+        "MAGEN": 0.78,
+        "FROTO": 0.73,
+        "BIGEN": 0.55
+      },
+      "outflow": {
+        "THYAO": 15.0,
+        "TCELL": 14.35,
+        "ASELS": 10.93,
+        "GARAN": 8.46,
+        "KCHOL": 8.41,
+        "TUPRS": 6.92,
+        "MGROS": 6.54,
+        "HEDEF": 5.77,
+        "FZLGY": 3.94,
+        "SARAE": 3.0,
+        "KUYAS": 2.81,
+        "ARMGD": 2.66,
+        "SASA": 2.5,
+        "SISE": 2.5,
+        "TKFEN": 2.14,
+        "TRALT": 1.9,
+        "CVKMD": 1.48,
+        "GUBRF": 1.45,
+        "QUAGR": 1.45,
+        "EFOR": 1.44
+      }
     }
   ],
   "active": {},
