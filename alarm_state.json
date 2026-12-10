@@ -140,9 +140,62 @@
         "ISDMR": 3.34,
         "FROTO": 3.26
       }
+    },
+    {
+      "time": "2026-12-10T08:00:55.454541+00:00",
+      "inflow": {
+        "KTLEV": 41.78,
+        "SASA": 23.1,
+        "TCELL": 16.58,
+        "HEDEF": 12.84,
+        "GARAN": 10.03,
+        "TOASO": 6.11,
+        "BTCIM": 4.16,
+        "SELEC": 3.53,
+        "THYAO": 3.33,
+        "KARTN": 2.72,
+        "BLUME": 1.79,
+        "BRYAT": 1.65,
+        "SMART": 1.59,
+        "SKBNK": 1.58,
+        "ISVEA": 1.56,
+        "KUYAS": 1.33,
+        "TEHOL": 1.29,
+        "TRALT": 1.08,
+        "LIDER": 1.0,
+        "SANFM": 0.92
+      },
+      "outflow": {
+        "ASELS": 50.05,
+        "TUPRS": 36.02,
+        "BIMAS": 35.75,
+        "ISCTR": 27.62,
+        "YKBNK": 15.94,
+        "KCHOL": 14.49,
+        "ASTOR": 14.27,
+        "BRSAN": 13.28,
+        "MAVI": 11.79,
+        "ODINE": 11.6,
+        "ARMGD": 9.61,
+        "ENKAI": 8.68,
+        "AKBNK": 6.48,
+        "EREGL": 6.2,
+        "FROTO": 5.64,
+        "TAVHL": 5.26,
+        "TKFEN": 5.25,
+        "FZLGY": 4.87,
+        "SAHOL": 4.49,
+        "OYAKC": 3.5
+      }
     }
   ],
-  "active": {},
+  "active": {
+    "IN:TOASO": {
+      "since": "2026-12-10T08:00:55.454541+00:00",
+      "amount": 6.11,
+      "threshold": 5.0
+    }
+  },
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
