@@ -93,20 +93,56 @@
         "HALKB": 3.37,
         "ISDMR": 3.09
       }
+    },
+    {
+      "time": "2026-12-10T07:45:40.406945+00:00",
+      "inflow": {
+        "KTLEV": 32.44,
+        "TCELL": 18.65,
+        "SASA": 17.43,
+        "HEDEF": 12.11,
+        "THYAO": 3.88,
+        "BTCIM": 3.65,
+        "AKBNK": 3.15,
+        "PASEU": 2.72,
+        "SARAE": 2.68,
+        "SISE": 2.18,
+        "KARTN": 1.96,
+        "ISVEA": 1.72,
+        "SELEC": 1.7,
+        "KUYAS": 1.54,
+        "SMART": 1.52,
+        "TEHOL": 1.28,
+        "SKBNK": 1.19,
+        "ENJSA": 1.17,
+        "BLUME": 1.14,
+        "TTKOM": 1.05
+      },
+      "outflow": {
+        "BIMAS": 26.79,
+        "ISCTR": 25.63,
+        "TUPRS": 24.55,
+        "YKBNK": 20.77,
+        "BRSAN": 10.69,
+        "KCHOL": 10.53,
+        "ASTOR": 10.49,
+        "ASELS": 10.24,
+        "ODINE": 9.56,
+        "MAVI": 9.22,
+        "TRALT": 7.96,
+        "ENKAI": 6.57,
+        "SAHOL": 5.81,
+        "TKFEN": 4.72,
+        "FZLGY": 3.99,
+        "TAVHL": 3.9,
+        "INFO": 3.82,
+        "ARMGD": 3.72,
+        "ISDMR": 3.34,
+        "FROTO": 3.26
+      }
     }
   ],
-  "active": {
-    "IN:HEDEF": {
-      "since": "2026-12-10T07:30:44.852955+00:00",
-      "amount": 9.7,
-      "threshold": 5.0
-    },
-    "IN:TCELL": {
-      "since": "2026-12-10T07:30:44.852955+00:00",
-      "amount": 8.24,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
