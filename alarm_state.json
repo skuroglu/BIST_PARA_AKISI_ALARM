@@ -187,13 +187,60 @@
         "ASTOR": 5.7,
         "SISE": 5.16
       }
+    },
+    {
+      "time": "2026-12-11T08:00:52.524942+00:00",
+      "inflow": {
+        "THYAO": 134.27,
+        "KTLEV": 25.89,
+        "EREGL": 6.23,
+        "SASA": 5.7,
+        "PATEK": 5.31,
+        "ENERY": 2.84,
+        "TKFEN": 2.7,
+        "HUNER": 2.4,
+        "CWENE": 2.32,
+        "DOHOL": 1.51,
+        "IEYHO": 1.37,
+        "MIATK": 1.25,
+        "SMART": 1.14,
+        "SKBNK": 1.07,
+        "AHGAZ": 0.98,
+        "TURGG": 0.93,
+        "CGCAM": 0.92,
+        "TEHOL": 0.9,
+        "KGYO": 0.88,
+        "BINHO": 0.69
+      },
+      "outflow": {
+        "YKBNK": 124.02,
+        "ISCTR": 57.03,
+        "AKBNK": 39.38,
+        "ASELS": 22.04,
+        "TUPRS": 19.2,
+        "TRALT": 15.16,
+        "MAVI": 12.35,
+        "ASTOR": 12.31,
+        "GARAN": 12.17,
+        "SAHOL": 11.65,
+        "GUBRF": 11.16,
+        "KCHOL": 8.87,
+        "SISE": 8.6,
+        "TTKOM": 8.33,
+        "TCELL": 7.72,
+        "ALARK": 7.36,
+        "TRMET": 7.08,
+        "PEKGY": 6.84,
+        "EUPWR": 6.78,
+        "PGSUS": 5.69
+      }
     }
   ],
   "active": {
-    "IN:KTLEV": {
-      "since": "2026-12-11T07:30:43.865881+00:00",
-      "amount": 23.92,
-      "threshold": 10.81
+    "IN:PATEK": {
+      "since": "2026-12-11T08:00:52.524942+00:00",
+      "amount": 5.31,
+      "threshold": 5.0
     }
   },
   "last_alert": {
