@@ -422,6 +422,53 @@
         "GUBRF": 6.89,
         "PEKGY": 6.84
       }
+    },
+    {
+      "time": "2026-12-11T09:15:37.269120+00:00",
+      "inflow": {
+        "THYAO": 207.32,
+        "KRDMD": 7.16,
+        "PATEK": 6.89,
+        "DOHOL": 6.09,
+        "MGROS": 5.5,
+        "PGSUS": 5.4,
+        "HUNER": 4.36,
+        "AHGAZ": 3.0,
+        "TEHOL": 2.5,
+        "EREGL": 2.33,
+        "IHLAS": 1.99,
+        "CWENE": 1.82,
+        "SMART": 1.79,
+        "BANVT": 1.78,
+        "LYDHO": 1.53,
+        "MIATK": 1.53,
+        "TOASO": 1.48,
+        "KGYO": 1.33,
+        "TURGG": 1.12,
+        "DMRGD": 1.03
+      },
+      "outflow": {
+        "TUPRS": 202.43,
+        "YKBNK": 200.95,
+        "AKBNK": 97.1,
+        "ASELS": 75.12,
+        "ISCTR": 38.82,
+        "KCHOL": 36.67,
+        "SAHOL": 34.9,
+        "ASTOR": 21.72,
+        "GARAN": 19.8,
+        "VAKBN": 19.3,
+        "SISE": 19.21,
+        "ENKAI": 14.81,
+        "FROTO": 12.88,
+        "SASA": 12.45,
+        "MAVI": 12.38,
+        "ALARK": 11.23,
+        "ODINE": 8.39,
+        "AYGAZ": 8.1,
+        "TCELL": 7.89,
+        "GUBRF": 7.25
+      }
     }
   ],
   "active": {},
