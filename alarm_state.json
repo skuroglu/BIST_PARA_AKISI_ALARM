@@ -140,18 +140,60 @@
         "HEDEF": 5.41,
         "PETKM": 3.68
       }
+    },
+    {
+      "time": "2026-12-11T07:45:33.212397+00:00",
+      "inflow": {
+        "THYAO": 89.25,
+        "KTLEV": 23.92,
+        "EREGL": 5.56,
+        "SASA": 4.01,
+        "PATEK": 3.66,
+        "HUNER": 2.33,
+        "TKFEN": 2.2,
+        "ENERY": 1.98,
+        "HEDEF": 1.95,
+        "TEHOL": 1.87,
+        "FZLGY": 1.56,
+        "TOASO": 1.56,
+        "SARAE": 1.19,
+        "CGCAM": 1.13,
+        "IEYHO": 1.07,
+        "AKENR": 0.94,
+        "KGYO": 0.92,
+        "SOKM": 0.86,
+        "AHGAZ": 0.79,
+        "TURGG": 0.78
+      },
+      "outflow": {
+        "YKBNK": 75.24,
+        "ASELS": 51.47,
+        "ISCTR": 35.76,
+        "AKBNK": 32.09,
+        "TUPRS": 29.8,
+        "KCHOL": 14.51,
+        "TRALT": 12.35,
+        "SAHOL": 11.04,
+        "GARAN": 10.68,
+        "TTKOM": 9.74,
+        "EUPWR": 8.86,
+        "BIMAS": 7.86,
+        "MAVI": 7.68,
+        "ALARK": 7.01,
+        "PEKGY": 6.84,
+        "GUBRF": 6.53,
+        "FROTO": 6.44,
+        "TRMET": 6.15,
+        "ASTOR": 5.7,
+        "SISE": 5.16
+      }
     }
   ],
   "active": {
     "IN:KTLEV": {
       "since": "2026-12-11T07:30:43.865881+00:00",
-      "amount": 21.48,
-      "threshold": 5.0
-    },
-    "IN:TOASO": {
-      "since": "2026-12-11T07:30:43.865881+00:00",
-      "amount": 5.77,
-      "threshold": 5.0
+      "amount": 23.92,
+      "threshold": 10.81
     }
   },
   "last_alert": {
