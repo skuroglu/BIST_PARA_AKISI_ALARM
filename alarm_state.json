@@ -46,6 +46,53 @@
         "AKGRT": 0.59,
         "MEGMT": 0.57
       }
+    },
+    {
+      "time": "2026-12-11T07:15:32.092861+00:00",
+      "inflow": {
+        "THYAO": 63.91,
+        "KTLEV": 16.41,
+        "TOASO": 6.38,
+        "SASA": 5.38,
+        "FZLGY": 2.62,
+        "TEHOL": 2.26,
+        "EKGYO": 2.23,
+        "CVKMD": 1.46,
+        "TURSG": 1.11,
+        "ENERY": 1.01,
+        "EREGL": 0.99,
+        "SARAE": 0.97,
+        "INFO": 0.88,
+        "SKBNK": 0.81,
+        "PATEK": 0.78,
+        "CGCAM": 0.72,
+        "KGYO": 0.63,
+        "CIMSA": 0.54,
+        "ISDMR": 0.49,
+        "TKFEN": 0.43
+      },
+      "outflow": {
+        "TUPRS": 41.16,
+        "ASELS": 28.25,
+        "TRALT": 15.44,
+        "ASTOR": 15.39,
+        "BIMAS": 10.92,
+        "SAHOL": 10.13,
+        "AKBNK": 8.88,
+        "GUBRF": 8.31,
+        "PEKGY": 6.84,
+        "HEDEF": 6.53,
+        "TRMET": 5.6,
+        "ISCTR": 5.17,
+        "KCHOL": 5.08,
+        "TTKOM": 5.08,
+        "FROTO": 4.84,
+        "ALARK": 4.81,
+        "YKBNK": 3.31,
+        "EUPWR": 3.22,
+        "TCELL": 3.15,
+        "PGSUS": 3.07
+      }
     }
   ],
   "active": {},
