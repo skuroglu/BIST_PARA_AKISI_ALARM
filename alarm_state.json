@@ -328,17 +328,64 @@
         "BRSAN": 6.22,
         "TAVHL": 6.0
       }
+    },
+    {
+      "time": "2026-12-15T08:45:30.445082+00:00",
+      "inflow": {
+        "BIMAS": 32.16,
+        "AKBNK": 24.52,
+        "TUPRS": 18.68,
+        "EFOR": 14.07,
+        "PETKM": 12.29,
+        "SISE": 8.93,
+        "SARAE": 8.58,
+        "DOHOL": 6.3,
+        "ULKER": 5.14,
+        "ENKAI": 4.95,
+        "INFO": 4.85,
+        "GARAN": 4.17,
+        "KGYO": 3.49,
+        "KRDMD": 3.37,
+        "HRKET": 3.23,
+        "FROTO": 2.51,
+        "MIATK": 2.51,
+        "TRMET": 2.35,
+        "BTCIM": 2.0,
+        "ANSGR": 1.99
+      },
+      "outflow": {
+        "ASELS": 206.53,
+        "YKBNK": 76.38,
+        "ISCTR": 54.0,
+        "ASTOR": 53.26,
+        "KTLEV": 44.13,
+        "THYAO": 42.71,
+        "TRALT": 32.2,
+        "VAKBN": 26.47,
+        "SASA": 25.45,
+        "TURSG": 16.99,
+        "EREGL": 16.54,
+        "PASEU": 11.18,
+        "SAHOL": 10.7,
+        "BIGEN": 10.64,
+        "TTKOM": 10.55,
+        "PEKGY": 9.84,
+        "FZLGY": 8.68,
+        "KCHOL": 6.7,
+        "ODINE": 6.11,
+        "GUBRF": 5.72
+      }
     }
   ],
   "active": {
     "IN:EFOR": {
       "since": "2026-12-15T08:30:42.504500+00:00",
-      "amount": 13.6,
+      "amount": 14.07,
       "threshold": 5.0
     },
-    "IN:GARAN": {
-      "since": "2026-12-15T08:30:42.504500+00:00",
-      "amount": 13.15,
+    "IN:ULKER": {
+      "since": "2026-12-15T08:45:30.445082+00:00",
+      "amount": 5.14,
       "threshold": 5.0
     }
   },
