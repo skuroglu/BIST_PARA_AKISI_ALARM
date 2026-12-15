@@ -93,6 +93,53 @@
         "GUBRF": 2.59,
         "FZLGY": 2.38
       }
+    },
+    {
+      "time": "2026-12-15T07:30:53.760170+00:00",
+      "inflow": {
+        "HEDEF": 14.65,
+        "TURSG": 12.06,
+        "GARAN": 10.78,
+        "SISE": 9.89,
+        "EFOR": 8.62,
+        "INFO": 4.45,
+        "DOHOL": 3.95,
+        "SARAE": 3.6,
+        "BTCIM": 3.4,
+        "PETKM": 2.79,
+        "PGSUS": 2.43,
+        "TUPRS": 2.37,
+        "HRKET": 2.01,
+        "KGYO": 1.89,
+        "TCELL": 1.77,
+        "SKBNK": 1.33,
+        "SELEC": 1.3,
+        "MIATK": 1.26,
+        "TKFEN": 1.13,
+        "ULKER": 1.03
+      },
+      "outflow": {
+        "YKBNK": 70.75,
+        "ASELS": 39.39,
+        "TRALT": 37.84,
+        "THYAO": 35.84,
+        "ASTOR": 18.46,
+        "KTLEV": 17.73,
+        "ISCTR": 15.95,
+        "VAKBN": 13.99,
+        "EREGL": 13.26,
+        "PEKGY": 9.84,
+        "PASEU": 8.92,
+        "SAHOL": 7.94,
+        "AKBNK": 7.77,
+        "BIGEN": 6.54,
+        "SASA": 6.09,
+        "FZLGY": 4.68,
+        "TAVHL": 4.43,
+        "TTKOM": 3.95,
+        "HDFGS": 3.83,
+        "BRSAN": 3.57
+      }
     }
   ],
   "active": {},
