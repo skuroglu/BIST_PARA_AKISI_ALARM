@@ -46,6 +46,53 @@
         "KUYAS": 0.52,
         "AKFIS": 0.48
       }
+    },
+    {
+      "time": "2026-12-15T07:15:32.725653+00:00",
+      "inflow": {
+        "TURSG": 52.52,
+        "HEDEF": 14.31,
+        "KCHOL": 12.63,
+        "SISE": 11.25,
+        "EFOR": 7.86,
+        "SARAE": 5.66,
+        "KTLEV": 5.13,
+        "TCELL": 3.95,
+        "DOHOL": 3.24,
+        "PETKM": 3.22,
+        "GARAN": 2.9,
+        "INFO": 2.27,
+        "ULKER": 2.06,
+        "AKGRT": 1.55,
+        "PGSUS": 1.44,
+        "KGYO": 1.35,
+        "TKFEN": 1.3,
+        "FROTO": 1.21,
+        "HRKET": 1.21,
+        "BTCIM": 1.18
+      },
+      "outflow": {
+        "THYAO": 33.56,
+        "ASELS": 32.05,
+        "YKBNK": 29.55,
+        "TRALT": 24.89,
+        "ASTOR": 20.46,
+        "PEKGY": 9.84,
+        "AKBNK": 8.19,
+        "TUPRS": 7.67,
+        "BIGEN": 6.53,
+        "PASEU": 6.41,
+        "EREGL": 5.68,
+        "VAKBN": 4.54,
+        "HALKB": 4.51,
+        "ISCTR": 4.24,
+        "BIMAS": 3.84,
+        "RTALB": 3.57,
+        "HDFGS": 3.29,
+        "MGROS": 3.27,
+        "GUBRF": 2.59,
+        "FZLGY": 2.38
+      }
     }
   ],
   "active": {},
