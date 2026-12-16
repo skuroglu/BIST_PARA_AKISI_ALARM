@@ -46,6 +46,53 @@
         "SASA": 0.2,
         "TAVHL": 0.2
       }
+    },
+    {
+      "time": "2026-12-16T07:15:32.404484+00:00",
+      "inflow": {
+        "EREGL": 17.33,
+        "ASELS": 13.7,
+        "GARAN": 11.38,
+        "BRSAN": 7.67,
+        "VAKBN": 5.98,
+        "SAHOL": 5.19,
+        "HALKB": 3.34,
+        "ISCTR": 2.72,
+        "AKSEN": 2.69,
+        "TTKOM": 0.91,
+        "BIGEN": 0.8,
+        "SNGYO": 0.72,
+        "GWIND": 0.66,
+        "CCOLA": 0.63,
+        "ORZAX": 0.63,
+        "PASEU": 0.62,
+        "TUPRS": 0.62,
+        "SARAE": 0.61,
+        "DMRGD": 0.59,
+        "ANELE": 0.57
+      },
+      "outflow": {
+        "ASTOR": 37.87,
+        "DOHOL": 23.31,
+        "BIMAS": 21.64,
+        "AKBNK": 17.79,
+        "KTLEV": 13.35,
+        "KCHOL": 13.09,
+        "MGROS": 11.42,
+        "PGSUS": 10.77,
+        "THYAO": 6.44,
+        "YKBNK": 6.04,
+        "TAVHL": 4.23,
+        "TRALT": 3.88,
+        "TOASO": 3.7,
+        "FROTO": 3.04,
+        "CWENE": 2.89,
+        "RTALB": 2.89,
+        "MAGEN": 2.63,
+        "SASA": 2.41,
+        "KGYO": 2.22,
+        "ENERY": 2.19
+      }
     }
   ],
   "active": {},
