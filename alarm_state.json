@@ -1,100 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-16T11:00:58.992790+00:00",
-      "inflow": {
-        "TUPRS": 95.01,
-        "GARAN": 46.84,
-        "BRSAN": 9.14,
-        "MAVI": 7.85,
-        "SARAE": 4.75,
-        "CIMSA": 4.52,
-        "ALTNY": 4.48,
-        "PGSUS": 3.95,
-        "IZFAS": 3.37,
-        "BALSU": 3.06,
-        "SDTTR": 2.93,
-        "TRMET": 2.79,
-        "MIATK": 2.2,
-        "BAHKM": 2.17,
-        "TEHOL": 2.14,
-        "HUNER": 2.1,
-        "ALARK": 2.05,
-        "TGSAS": 2.04,
-        "RGYAS": 1.98,
-        "BTCIM": 1.77
-      },
-      "outflow": {
-        "ASTOR": 120.53,
-        "ASELS": 112.44,
-        "BIMAS": 110.39,
-        "KTLEV": 109.26,
-        "AKBNK": 68.68,
-        "KCHOL": 60.79,
-        "THYAO": 51.34,
-        "YKBNK": 50.65,
-        "ISCTR": 41.29,
-        "TRALT": 32.46,
-        "SAHOL": 26.94,
-        "GUBRF": 25.88,
-        "SASA": 18.67,
-        "MGROS": 17.83,
-        "VAKBN": 16.07,
-        "EREGL": 15.71,
-        "CWENE": 12.8,
-        "SISE": 10.69,
-        "HEDEF": 10.56,
-        "KRDMD": 10.37
-      }
-    },
-    {
-      "time": "2026-12-16T11:15:31.186849+00:00",
-      "inflow": {
-        "TUPRS": 88.66,
-        "GARAN": 46.47,
-        "BRSAN": 11.69,
-        "PGSUS": 11.4,
-        "MAVI": 6.63,
-        "SARAE": 5.26,
-        "CIMSA": 4.86,
-        "ALTNY": 4.43,
-        "IZFAS": 3.39,
-        "MIATK": 3.29,
-        "BALSU": 3.21,
-        "SDTTR": 3.2,
-        "HUNER": 2.26,
-        "TEHOL": 2.13,
-        "BAHKM": 2.11,
-        "TGSAS": 1.99,
-        "GLRMK": 1.93,
-        "TRMET": 1.92,
-        "BTCIM": 1.88,
-        "RGYAS": 1.84
-      },
-      "outflow": {
-        "ASELS": 122.23,
-        "ASTOR": 121.16,
-        "KTLEV": 120.81,
-        "BIMAS": 115.45,
-        "AKBNK": 67.92,
-        "KCHOL": 66.29,
-        "YKBNK": 45.56,
-        "THYAO": 45.36,
-        "ISCTR": 39.79,
-        "TRALT": 30.94,
-        "SAHOL": 28.6,
-        "GUBRF": 26.23,
-        "MGROS": 18.22,
-        "EREGL": 14.95,
-        "SASA": 14.85,
-        "EKGYO": 14.24,
-        "CWENE": 13.74,
-        "SISE": 13.66,
-        "KRDMD": 11.56,
-        "HEDEF": 11.18
-      }
-    },
-    {
       "time": "2026-12-16T11:30:43.588224+00:00",
       "inflow": {
         "TUPRS": 90.0,
@@ -610,27 +516,64 @@
         "TCKRC": 9.15,
         "ENERY": 8.83
       }
+    },
+    {
+      "time": "2026-12-16T14:15:34.659077+00:00",
+      "inflow": {
+        "TUPRS": 142.25,
+        "ISCTR": 23.9,
+        "PGSUS": 16.18,
+        "GARAN": 15.28,
+        "VAKBN": 14.86,
+        "YKBNK": 14.51,
+        "TURSG": 13.11,
+        "BRSAN": 11.34,
+        "MAVI": 10.14,
+        "IZFAS": 6.96,
+        "GLRMK": 6.85,
+        "CIMSA": 6.46,
+        "ALTNY": 4.94,
+        "MIATK": 4.92,
+        "BTCIM": 3.56,
+        "PETKM": 3.54,
+        "SDTTR": 3.54,
+        "BLUME": 3.45,
+        "GENIL": 3.38,
+        "AYGAZ": 3.17
+      },
+      "outflow": {
+        "ASELS": 198.88,
+        "ASTOR": 117.98,
+        "BIMAS": 113.93,
+        "THYAO": 91.91,
+        "KTLEV": 81.61,
+        "KCHOL": 73.85,
+        "TRALT": 47.82,
+        "SAHOL": 28.95,
+        "EREGL": 26.5,
+        "TCELL": 24.24,
+        "EKGYO": 22.75,
+        "CWENE": 20.3,
+        "SASA": 17.43,
+        "GUBRF": 16.36,
+        "SISE": 14.42,
+        "KARTN": 13.67,
+        "KRDMD": 11.08,
+        "FZLGY": 9.77,
+        "TCKRC": 9.35,
+        "ENERY": 9.29
+      }
     }
   ],
   "active": {
-    "IN:GARAN": {
-      "since": "2026-12-16T13:45:36.615128+00:00",
-      "amount": 17.9,
-      "threshold": 7.23
-    },
     "IN:PGSUS": {
       "since": "2026-12-16T14:00:57.220665+00:00",
-      "amount": 14.45,
-      "threshold": 5.83
-    },
-    "IN:TURSG": {
-      "since": "2026-12-16T14:00:57.220665+00:00",
-      "amount": 12.29,
-      "threshold": 5.0
+      "amount": 16.18,
+      "threshold": 6.26
     },
     "IN:BRSAN": {
       "since": "2026-12-16T13:45:36.615128+00:00",
-      "amount": 9.88,
+      "amount": 11.34,
       "threshold": 5.0
     }
   },
