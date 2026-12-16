@@ -563,12 +563,59 @@
         "KRDMD": 11.56,
         "HEDEF": 11.18
       }
+    },
+    {
+      "time": "2026-12-16T11:30:43.588224+00:00",
+      "inflow": {
+        "TUPRS": 90.0,
+        "GARAN": 47.33,
+        "BRSAN": 12.26,
+        "PGSUS": 10.35,
+        "VAKBN": 8.23,
+        "MAVI": 7.62,
+        "CIMSA": 5.15,
+        "SARAE": 5.1,
+        "ALTNY": 4.38,
+        "MIATK": 3.52,
+        "IZFAS": 3.39,
+        "SDTTR": 3.22,
+        "BALSU": 2.96,
+        "GLRMK": 2.47,
+        "BAHKM": 2.17,
+        "TEHOL": 2.08,
+        "TGSAS": 2.07,
+        "BTCIM": 2.06,
+        "HUNER": 1.97,
+        "ATATP": 1.93
+      },
+      "outflow": {
+        "ASELS": 135.44,
+        "BIMAS": 134.86,
+        "ASTOR": 121.56,
+        "KTLEV": 103.18,
+        "KCHOL": 58.13,
+        "THYAO": 50.74,
+        "AKBNK": 41.15,
+        "YKBNK": 33.24,
+        "SAHOL": 29.83,
+        "GUBRF": 27.31,
+        "TRALT": 25.17,
+        "ISCTR": 25.05,
+        "MGROS": 18.14,
+        "EKGYO": 15.85,
+        "EREGL": 14.49,
+        "SASA": 14.16,
+        "CWENE": 13.65,
+        "SISE": 13.45,
+        "KRDMD": 13.39,
+        "HEDEF": 10.02
+      }
     }
   ],
   "active": {
-    "IN:SARAE": {
-      "since": "2026-12-16T11:15:31.186849+00:00",
-      "amount": 5.26,
+    "IN:BRSAN": {
+      "since": "2026-12-16T11:30:43.588224+00:00",
+      "amount": 12.26,
       "threshold": 5.0
     }
   },
