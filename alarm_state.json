@@ -281,15 +281,56 @@
         "DMRGD": 5.89,
         "BRSAN": 5.18
       }
+    },
+    {
+      "time": "2026-12-18T08:30:47.774701+00:00",
+      "inflow": {
+        "KCHOL": 18.34,
+        "SISE": 4.24,
+        "TURSG": 3.5,
+        "EREGL": 3.05,
+        "ENJSA": 2.76,
+        "SKBNK": 2.62,
+        "TKFEN": 2.31,
+        "EKGYO": 2.14,
+        "MIATK": 1.87,
+        "ALBRK": 1.81,
+        "AKSEN": 1.77,
+        "HEKTS": 1.64,
+        "NETAS": 1.47,
+        "TCKRC": 1.31,
+        "GLRMK": 1.23,
+        "OZATD": 1.19,
+        "CIMSA": 1.18,
+        "HRKET": 1.09,
+        "SMART": 0.96,
+        "BLUME": 0.9
+      },
+      "outflow": {
+        "ASELS": 69.67,
+        "YKBNK": 58.99,
+        "MAGEN": 48.21,
+        "AKBNK": 33.71,
+        "FROTO": 24.34,
+        "TUPRS": 21.98,
+        "MGROS": 20.41,
+        "TRALT": 19.88,
+        "THYAO": 15.39,
+        "SAHOL": 14.72,
+        "VAKBN": 14.19,
+        "KTLEV": 12.73,
+        "ISCTR": 12.65,
+        "TTKOM": 11.46,
+        "ASTOR": 10.02,
+        "TCELL": 9.04,
+        "PGSUS": 7.83,
+        "KARTN": 6.63,
+        "KRDMD": 6.09,
+        "DMRGD": 5.94
+      }
     }
   ],
-  "active": {
-    "IN:KCHOL": {
-      "since": "2026-12-18T08:15:36.799768+00:00",
-      "amount": 14.73,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
