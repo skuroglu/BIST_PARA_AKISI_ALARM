@@ -46,6 +46,53 @@
         "MGROS": 0.37,
         "EREGL": 0.35
       }
+    },
+    {
+      "time": "2026-12-18T07:15:49.148121+00:00",
+      "inflow": {
+        "ISCTR": 15.37,
+        "KCHOL": 15.03,
+        "YKBNK": 4.71,
+        "AKBNK": 4.28,
+        "GARAN": 3.54,
+        "EKGYO": 1.97,
+        "SISE": 1.36,
+        "SKBNK": 1.25,
+        "RTALB": 1.01,
+        "TKFEN": 0.86,
+        "ODINE": 0.82,
+        "DOHOL": 0.74,
+        "SELEC": 0.65,
+        "BAHKM": 0.63,
+        "BLUME": 0.52,
+        "TCKRC": 0.49,
+        "EKSUN": 0.46,
+        "IEYHO": 0.41,
+        "MRGYO": 0.34,
+        "OZATD": 0.33
+      },
+      "outflow": {
+        "ASELS": 37.52,
+        "TUPRS": 25.96,
+        "KTLEV": 11.39,
+        "KARTN": 8.04,
+        "ASTOR": 6.73,
+        "MAGEN": 6.6,
+        "PGSUS": 6.35,
+        "TTKOM": 6.26,
+        "MGROS": 5.25,
+        "THYAO": 5.03,
+        "HEDEF": 3.81,
+        "HATSN": 3.57,
+        "SAHOL": 2.96,
+        "TCELL": 2.88,
+        "TURSG": 2.66,
+        "BIMAS": 2.36,
+        "HALKB": 2.32,
+        "GEREL": 2.13,
+        "FROTO": 2.08,
+        "EREGL": 1.97
+      }
     }
   ],
   "active": {},
