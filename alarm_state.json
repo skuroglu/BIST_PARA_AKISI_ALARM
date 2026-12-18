@@ -187,6 +187,53 @@
         "BIMAS": 4.64,
         "HALKB": 4.32
       }
+    },
+    {
+      "time": "2026-12-18T08:00:49.306867+00:00",
+      "inflow": {
+        "KCHOL": 20.45,
+        "ISCTR": 5.51,
+        "GARAN": 4.17,
+        "SELEC": 2.56,
+        "SKBNK": 2.15,
+        "NETAS": 1.92,
+        "OZATD": 1.73,
+        "ENJSA": 1.65,
+        "BLUME": 1.51,
+        "GLRMK": 1.46,
+        "ALBRK": 1.41,
+        "MIATK": 1.35,
+        "TCKRC": 1.34,
+        "TURSG": 1.05,
+        "BALSU": 0.96,
+        "SMART": 0.93,
+        "KARCL": 0.92,
+        "HEKTS": 0.86,
+        "INFO": 0.85,
+        "SISE": 0.78
+      },
+      "outflow": {
+        "ASELS": 61.73,
+        "AKBNK": 33.5,
+        "YKBNK": 26.9,
+        "TUPRS": 23.6,
+        "MAGEN": 21.84,
+        "TRALT": 20.85,
+        "FROTO": 20.84,
+        "MGROS": 11.2,
+        "THYAO": 10.79,
+        "SASA": 9.64,
+        "ASTOR": 9.41,
+        "TTKOM": 9.29,
+        "BRSAN": 8.68,
+        "KARTN": 7.28,
+        "PGSUS": 6.9,
+        "HALKB": 6.69,
+        "KTLEV": 5.95,
+        "SAHOL": 5.79,
+        "DMRGD": 5.68,
+        "TCELL": 5.5
+      }
     }
   ],
   "active": {},
