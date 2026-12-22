@@ -140,6 +140,53 @@
         "SISE": 3.89,
         "PGSUS": 3.7
       }
+    },
+    {
+      "time": "2026-12-22T07:45:39.115062+00:00",
+      "inflow": {
+        "KTLEV": 36.88,
+        "TUPRS": 22.02,
+        "PETKM": 6.81,
+        "HALKB": 4.34,
+        "ORZAX": 3.45,
+        "AKSEN": 3.23,
+        "TKFEN": 2.91,
+        "SARAE": 2.52,
+        "TURSG": 1.92,
+        "BIGEN": 1.84,
+        "HEKTS": 1.64,
+        "ISVEA": 1.39,
+        "FZLGY": 1.23,
+        "GSRAY": 1.16,
+        "GLRMK": 1.15,
+        "SELEC": 1.15,
+        "ANGEN": 1.05,
+        "BVSAN": 0.93,
+        "ALARK": 0.89,
+        "CWENE": 0.73
+      },
+      "outflow": {
+        "ASTOR": 66.31,
+        "YKBNK": 32.25,
+        "THYAO": 21.77,
+        "KCHOL": 20.01,
+        "ASELS": 19.94,
+        "AKBNK": 10.17,
+        "KARTN": 9.39,
+        "TTKOM": 9.04,
+        "EREGL": 8.75,
+        "KRDMD": 7.83,
+        "YEOTK": 7.2,
+        "ISCTR": 6.89,
+        "GARAN": 6.86,
+        "AEFES": 6.0,
+        "EKGYO": 4.83,
+        "ENKAI": 4.41,
+        "VAKBN": 4.3,
+        "TRALT": 4.28,
+        "SISE": 4.15,
+        "SASA": 3.23
+      }
     }
   ],
   "active": {},
