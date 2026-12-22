@@ -563,33 +563,65 @@
         "CVKMD": 11.72,
         "KRDMD": 10.38
       }
+    },
+    {
+      "time": "2026-12-22T14:45:36.395843+00:00",
+      "inflow": {
+        "ASELS": 136.3,
+        "TUPRS": 88.8,
+        "EREGL": 63.84,
+        "THYAO": 31.47,
+        "TOASO": 30.19,
+        "HALKB": 29.33,
+        "GARAN": 25.89,
+        "DOHOL": 23.98,
+        "TAVHL": 17.84,
+        "SARAE": 12.4,
+        "GLRMK": 11.13,
+        "YKBNK": 10.69,
+        "BIMAS": 9.17,
+        "TURSG": 7.72,
+        "POLHO": 5.26,
+        "RTALB": 4.95,
+        "ORZAX": 4.87,
+        "BIGEN": 4.01,
+        "ANGEN": 3.88,
+        "CIMSA": 3.82
+      },
+      "outflow": {
+        "ASTOR": 249.75,
+        "EKGYO": 86.35,
+        "AKBNK": 78.51,
+        "KCHOL": 70.94,
+        "ISCTR": 67.59,
+        "VAKBN": 48.73,
+        "AEFES": 43.18,
+        "TTKOM": 42.59,
+        "MGROS": 39.1,
+        "SASA": 33.16,
+        "KTLEV": 26.39,
+        "PGSUS": 26.29,
+        "SAHOL": 24.06,
+        "TSKB": 22.42,
+        "TRALT": 21.89,
+        "HEDEF": 20.3,
+        "CVKMD": 16.08,
+        "TCELL": 11.71,
+        "FZLGY": 10.68,
+        "KARTN": 10.24
+      }
     }
   ],
   "active": {
-    "IN:EREGL": {
-      "since": "2026-12-22T14:30:50.970211+00:00",
-      "amount": 43.78,
-      "threshold": 10.44
-    },
-    "IN:YKBNK": {
-      "since": "2026-12-22T14:30:50.970211+00:00",
-      "amount": 38.73,
-      "threshold": 20.22
-    },
-    "IN:GARAN": {
-      "since": "2026-12-22T14:30:50.970211+00:00",
-      "amount": 27.18,
-      "threshold": 12.31
-    },
-    "IN:GLRMK": {
-      "since": "2026-12-22T14:30:50.970211+00:00",
-      "amount": 14.14,
+    "IN:TOASO": {
+      "since": "2026-12-22T14:45:36.395843+00:00",
+      "amount": 30.19,
       "threshold": 5.0
     },
-    "IN:ORZAX": {
-      "since": "2026-12-22T14:30:50.970211+00:00",
-      "amount": 5.1,
-      "threshold": 5.0
+    "IN:HALKB": {
+      "since": "2026-12-22T14:45:36.395843+00:00",
+      "amount": 29.33,
+      "threshold": 8.12
     }
   },
   "last_alert": {
