@@ -46,6 +46,53 @@
         "KCHOL": 0.58,
         "TUPRS": 0.57
       }
+    },
+    {
+      "time": "2026-12-22T07:15:38.152261+00:00",
+      "inflow": {
+        "KTLEV": 10.52,
+        "THYAO": 4.71,
+        "HALKB": 4.33,
+        "ENERY": 3.29,
+        "SASA": 2.79,
+        "PETKM": 2.66,
+        "SAHOL": 2.23,
+        "GARAN": 1.96,
+        "SELEC": 1.32,
+        "TKFEN": 1.32,
+        "HEKTS": 1.18,
+        "BVSAN": 0.99,
+        "AYGAZ": 0.96,
+        "TRALT": 0.89,
+        "EFOR": 0.84,
+        "GSRAY": 0.72,
+        "ANGEN": 0.67,
+        "ORZAX": 0.64,
+        "TEHOL": 0.59,
+        "TOASO": 0.57
+      },
+      "outflow": {
+        "ASTOR": 41.98,
+        "YKBNK": 20.14,
+        "ASELS": 14.26,
+        "ISCTR": 11.96,
+        "KARTN": 8.63,
+        "YEOTK": 6.86,
+        "KCHOL": 6.69,
+        "AEFES": 5.33,
+        "KRDMD": 4.5,
+        "TTKOM": 3.87,
+        "HEDEF": 3.77,
+        "PGSUS": 3.62,
+        "AKBNK": 3.29,
+        "SISE": 3.17,
+        "AHGAZ": 2.82,
+        "BIMAS": 2.81,
+        "BANVT": 2.73,
+        "ENKAI": 2.57,
+        "VAKBN": 2.49,
+        "TUPRS": 2.28
+      }
     }
   ],
   "active": {},
