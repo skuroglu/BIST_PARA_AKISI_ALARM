@@ -563,40 +563,56 @@
         "CVKMD": 9.7,
         "EUPWR": 9.51
       }
+    },
+    {
+      "time": "2026-12-22T14:01:04.845634+00:00",
+      "inflow": {
+        "ASELS": 88.84,
+        "THYAO": 56.94,
+        "EREGL": 40.81,
+        "TUPRS": 32.89,
+        "HALKB": 32.4,
+        "BIMAS": 30.24,
+        "GARAN": 30.16,
+        "TOASO": 26.18,
+        "DOHOL": 23.03,
+        "TAVHL": 20.25,
+        "GLRMK": 14.15,
+        "SARAE": 8.23,
+        "TURSG": 7.63,
+        "ENERY": 5.88,
+        "POLHO": 5.25,
+        "RTALB": 5.14,
+        "TKFEN": 4.9,
+        "ORZAX": 4.82,
+        "YKBNK": 4.27,
+        "AYGAZ": 4.02
+      },
+      "outflow": {
+        "ASTOR": 249.06,
+        "AKBNK": 81.01,
+        "EKGYO": 73.44,
+        "ISCTR": 69.77,
+        "KCHOL": 68.19,
+        "TTKOM": 51.53,
+        "VAKBN": 47.07,
+        "TRALT": 46.83,
+        "AEFES": 42.13,
+        "MGROS": 35.82,
+        "SASA": 26.89,
+        "HEDEF": 26.13,
+        "SAHOL": 25.89,
+        "PGSUS": 22.73,
+        "TSKB": 17.59,
+        "KRDMD": 13.12,
+        "YEOTK": 12.51,
+        "CVKMD": 11.03,
+        "CCOLA": 10.22,
+        "KARTN": 9.83
+      }
     }
   ],
-  "active": {
-    "IN:ASELS": {
-      "since": "2026-12-22T13:45:55.360017+00:00",
-      "amount": 93.03,
-      "threshold": 44.66
-    },
-    "IN:EREGL": {
-      "since": "2026-12-22T13:31:02.169834+00:00",
-      "amount": 41.52,
-      "threshold": 9.34
-    },
-    "IN:GARAN": {
-      "since": "2026-12-22T13:45:55.360017+00:00",
-      "amount": 36.88,
-      "threshold": 11.71
-    },
-    "IN:TAVHL": {
-      "since": "2026-12-22T13:31:02.169834+00:00",
-      "amount": 19.71,
-      "threshold": 5.0
-    },
-    "IN:TURSG": {
-      "since": "2026-12-22T13:45:55.360017+00:00",
-      "amount": 7.03,
-      "threshold": 5.0
-    },
-    "IN:ORZAX": {
-      "since": "2026-12-22T13:45:55.360017+00:00",
-      "amount": 5.63,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
