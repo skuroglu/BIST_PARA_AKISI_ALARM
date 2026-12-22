@@ -915,6 +915,10 @@ def main():
         "last_alert": last_alert,
         "last_alert_amount": last_alert_amount
     }
+    # Para akisi disi kayitlar (or. KAP haber alarmi "kap") korunur.
+    for anahtar, deger in durum.items():
+        if anahtar not in yeni_durum:
+            yeni_durum[anahtar] = deger
     STATE_FILE.write_text(
         json.dumps(yeni_durum, ensure_ascii=False, indent=2),
         encoding="utf-8"
@@ -924,4 +928,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        # KAP haber alarmi: ayri modul; hata verse bile para akisi alarmini etkilemez.
+        if seans_kontrolu(datetime.now(timezone.utc))[0]:
+            try:
+                import kap_haber_alarm
+                kap_haber_alarm.calistir()
+            except Exception as kap_hata:
+                print(f"KAP haber kontrolu yapilamadi: {type(kap_hata).__name__}: {kap_hata}")
