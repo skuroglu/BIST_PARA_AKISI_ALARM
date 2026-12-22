@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-22T08:30:46.660721+00:00",
-      "inflow": {
-        "KTLEV": 43.46,
-        "TUPRS": 28.85,
-        "GARAN": 15.76,
-        "HALKB": 6.19,
-        "DOHOL": 5.21,
-        "AKSEN": 3.98,
-        "ORZAX": 3.46,
-        "PETKM": 3.05,
-        "BIMAS": 2.82,
-        "ENERY": 2.21,
-        "POLHO": 2.02,
-        "GLRMK": 1.99,
-        "FZLGY": 1.81,
-        "TKFEN": 1.78,
-        "SELEC": 1.73,
-        "RTALB": 1.55,
-        "TRMET": 1.52,
-        "GSRAY": 1.5,
-        "BVSAN": 1.49,
-        "HEKTS": 1.45
-      },
-      "outflow": {
-        "ASTOR": 206.04,
-        "ASELS": 39.12,
-        "THYAO": 34.01,
-        "SAHOL": 18.05,
-        "TTKOM": 17.71,
-        "TRALT": 15.67,
-        "YKBNK": 12.2,
-        "MGROS": 12.0,
-        "ISCTR": 11.04,
-        "EREGL": 10.77,
-        "KARTN": 9.64,
-        "AEFES": 9.38,
-        "SISE": 9.09,
-        "YEOTK": 8.42,
-        "EKGYO": 7.37,
-        "BTCIM": 7.21,
-        "KRDMD": 7.07,
-        "SASA": 6.76,
-        "GENIL": 6.09,
-        "PGSUS": 5.39
-      }
-    },
-    {
       "time": "2026-12-22T08:45:45.642539+00:00",
       "inflow": {
         "KTLEV": 50.95,
@@ -610,32 +563,84 @@
         "HEDEF": 11.53,
         "KARTN": 10.55
       }
+    },
+    {
+      "time": "2026-12-22T11:45:36.592368+00:00",
+      "inflow": {
+        "ASELS": 146.33,
+        "KTLEV": 66.84,
+        "YKBNK": 42.85,
+        "TUPRS": 31.15,
+        "GARAN": 30.38,
+        "HALKB": 23.26,
+        "GLRMK": 10.65,
+        "TOASO": 9.38,
+        "DOHOL": 9.12,
+        "EREGL": 8.73,
+        "AKSEN": 7.99,
+        "BALSU": 5.17,
+        "RTALB": 5.0,
+        "ORZAX": 4.51,
+        "TURSG": 4.17,
+        "BIGEN": 3.55,
+        "ANGEN": 3.08,
+        "FZLGY": 3.07,
+        "ODINE": 2.58,
+        "ENDAE": 2.11
+      },
+      "outflow": {
+        "ASTOR": 245.62,
+        "BIMAS": 77.38,
+        "TTKOM": 57.79,
+        "KCHOL": 44.49,
+        "SAHOL": 36.88,
+        "VAKBN": 35.25,
+        "TRALT": 33.61,
+        "AKBNK": 31.88,
+        "EKGYO": 30.23,
+        "AEFES": 24.18,
+        "PGSUS": 20.27,
+        "THYAO": 18.81,
+        "SISE": 15.76,
+        "MGROS": 14.52,
+        "KRDMD": 14.31,
+        "EUPWR": 14.08,
+        "ISCTR": 14.01,
+        "YEOTK": 12.11,
+        "BTCIM": 11.76,
+        "PETKM": 11.63
+      }
     }
   ],
   "active": {
-    "IN:KTLEV": {
-      "since": "2026-12-22T11:30:46.334700+00:00",
-      "amount": 68.47,
-      "threshold": 24.6
+    "IN:ASELS": {
+      "since": "2026-12-22T11:45:36.592368+00:00",
+      "amount": 146.33,
+      "threshold": 35.15
     },
-    "IN:GARAN": {
-      "since": "2026-12-22T11:15:38.917372+00:00",
-      "amount": 40.84,
-      "threshold": 9.31
+    "IN:YKBNK": {
+      "since": "2026-12-22T11:45:36.592368+00:00",
+      "amount": 42.85,
+      "threshold": 12.62
     },
     "IN:HALKB": {
       "since": "2026-12-22T11:15:38.917372+00:00",
-      "amount": 13.19,
+      "amount": 23.26,
       "threshold": 5.0
     },
     "IN:GLRMK": {
       "since": "2026-12-22T11:15:38.917372+00:00",
-      "amount": 8.56,
+      "amount": 10.65,
       "threshold": 5.0
     },
-    "IN:FZLGY": {
-      "since": "2026-12-22T11:30:46.334700+00:00",
-      "amount": 6.71,
+    "IN:DOHOL": {
+      "since": "2026-12-22T11:45:36.592368+00:00",
+      "amount": 9.12,
+      "threshold": 5.0
+    },
+    "IN:BALSU": {
+      "since": "2026-12-22T11:45:36.592368+00:00",
+      "amount": 5.17,
       "threshold": 5.0
     }
   },
@@ -810,7 +815,8 @@
     "IN:DOHOL": "2026-12-22T11:15:38.917372+00:00",
     "IN:HUNER": "2026-12-11T14:30:52.680200+00:00",
     "IN:IZFAS": "2026-12-16T12:45:31.078460+00:00",
-    "IN:ATATP": "2026-12-17T12:15:37.784280+00:00"
+    "IN:ATATP": "2026-12-17T12:15:37.784280+00:00",
+    "IN:BALSU": "2026-12-22T11:45:36.592368+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 11.34,
@@ -946,6 +952,7 @@
     "IN:DOHOL": 11.22,
     "IN:HUNER": 10.64,
     "IN:IZFAS": 7.37,
-    "IN:ATATP": 9.9
+    "IN:ATATP": 9.9,
+    "IN:BALSU": 5.17
   }
 }
