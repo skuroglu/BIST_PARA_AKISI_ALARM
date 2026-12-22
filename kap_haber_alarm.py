@@ -106,17 +106,80 @@ def secilenler(bildirimler: list, son_index: int) -> list:
     return sorted(out, key=lambda x: x["idx"])
 
 
-def mesaj_metni(haberler: list) -> str:
+def piyasa_tepkisi(kod: str, simdi=None):
+    """Haberin fiyat/hacim tepkisi (Yahoo, ~15 dk gecikmeli). Gün içi hacim, seansın geçen payına göre ölçeklenir.
+    (günlük %, ölçekli hacim oranı, etiket) döner; veri yoksa (None, None, '⚪ veri yok')."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    try:
+        r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval=1d&range=10d",
+                         headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        r.raise_for_status()
+        res = (r.json().get("chart", {}).get("result") or [None])[0]
+        meta = res.get("meta", {})
+        fiyat, onceki = meta.get("regularMarketPrice"), meta.get("chartPreviousClose") or meta.get("previousClose")
+        gunluk = (float(fiyat) / float(onceki) - 1) * 100 if fiyat and onceki else None
+        hac = [float(v) for v in ((res.get("indicators", {}).get("quote") or [{}])[0].get("volume") or [])
+               if v is not None and float(v) > 0]
+        oran = None
+        if len(hac) >= 3:
+            ort = sum(hac[:-1][-5:]) / len(hac[:-1][-5:])
+            oran = hac[-1] / ort if ort > 0 else None
+        simdi = simdi or datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Istanbul"))
+        dk = simdi.hour * 60 + simdi.minute - (10 * 60 + 15)   # 10:00 açılış + ~15 dk gecikme
+        pay = max(min(dk / 465, 1.0), 0.0) ** 0.7 if simdi.weekday() < 5 else 1.0
+        if oran is not None and 0 < pay < 1:
+            oran = oran / max(pay, 0.15)
+    except Exception:
+        return None, None, "⚪ fiyat verisi yok"
+    if gunluk is None:
+        etiket = "⚪ fiyat verisi yok"
+    elif gunluk <= -1.0:
+        etiket = "🔴 piyasa olumsuz karşılıyor"
+    elif gunluk >= 1.0 and (oran or 0) >= 1.3:
+        etiket = "🟢 piyasa olumlu karşılıyor (fiyat + hacim)"
+    elif gunluk >= 1.0:
+        etiket = "🟡 fiyat artıda ama hacim zayıf"
+    else:
+        etiket = "🟡 henüz belirgin tepki yok"
+    return gunluk, oran, etiket
+
+
+def _tepki_olculur_mu(yayin, simdi=None) -> bool:
+    """Haber, şu anki seansta fiyata yansıyabildiyse True (seans 10:00-18:00, hafta içi)."""
+    from datetime import datetime, time, timezone
+    from zoneinfo import ZoneInfo
+    pub = _tarih(yayin)
+    simdi = simdi or datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Istanbul")).replace(tzinfo=None)
+    if pub is None or simdi.weekday() >= 5 or not (time(10, 15) <= simdi.time() <= time(18, 15)):
+        return False
+    if pub.date() == simdi.date():
+        return pub.time() < time(18, 0)           # bugün seans bitmeden yayınlandı
+    return pub < simdi                              # önceki gün/gece haberi: bugünkü seans tepkisi geçerli
+
+
+def mesaj_metni(haberler: list, tepki=piyasa_tepkisi) -> str:
     satirlar = [f"📰 KAP – ÖNEMLİ HABER ({len(haberler)})", ""]
     for h in haberler[:MESAJ_MAX]:
         saat = str(h.get("publishDate", ""))[-8:-3]
         ozet = re.sub(r"\s+", " ", str(h.get("summary", "")).strip())[:160]
+        if _tepki_olculur_mu(h.get("publishDate")):
+            gunluk, oran, etiket = tepki(h["kod"])
+        else:
+            gunluk, oran, etiket = None, None, "⏳ seans dışı haber; fiyat tepkisi bir sonraki seansta belli olur"
+        oz = []
+        if gunluk is not None:
+            oz.append(f"bugün %{gunluk:+.2f}".replace(".", ","))
+        if oran is not None:
+            oz.append(f"hacim {oran:.1f}x".replace(".", ","))
         satirlar += [f"▶ {h['kod']} · {saat} · {h.get('subject', '')}",
                      ozet,
+                     f"{etiket}" + (f" ({' · '.join(oz)})" if oz else ""),
                      BILDIRIM_URL.format(idx=h["idx"]), ""]
     if len(haberler) > MESAJ_MAX:
         satirlar += [f"... ve {len(haberler) - MESAJ_MAX} haber daha (kap.org.tr)", ""]
-    satirlar.append("Haber bildirimidir, AL kararı değildir. Fiyat tepkisini ve robot listesini kontrol et. "
+    satirlar.append("🟢 = haber + fiyat artıda + hacim normalin üstünde · 🟡 = tepki henüz yok/zayıf · 🔴 = fiyat düşüyor. "
+                    "Haber bildirimidir, AL kararı değildir; robot listesini ve stop'u kontrol et. "
                     "Tarama aracıdır, yatırım tavsiyesi değildir.")
     return "\n".join(satirlar)
 
@@ -156,6 +219,13 @@ def _durum_yaz(durum: dict) -> None:
 
 def calistir(gonder=telegram_gonder) -> None:
     print("KAP HABER KONTROLU")
+    from datetime import datetime as _dt, time as _time, timezone as _tz
+    from zoneinfo import ZoneInfo as _Z
+    _simdi = _dt.now(_tz.utc).astimezone(_Z("Europe/Istanbul"))
+    if _simdi.weekday() < 5 and _simdi.time() < _time(10, 15):
+        # Gece/sabah haberleri, açılıştaki fiyat tepkisiyle birlikte 10:15 sonrası ilk turda gönderilir.
+        print("KAP: 10:15 oncesi; gece haberleri acilis tepkisiyle birlikte sonraki turda gonderilecek.")
+        return
     durum = _durum_oku()
     kap = durum.get("kap") if isinstance(durum.get("kap"), dict) else {}
     try:
