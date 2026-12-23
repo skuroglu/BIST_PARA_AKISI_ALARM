@@ -25,6 +25,10 @@ BILDIRIM_URL = "https://www.kap.org.tr/tr/Bildirim/{idx}"
 HEADERS = {"User-Agent": "Mozilla/5.0", "Accept-Language": "tr", "Accept": "application/json"}
 MESAJ_MAX = 10          # bir mesajda en fazla bu kadar haber
 ILK_CALISMA_SAAT = 18   # ilk çalışmada geriye dönük bakılan süre (saat)
+BEKLEYEN_MAX = 40       # tepkisi henüz belli olmayan, izlenen en fazla haber
+# Filtre (kullanıcı isteği): yalnız 🟢 (haber + fiyat artıda + hacim yüksek) haberler gönderilir.
+# 🔴 (fiyat düşüyor) haber YALNIZ elindeki hisselerdeyse (HISSELERIM) gönderilir.
+# 🟡/⏳ haberler gönderilmez; o seans boyunca izlenir, 🟢'ye dönerse o an gönderilir.
 
 # Konu ya da özette geçerse "önemli" sayılır (küçük harfle, Türkçe karakterler sadeleştirilmiş)
 ONEMLI_KELIMELER = (
@@ -158,30 +162,75 @@ def _tepki_olculur_mu(yayin, simdi=None) -> bool:
     return pub < simdi                              # önceki gün/gece haberi: bugünkü seans tepkisi geçerli
 
 
-def mesaj_metni(haberler: list, tepki=piyasa_tepkisi) -> str:
-    satirlar = [f"📰 KAP – ÖNEMLİ HABER ({len(haberler)})", ""]
-    for h in haberler[:MESAJ_MAX]:
-        saat = str(h.get("publishDate", ""))[-8:-3]
-        ozet = re.sub(r"\s+", " ", str(h.get("summary", "")).strip())[:160]
-        if _tepki_olculur_mu(h.get("publishDate")):
-            gunluk, oran, etiket = tepki(h["kod"])
-        else:
-            gunluk, oran, etiket = None, None, "⏳ seans dışı haber; fiyat tepkisi bir sonraki seansta belli olur"
-        oz = []
-        if gunluk is not None:
-            oz.append(f"bugün %{gunluk:+.2f}".replace(".", ","))
-        if oran is not None:
-            oz.append(f"hacim {oran:.1f}x".replace(".", ","))
-        satirlar += [f"▶ {h['kod']} · {saat} · {h.get('subject', '')}",
-                     ozet,
-                     f"{etiket}" + (f" ({' · '.join(oz)})" if oz else ""),
-                     BILDIRIM_URL.format(idx=h["idx"]), ""]
-    if len(haberler) > MESAJ_MAX:
-        satirlar += [f"... ve {len(haberler) - MESAJ_MAX} haber daha (kap.org.tr)", ""]
-    satirlar.append("🟢 = haber + fiyat artıda + hacim normalin üstünde · 🟡 = tepki henüz yok/zayıf · 🔴 = fiyat düşüyor. "
-                    "Haber bildirimidir, AL kararı değildir; robot listesini ve stop'u kontrol et. "
+def _tepki(h, tepki=piyasa_tepkisi, cache=None, simdi=None):
+    """Haberin şu anki tepkisi: (sınıf, günlük %, hacim, etiket). sınıf: yesil / kirmizi / bekle."""
+    if not _tepki_olculur_mu(h.get("publishDate"), simdi):
+        return "bekle", None, None, "⏳ seans dışı"
+    kod = h["kod"]
+    if cache is not None and kod in cache:
+        gunluk, oran, etiket = cache[kod]
+    else:
+        gunluk, oran, etiket = tepki(kod)
+        if cache is not None:
+            cache[kod] = (gunluk, oran, etiket)
+    sinif = "yesil" if etiket.startswith("🟢") else ("kirmizi" if etiket.startswith("🔴") else "bekle")
+    return sinif, gunluk, oran, etiket
+
+
+def _son_gun(yayin):
+    """Haberin tepkisinin izlendiği son gün: seans içi haber → o gün; seans sonrası/hafta sonu → sonraki iş günü."""
+    from datetime import time, timedelta
+    pub = _tarih(yayin)
+    if pub is None:
+        return None
+    gun = pub.date()
+    if pub.weekday() < 5 and pub.time() < time(18, 0):
+        return gun
+    gun += timedelta(days=1)
+    while gun.weekday() >= 5:
+        gun += timedelta(days=1)
+    return gun
+
+
+def _satir(h, gunluk, oran, etiket, not_=""):
+    saat = str(h.get("publishDate", ""))[-8:-3]
+    ozet = re.sub(r"\s+", " ", str(h.get("summary", "")).strip())[:160]
+    oz = []
+    if gunluk is not None:
+        oz.append(f"bugün %{gunluk:+.2f}".replace(".", ","))
+    if oran is not None:
+        oz.append(f"hacim {oran:.1f}x".replace(".", ","))
+    return [f"▶ {h['kod']} · {saat} · {h.get('subject', '')}{not_}", ozet,
+            etiket + (f" ({' · '.join(oz)})" if oz else ""), BILDIRIM_URL.format(idx=h["idx"]), ""]
+
+
+def mesaj_metni(yesil: list, kirmizi: list) -> str:
+    """yesil/kirmizi: [(haber, günlük, hacim, etiket, not)]"""
+    satirlar = []
+    if yesil:
+        satirlar += [f"📰🟢 KAP – ALIŞA YAKIN HABER ({len(yesil)})", ""]
+        for x in yesil[:MESAJ_MAX]:
+            satirlar += _satir(*x)
+        if len(yesil) > MESAJ_MAX:
+            satirlar += [f"... ve {len(yesil) - MESAJ_MAX} haber daha (kap.org.tr)", ""]
+    if kirmizi:
+        satirlar += [f"⚠️🔴 KAP – ELİNDEKİ HİSSEDE OLUMSUZ TEPKİ ({len(kirmizi)})", ""]
+        for x in kirmizi[:MESAJ_MAX]:
+            satirlar += _satir(*x)
+    satirlar.append("🟢 = haber + fiyat artıda + hacim normalin üstünde. 🔴 yalnız elindeki hisseler için gelir: "
+                    "stop'unu kontrol et. Haber bildirimidir, AL kararı değildir; robot listesine bak. "
                     "Tarama aracıdır, yatırım tavsiyesi değildir.")
     return "\n".join(satirlar)
+
+
+def elindeki_hisseler():
+    """HISSELERIM listesi (para_akisi_alarm ile aynı kaynak). Okunamazsa None."""
+    try:
+        import para_akisi_alarm
+        return para_akisi_alarm.takip_listesini_oku()
+    except Exception as e:
+        print(f"KAP: elindeki hisseler okunamadi ({type(e).__name__}: {e}).")
+        return None
 
 
 def telegram_gonder(mesaj: str) -> None:
@@ -248,18 +297,50 @@ def calistir(gonder=telegram_gonder) -> None:
         son_index = max(eski) if eski else min(int(b.get("disclosureIndex") or 0) for b in bildirimler) - 1
         print(f"KAP ilk calisma: son {ILK_CALISMA_SAAT} saatin haberleri kontrol edilecek.")
     if en_buyuk <= son_index:
-        print("KAP: yeni bildirim yok.")
+        print("KAP: yeni bildirim yok; izlenen haberlerin tepkisi kontrol ediliyor.")
+        _filtrele_gonder(kap, [], gonder, durum)
         return
     haberler = secilenler(bildirimler, son_index)
     print(f"KAP: {en_buyuk - son_index} yeni bildirim numarasi, {len(haberler)} onemli haber.")
-    if haberler:
-        try:
-            gonder(mesaj_metni(haberler))
-            print("KAP haber mesaji gonderildi:", ", ".join(h["kod"] for h in haberler))
-        except Exception as e:
-            print(f"KAP haber mesaji gonderilemedi; tekrar denenecek ({type(e).__name__}: {e}).")
-            return   # son_index ilerletilmez: bir sonraki turda tekrar denenir
     kap["son_index"] = en_buyuk
+    _filtrele_gonder(kap, haberler, gonder, durum)
+
+
+def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=elindeki_hisseler, simdi=None):
+    """Yeni + bekleyen haberleri değerlendirir; 🟢'leri ve elindeki hisselerin 🔴'lerini gönderir."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    simdi = simdi or datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Istanbul")).replace(tzinfo=None)
+    bekleyen = [h for h in (kap.get("bekleyen") or []) if isinstance(h, dict)]
+    bekleyen = [h for h in bekleyen if _son_gun(h.get("publishDate")) and _son_gun(h.get("publishDate")) >= simdi.date()]
+    gorulen = {h["idx"] for h in bekleyen}
+    adaylar = bekleyen + [{k: h.get(k) for k in ("idx", "kod", "subject", "summary", "publishDate")}
+                          for h in haberler if h["idx"] not in gorulen]
+    cache, yesil, kirmizi, kalan = {}, [], [], []
+    portfoy = None
+    for h in adaylar:
+        sinif, gunluk, oran, etiket = _tepki(h, tepki, cache, simdi)
+        not_ = "" if h["idx"] not in gorulen else " (önceki haber, tepki şimdi geldi)"
+        if sinif == "yesil":
+            yesil.append((h, gunluk, oran, etiket, not_))
+            continue
+        if sinif == "kirmizi" and not h.get("kirmizi_gonderildi"):
+            if portfoy is None:
+                portfoy = elinde() or set()
+            if h["kod"] in portfoy:
+                kirmizi.append((h, gunluk, oran, etiket, " · ELİNDEKİ HİSSE"))
+                h = {**h, "kirmizi_gonderildi": True}
+        kalan.append(h)   # 🟡 / ⏳ / portföy dışı 🔴: o seans boyunca izlenir (🟢'ye dönerse gönderilir)
+    if yesil or kirmizi:
+        try:
+            gonder(mesaj_metni(yesil, kirmizi))
+            print("KAP mesaji gonderildi:", ", ".join(x[0]["kod"] for x in yesil + kirmizi))
+        except Exception as e:
+            print(f"KAP mesaji gonderilemedi; tekrar denenecek ({type(e).__name__}: {e}).")
+            return   # durum ilerletilmez
+    else:
+        print(f"KAP: gonderilecek (🟢 / elindeki 🔴) haber yok; izlenen {len(kalan)} haber.")
+    kap["bekleyen"] = sorted(kalan, key=lambda x: x["idx"])[-BEKLEYEN_MAX:]
     durum["kap"] = kap
     _durum_yaz(durum)
 
