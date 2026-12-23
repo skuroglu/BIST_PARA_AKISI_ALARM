@@ -46,6 +46,53 @@
         "AEFES": 0.35,
         "BVSAN": 0.32
       }
+    },
+    {
+      "time": "2026-12-23T07:15:34.523743+00:00",
+      "inflow": {
+        "ISCTR": 91.11,
+        "SASA": 8.31,
+        "KCHOL": 7.61,
+        "TSKB": 6.81,
+        "FROTO": 4.37,
+        "TTKOM": 4.15,
+        "BIMAS": 3.85,
+        "GARAN": 3.26,
+        "SISE": 3.2,
+        "YKBNK": 2.93,
+        "VAKBN": 1.62,
+        "TRALT": 1.61,
+        "YEOTK": 1.4,
+        "CVKMD": 1.34,
+        "GENIL": 1.05,
+        "BRSAN": 1.03,
+        "TABGD": 0.84,
+        "MIATK": 0.73,
+        "MERCN": 0.71,
+        "MAGEN": 0.66
+      },
+      "outflow": {
+        "ASELS": 57.79,
+        "TUPRS": 22.61,
+        "ASTOR": 18.76,
+        "THYAO": 11.32,
+        "EREGL": 8.78,
+        "KTLEV": 7.66,
+        "SAHOL": 6.56,
+        "EKGYO": 5.57,
+        "HALKB": 3.53,
+        "PGSUS": 3.37,
+        "AKSEN": 2.95,
+        "PETKM": 2.08,
+        "TKFEN": 2.04,
+        "ARDYZ": 1.9,
+        "TCELL": 1.89,
+        "ENERY": 1.74,
+        "AKBNK": 1.56,
+        "ANGEN": 1.56,
+        "HEDEF": 1.37,
+        "ULKER": 1.24
+      }
     }
   ],
   "active": {},
@@ -359,5 +406,8 @@
     "IN:IZFAS": 7.37,
     "IN:ATATP": 9.9,
     "IN:BALSU": 5.17
+  },
+  "kap": {
+    "son_index": 1715565
   }
 }
