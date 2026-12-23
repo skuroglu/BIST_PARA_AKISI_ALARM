@@ -178,13 +178,14 @@ def _tepki(h, tepki=piyasa_tepkisi, cache=None, simdi=None):
 
 
 def _son_gun(yayin):
-    """Haberin tepkisinin izlendiği son gün: seans içi haber → o gün; seans sonrası/hafta sonu → sonraki iş günü."""
+    """Haberin tepkisinin izlendiği son gün: 17:00 öncesi seans haberi → o gün;
+    17:00 sonrası / akşam / hafta sonu haberi → sonraki iş günü de izlenir (fiyata yansıma süresi az kaldığı için)."""
     from datetime import time, timedelta
     pub = _tarih(yayin)
     if pub is None:
         return None
     gun = pub.date()
-    if pub.weekday() < 5 and pub.time() < time(18, 0):
+    if pub.weekday() < 5 and pub.time() < time(17, 0):
         return gun
     gun += timedelta(days=1)
     while gun.weekday() >= 5:
