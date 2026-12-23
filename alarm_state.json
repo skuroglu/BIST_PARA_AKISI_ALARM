@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-23T11:15:37.209980+00:00",
-      "inflow": {
-        "ISCTR": 222.97,
-        "KCHOL": 57.81,
-        "THYAO": 52.24,
-        "TRALT": 36.6,
-        "ASTOR": 33.3,
-        "BIMAS": 26.84,
-        "TSKB": 24.22,
-        "YKBNK": 13.35,
-        "SISE": 13.03,
-        "FROTO": 11.09,
-        "TTKOM": 10.71,
-        "DOHOL": 9.67,
-        "CVKMD": 7.4,
-        "SASA": 7.27,
-        "VAKBN": 6.72,
-        "KTLEV": 6.47,
-        "MIATK": 5.58,
-        "TABGD": 5.11,
-        "TURSG": 4.39,
-        "POLHO": 3.65
-      },
-      "outflow": {
-        "ASELS": 95.99,
-        "AKBNK": 57.93,
-        "GARAN": 50.95,
-        "TUPRS": 30.93,
-        "HALKB": 27.64,
-        "EREGL": 22.65,
-        "SAHOL": 21.4,
-        "TCELL": 20.01,
-        "EKGYO": 10.87,
-        "BRSAN": 10.41,
-        "AKSEN": 8.6,
-        "KRDMD": 8.32,
-        "MGROS": 8.25,
-        "TKFEN": 6.72,
-        "ULKER": 5.52,
-        "PASEU": 5.39,
-        "ARDYZ": 5.15,
-        "SOKM": 5.09,
-        "EFOR": 4.89,
-        "AKFIS": 4.4
-      }
-    },
-    {
       "time": "2026-12-23T11:31:02.243458+00:00",
       "inflow": {
         "ISCTR": 226.35,
@@ -610,12 +563,59 @@
         "ATATP": 6.74,
         "TOASO": 6.36
       }
+    },
+    {
+      "time": "2026-12-23T14:30:53.458370+00:00",
+      "inflow": {
+        "ISCTR": 252.14,
+        "THYAO": 175.03,
+        "KCHOL": 125.36,
+        "YKBNK": 76.02,
+        "TTKOM": 33.48,
+        "TSKB": 26.69,
+        "ASTOR": 24.13,
+        "KTLEV": 19.78,
+        "SISE": 18.24,
+        "FROTO": 12.7,
+        "CVKMD": 11.82,
+        "TRALT": 9.59,
+        "PGSUS": 8.43,
+        "DMRGD": 7.52,
+        "PETKM": 7.09,
+        "POLHO": 5.99,
+        "MIATK": 4.81,
+        "TABGD": 4.79,
+        "GOKNR": 4.54,
+        "AAGYO": 4.53
+      },
+      "outflow": {
+        "AKBNK": 49.67,
+        "TUPRS": 40.43,
+        "GARAN": 37.44,
+        "ASELS": 28.28,
+        "GUBRF": 23.18,
+        "MGROS": 16.92,
+        "SAHOL": 14.53,
+        "HALKB": 13.92,
+        "BRSAN": 12.89,
+        "EFOR": 12.77,
+        "EUPWR": 12.62,
+        "EKGYO": 9.59,
+        "OYAKC": 9.56,
+        "AKSEN": 9.5,
+        "AKFIS": 8.62,
+        "GENIL": 8.2,
+        "TOASO": 7.49,
+        "PASEU": 7.44,
+        "TKFEN": 6.77,
+        "ATATP": 6.58
+      }
     }
   ],
   "active": {
-    "IN:DMRGD": {
-      "since": "2026-12-23T14:15:37.185084+00:00",
-      "amount": 7.24,
+    "IN:PETKM": {
+      "since": "2026-12-23T14:30:53.458370+00:00",
+      "amount": 7.09,
       "threshold": 5.0
     }
   },
@@ -722,7 +722,7 @@
     "IN:SELEC": "2026-12-10T14:15:39.919471+00:00",
     "IN:VAKBN": "2026-12-23T13:45:38.015993+00:00",
     "IN:HALKB": "2026-12-22T14:15:39.909359+00:00",
-    "IN:PETKM": "2026-12-18T14:00:57.658722+00:00",
+    "IN:PETKM": "2026-12-23T14:30:53.458370+00:00",
     "IN:BRSAN": "2026-12-17T14:30:49.781567+00:00",
     "IN:TURSG": "2026-12-23T11:00:56.219394+00:00",
     "IN:SKBNK": "2026-12-11T12:45:32.715849+00:00",
@@ -861,7 +861,7 @@
     "OUT:ASELS": 51.02,
     "IN:VAKBN": 6.37,
     "IN:HALKB": 33.8,
-    "IN:PETKM": 10.52,
+    "IN:PETKM": 7.09,
     "IN:BRSAN": 35.52,
     "IN:TURSG": 6.05,
     "IN:SKBNK": 5.03,
@@ -935,7 +935,15 @@
     "IN:TABGD": 5.02
   },
   "kap": {
-    "son_index": 1715953,
-    "bekleyen": []
+    "son_index": 1715996,
+    "bekleyen": [
+      {
+        "idx": 1715970,
+        "kod": "AYES",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Bağlı Ortaklık Paylarının Devri",
+        "publishDate": "23.12.2026 17:20:28"
+      }
+    ]
   }
 }
