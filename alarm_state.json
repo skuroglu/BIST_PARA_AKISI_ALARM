@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-23T11:00:56.219394+00:00",
-      "inflow": {
-        "ISCTR": 219.6,
-        "THYAO": 38.63,
-        "KCHOL": 36.52,
-        "TRALT": 34.95,
-        "ASTOR": 30.08,
-        "BIMAS": 22.37,
-        "TSKB": 21.39,
-        "SISE": 13.6,
-        "FROTO": 13.46,
-        "TTKOM": 10.71,
-        "DOHOL": 9.64,
-        "VAKBN": 9.07,
-        "KTLEV": 9.0,
-        "CVKMD": 7.94,
-        "YKBNK": 6.96,
-        "SASA": 6.81,
-        "TURSG": 6.05,
-        "MIATK": 5.27,
-        "TABGD": 5.04,
-        "POLHO": 4.03
-      },
-      "outflow": {
-        "ASELS": 91.51,
-        "AKBNK": 66.14,
-        "GARAN": 52.21,
-        "HALKB": 27.72,
-        "TUPRS": 26.19,
-        "EREGL": 24.33,
-        "TCELL": 18.51,
-        "SAHOL": 15.57,
-        "BRSAN": 11.81,
-        "AKSEN": 8.84,
-        "MGROS": 8.36,
-        "TKFEN": 6.3,
-        "EKGYO": 5.92,
-        "SOKM": 5.86,
-        "PASEU": 5.31,
-        "ULKER": 5.11,
-        "ARDYZ": 4.58,
-        "AHGAZ": 4.5,
-        "EUPWR": 4.31,
-        "KRDMD": 4.23
-      }
-    },
-    {
       "time": "2026-12-23T11:15:37.209980+00:00",
       "inflow": {
         "ISCTR": 222.97,
@@ -563,43 +516,70 @@
         "EREGL": 5.53,
         "EFOR": 5.33
       }
+    },
+    {
+      "time": "2026-12-23T14:01:07.044283+00:00",
+      "inflow": {
+        "ISCTR": 219.44,
+        "THYAO": 150.49,
+        "KCHOL": 97.23,
+        "YKBNK": 70.28,
+        "TTKOM": 25.04,
+        "ASTOR": 23.54,
+        "TSKB": 21.43,
+        "SISE": 19.61,
+        "KTLEV": 16.73,
+        "FROTO": 13.46,
+        "CVKMD": 9.03,
+        "DMRGD": 7.21,
+        "POLHO": 5.9,
+        "PETKM": 5.5,
+        "TABGD": 4.82,
+        "MIATK": 4.78,
+        "VAKBN": 4.4,
+        "KRDMD": 3.86,
+        "PGSUS": 3.69,
+        "BALSU": 3.42
+      },
+      "outflow": {
+        "GARAN": 53.38,
+        "AKBNK": 36.76,
+        "TUPRS": 33.57,
+        "GUBRF": 27.74,
+        "MGROS": 25.23,
+        "HALKB": 18.31,
+        "SAHOL": 14.85,
+        "EREGL": 13.18,
+        "TCELL": 12.61,
+        "BRSAN": 11.49,
+        "EUPWR": 9.73,
+        "AKSEN": 9.2,
+        "AKFIS": 9.09,
+        "OYAKC": 8.36,
+        "TURSG": 7.67,
+        "GENIL": 7.29,
+        "TOASO": 6.74,
+        "BIMAS": 6.65,
+        "ATATP": 6.52,
+        "PASEU": 5.76
+      }
     }
   ],
   "active": {
-    "IN:ISCTR": {
-      "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 219.88,
-      "threshold": 50.15
-    },
-    "IN:THYAO": {
-      "since": "2026-12-23T13:31:00.343296+00:00",
-      "amount": 160.14,
-      "threshold": 38.41
-    },
-    "IN:KCHOL": {
-      "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 97.23,
-      "threshold": 12.29
-    },
     "IN:YKBNK": {
       "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 76.48,
-      "threshold": 22.25
+      "amount": 70.28,
+      "threshold": 23.09
     },
     "IN:TSKB": {
       "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 20.96,
+      "amount": 21.43,
       "threshold": 5.0
     },
-    "IN:EKGYO": {
-      "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 7.1,
+    "IN:CVKMD": {
+      "since": "2026-12-23T14:01:07.044283+00:00",
+      "amount": 9.03,
       "threshold": 5.0
-    },
-    "IN:VAKBN": {
-      "since": "2026-12-23T13:45:38.015993+00:00",
-      "amount": 6.37,
-      "threshold": 5.41
     }
   },
   "last_alert": {
@@ -748,7 +728,7 @@
     "IN:METEN": "2026-11-17T14:25:25.848642+00:00",
     "IN:EGEPO": "2026-11-17T12:45:38.034708+00:00",
     "IN:VAKFN": "2026-11-17T12:40:30.133924+00:00",
-    "IN:CVKMD": "2026-12-23T12:45:38.410434+00:00",
+    "IN:CVKMD": "2026-12-23T14:01:07.044283+00:00",
     "IN:QUICK": "2026-11-17T14:35:24.051567+00:00",
     "IN:ODINE": "2026-12-09T10:15:37.124527+00:00",
     "IN:TEHOL": "2026-11-18T14:30:51.557429+00:00",
@@ -887,7 +867,7 @@
     "IN:METEN": 6.08,
     "IN:EGEPO": 5.24,
     "IN:VAKFN": 5.49,
-    "IN:CVKMD": 8.08,
+    "IN:CVKMD": 9.03,
     "IN:QUICK": 6.44,
     "IN:ODINE": 8.39,
     "IN:TEHOL": 7.9,
@@ -918,6 +898,7 @@
     "IN:TABGD": 5.02
   },
   "kap": {
-    "son_index": 1715915
+    "son_index": 1715935,
+    "bekleyen": []
   }
 }
