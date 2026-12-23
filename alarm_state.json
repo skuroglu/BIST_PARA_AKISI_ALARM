@@ -187,17 +187,59 @@
         "BANVT": 1.8,
         "IHLGM": 1.44
       }
+    },
+    {
+      "time": "2026-12-23T08:00:55.214853+00:00",
+      "inflow": {
+        "ISCTR": 157.67,
+        "KCHOL": 16.29,
+        "VAKBN": 8.1,
+        "FROTO": 7.73,
+        "TSKB": 6.78,
+        "TTKOM": 6.46,
+        "SISE": 5.38,
+        "CVKMD": 5.09,
+        "GENIL": 4.66,
+        "KTLEV": 4.55,
+        "THYAO": 3.13,
+        "BVSAN": 3.06,
+        "RTALB": 2.68,
+        "TABGD": 2.55,
+        "ODINE": 2.2,
+        "DMRGD": 1.97,
+        "SARAE": 1.92,
+        "SASA": 1.86,
+        "EKGYO": 1.62,
+        "PGSUS": 1.62
+      },
+      "outflow": {
+        "ASELS": 88.2,
+        "AKBNK": 19.59,
+        "EREGL": 11.79,
+        "YKBNK": 11.37,
+        "TUPRS": 10.4,
+        "GARAN": 9.38,
+        "BIMAS": 8.61,
+        "TKFEN": 7.11,
+        "ASTOR": 7.06,
+        "HALKB": 6.34,
+        "ENERY": 5.33,
+        "TRALT": 5.03,
+        "AKSEN": 4.87,
+        "MGROS": 4.72,
+        "ARDYZ": 3.71,
+        "TCELL": 3.64,
+        "ANGEN": 2.69,
+        "GUBRF": 2.48,
+        "EUPWR": 2.43,
+        "ULKER": 2.36
+      }
     }
   ],
   "active": {
-    "IN:SISE": {
-      "since": "2026-12-23T07:30:50.830932+00:00",
-      "amount": 12.14,
-      "threshold": 5.0
-    },
-    "IN:TSKB": {
-      "since": "2026-12-23T07:45:36.875213+00:00",
-      "amount": 7.39,
+    "IN:CVKMD": {
+      "since": "2026-12-23T08:00:55.214853+00:00",
+      "amount": 5.09,
       "threshold": 5.0
     }
   },
@@ -515,6 +557,6 @@
     "IN:TSKB": 7.39
   },
   "kap": {
-    "son_index": 1715596
+    "son_index": 1715619
   }
 }
