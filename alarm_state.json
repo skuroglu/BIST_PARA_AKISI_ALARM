@@ -140,22 +140,64 @@
         "ULKER": 1.8,
         "BANVT": 1.68
       }
+    },
+    {
+      "time": "2026-12-23T07:45:36.875213+00:00",
+      "inflow": {
+        "ISCTR": 152.42,
+        "ASTOR": 37.59,
+        "KCHOL": 26.81,
+        "SISE": 12.14,
+        "VAKBN": 8.39,
+        "TSKB": 7.39,
+        "KTLEV": 6.15,
+        "FROTO": 5.72,
+        "CVKMD": 4.82,
+        "GENIL": 4.43,
+        "AKBNK": 4.35,
+        "TTKOM": 4.33,
+        "BVSAN": 3.07,
+        "TABGD": 2.98,
+        "PGSUS": 2.77,
+        "RTALB": 2.49,
+        "SKBNK": 2.35,
+        "KRDMD": 2.31,
+        "DMRGD": 2.28,
+        "ODINE": 2.03
+      },
+      "outflow": {
+        "ASELS": 78.63,
+        "BIMAS": 12.12,
+        "EREGL": 7.3,
+        "TKFEN": 6.85,
+        "TUPRS": 6.7,
+        "GARAN": 5.51,
+        "SAHOL": 4.88,
+        "ENERY": 4.75,
+        "EKGYO": 4.08,
+        "HALKB": 4.05,
+        "AKSEN": 3.97,
+        "MGROS": 3.4,
+        "ARDYZ": 3.36,
+        "ENKAI": 2.99,
+        "TCELL": 2.81,
+        "HEDEF": 2.79,
+        "ANGEN": 2.36,
+        "THYAO": 1.85,
+        "BANVT": 1.8,
+        "IHLGM": 1.44
+      }
     }
   ],
   "active": {
-    "IN:KCHOL": {
-      "since": "2026-12-23T07:30:50.830932+00:00",
-      "amount": 28.41,
-      "threshold": 5.0
-    },
     "IN:SISE": {
       "since": "2026-12-23T07:30:50.830932+00:00",
-      "amount": 7.19,
+      "amount": 12.14,
       "threshold": 5.0
     },
-    "IN:FROTO": {
-      "since": "2026-12-23T07:30:50.830932+00:00",
-      "amount": 6.25,
+    "IN:TSKB": {
+      "since": "2026-12-23T07:45:36.875213+00:00",
+      "amount": 7.39,
       "threshold": 5.0
     }
   },
@@ -331,7 +373,8 @@
     "IN:HUNER": "2026-12-11T14:30:52.680200+00:00",
     "IN:IZFAS": "2026-12-16T12:45:31.078460+00:00",
     "IN:ATATP": "2026-12-17T12:15:37.784280+00:00",
-    "IN:BALSU": "2026-12-22T11:45:36.592368+00:00"
+    "IN:BALSU": "2026-12-22T11:45:36.592368+00:00",
+    "IN:TSKB": "2026-12-23T07:45:36.875213+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 11.34,
@@ -468,9 +511,10 @@
     "IN:HUNER": 10.64,
     "IN:IZFAS": 7.37,
     "IN:ATATP": 9.9,
-    "IN:BALSU": 5.17
+    "IN:BALSU": 5.17,
+    "IN:TSKB": 7.39
   },
   "kap": {
-    "son_index": 1715583
+    "son_index": 1715596
   }
 }
