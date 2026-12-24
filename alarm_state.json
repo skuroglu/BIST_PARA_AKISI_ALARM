@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-24T11:30:48.799262+00:00",
-      "inflow": {
-        "ASELS": 88.83,
-        "KTLEV": 50.7,
-        "TRALT": 44.47,
-        "HALKB": 32.48,
-        "ASTOR": 30.23,
-        "BIMAS": 29.89,
-        "YKBNK": 28.13,
-        "VAKBN": 24.61,
-        "EREGL": 20.08,
-        "TURSG": 14.44,
-        "EKGYO": 14.07,
-        "ENKAI": 12.66,
-        "TKFEN": 11.46,
-        "BALSU": 10.56,
-        "TTKOM": 10.25,
-        "AKFIS": 7.48,
-        "TRMET": 6.74,
-        "DOHOL": 5.35,
-        "GENIL": 5.22,
-        "SOKM": 5.2
-      },
-      "outflow": {
-        "THYAO": 183.38,
-        "KCHOL": 85.11,
-        "PGSUS": 70.74,
-        "KRDMD": 59.42,
-        "GARAN": 30.94,
-        "SAHOL": 27.46,
-        "GUBRF": 22.16,
-        "EFOR": 20.32,
-        "MGROS": 19.82,
-        "EUPWR": 17.45,
-        "TCELL": 15.94,
-        "ODINE": 14.62,
-        "BRSAN": 13.59,
-        "TUPRS": 12.99,
-        "TAVHL": 12.78,
-        "ISCTR": 11.11,
-        "AKBNK": 9.22,
-        "SISE": 8.46,
-        "DEVA": 7.23,
-        "MPARK": 6.89
-      }
-    },
-    {
       "time": "2026-12-24T11:45:46.371903+00:00",
       "inflow": {
         "ASELS": 91.24,
@@ -563,37 +516,74 @@
         "IZFAS": 7.71,
         "ENJSA": 7.29
       }
+    },
+    {
+      "time": "2026-12-24T14:30:51.693268+00:00",
+      "inflow": {
+        "ASELS": 142.62,
+        "KTLEV": 71.46,
+        "ISCTR": 61.41,
+        "TRALT": 44.63,
+        "BIMAS": 42.7,
+        "EREGL": 39.52,
+        "VAKBN": 32.84,
+        "YKBNK": 28.39,
+        "HALKB": 28.28,
+        "SASA": 20.41,
+        "TURSG": 20.38,
+        "TKFEN": 18.69,
+        "AKBNK": 15.31,
+        "GLRMK": 14.39,
+        "TTKOM": 10.67,
+        "DMRGD": 10.58,
+        "DOHOL": 9.96,
+        "BALSU": 8.53,
+        "AKFIS": 8.15,
+        "SOKM": 7.58
+      },
+      "outflow": {
+        "KCHOL": 138.68,
+        "KRDMD": 88.99,
+        "THYAO": 69.87,
+        "PGSUS": 54.3,
+        "TUPRS": 35.73,
+        "EUPWR": 26.19,
+        "TCELL": 22.92,
+        "MGROS": 21.59,
+        "ASTOR": 20.35,
+        "GUBRF": 18.84,
+        "SAHOL": 17.93,
+        "BRSAN": 13.78,
+        "EFOR": 13.44,
+        "GARAN": 12.12,
+        "POLHO": 11.11,
+        "CIMSA": 10.44,
+        "MPARK": 7.76,
+        "ODINE": 7.63,
+        "IZFAS": 7.47,
+        "ENJSA": 7.23
+      }
     }
   ],
   "active": {
-    "IN:ASELS": {
-      "since": "2026-12-24T14:15:37.940158+00:00",
-      "amount": 131.08,
-      "threshold": 37.56
+    "IN:ISCTR": {
+      "since": "2026-12-24T14:30:51.693268+00:00",
+      "amount": 61.41,
+      "threshold": 57.98
     },
     "IN:EREGL": {
       "since": "2026-12-24T14:00:58.478666+00:00",
-      "amount": 35.16,
-      "threshold": 11.35
+      "amount": 39.52,
+      "threshold": 12.29
     },
-    "IN:YKBNK": {
-      "since": "2026-12-24T14:15:37.940158+00:00",
-      "amount": 32.94,
-      "threshold": 23.33
+    "IN:TURSG": {
+      "since": "2026-12-24T14:30:51.693268+00:00",
+      "amount": 20.38,
+      "threshold": 5.0
     },
     "IN:TKFEN": {
       "since": "2026-12-24T14:15:37.940158+00:00",
-      "amount": 19.13,
-      "threshold": 5.0
-    },
-    "IN:GLRMK": {
-      "since": "2026-12-24T14:15:37.940158+00:00",
-      "amount": 14.3,
-      "threshold": 5.0
-    },
-    "IN:BALSU": {
-      "since": "2026-12-24T14:15:37.940158+00:00",
-      "amount": 8.09,
+      "amount": 18.69,
       "threshold": 5.0
     }
   },
@@ -639,7 +629,7 @@
     "IN:GARAN": "2026-12-22T12:15:50.415441+00:00",
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
     "IN:EREGL": "2026-12-24T14:15:37.940158+00:00",
-    "IN:ISCTR": "2026-12-24T13:15:36.369713+00:00",
+    "IN:ISCTR": "2026-12-24T14:30:51.693268+00:00",
     "IN:TTKOM": "2026-12-24T14:00:58.478666+00:00",
     "IN:MGROS": "2026-12-11T11:01:02.327992+00:00",
     "IN:ENKAI": "2026-12-24T12:00:57.771433+00:00",
@@ -702,7 +692,7 @@
     "IN:HALKB": "2026-12-24T13:30:48.854055+00:00",
     "IN:PETKM": "2026-12-24T11:01:16.553897+00:00",
     "IN:BRSAN": "2026-12-17T14:30:49.781567+00:00",
-    "IN:TURSG": "2026-12-24T13:15:36.369713+00:00",
+    "IN:TURSG": "2026-12-24T14:30:51.693268+00:00",
     "IN:SKBNK": "2026-12-11T12:45:32.715849+00:00",
     "IN:GUBRF": "2026-12-17T10:15:32.279181+00:00",
     "IN:GESAN": "2026-11-16T08:50:37.181218+00:00",
@@ -779,7 +769,7 @@
     "IN:GARAN": 24.42,
     "IN:AKBNK": 144.06,
     "IN:MGROS": 10.96,
-    "IN:ISCTR": 79.38,
+    "IN:ISCTR": 61.41,
     "IN:FROTO": 13.28,
     "IN:TTKOM": 13.03,
     "IN:ENKAI": 12.26,
@@ -841,7 +831,7 @@
     "IN:HALKB": 32.4,
     "IN:PETKM": 6.87,
     "IN:BRSAN": 35.52,
-    "IN:TURSG": 14.25,
+    "IN:TURSG": 20.38,
     "IN:SKBNK": 5.03,
     "IN:GUBRF": 7.74,
     "IN:GESAN": 6.22,
@@ -913,7 +903,7 @@
     "IN:TABGD": 5.02
   },
   "kap": {
-    "son_index": 1716779,
+    "son_index": 1716809,
     "bekleyen": [
       {
         "idx": 1715970,
@@ -1019,6 +1009,13 @@
         "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
         "summary": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
         "publishDate": "24.12.2026 16:19:28"
+      },
+      {
+        "idx": 1716809,
+        "kod": "EUPWR",
+        "subject": "İhale Süreci / Sonucu",
+        "summary": "İhale Sonucu Hakkında",
+        "publishDate": "24.12.2026 17:30:33"
       }
     ]
   }
