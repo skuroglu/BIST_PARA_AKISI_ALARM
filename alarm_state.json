@@ -140,32 +140,69 @@
         "DMRGD": 3.86,
         "TAVHL": 3.53
       }
+    },
+    {
+      "time": "2026-12-24T07:45:36.372901+00:00",
+      "inflow": {
+        "YKBNK": 49.22,
+        "TUPRS": 29.25,
+        "HALKB": 26.45,
+        "VAKBN": 18.96,
+        "EREGL": 12.31,
+        "TKFEN": 11.57,
+        "KCHOL": 10.98,
+        "EKGYO": 10.37,
+        "PETKM": 8.94,
+        "SASA": 5.66,
+        "AEFES": 5.16,
+        "BALSU": 4.12,
+        "AKBNK": 4.02,
+        "TTKOM": 3.97,
+        "SISE": 3.88,
+        "RTALB": 3.51,
+        "SKBNK": 3.05,
+        "TSKB": 2.88,
+        "ODINE": 2.48,
+        "HEDEF": 2.08
+      },
+      "outflow": {
+        "THYAO": 48.32,
+        "GARAN": 46.51,
+        "GUBRF": 33.01,
+        "PGSUS": 26.27,
+        "MGROS": 22.99,
+        "ISCTR": 20.94,
+        "KTLEV": 18.76,
+        "EFOR": 15.71,
+        "ASTOR": 8.38,
+        "SAHOL": 7.68,
+        "TCELL": 5.9,
+        "KRDMD": 5.19,
+        "CIMSA": 5.14,
+        "EUPWR": 4.09,
+        "DMRGD": 4.05,
+        "FROTO": 3.96,
+        "TAVHL": 3.77,
+        "BRSAN": 3.17,
+        "ECILC": 3.17,
+        "MPARK": 2.73
+      }
     }
   ],
   "active": {
-    "IN:HALKB": {
-      "since": "2026-12-24T07:30:48.151303+00:00",
-      "amount": 25.05,
-      "threshold": 5.0
-    },
     "IN:TUPRS": {
       "since": "2026-12-24T07:30:48.151303+00:00",
-      "amount": 24.15,
+      "amount": 29.25,
       "threshold": 5.0
     },
     "IN:TKFEN": {
       "since": "2026-12-24T07:30:48.151303+00:00",
-      "amount": 12.0,
-      "threshold": 5.0
-    },
-    "IN:SASA": {
-      "since": "2026-12-24T07:30:48.151303+00:00",
-      "amount": 9.84,
+      "amount": 11.57,
       "threshold": 5.0
     },
     "IN:PETKM": {
       "since": "2026-12-24T07:30:48.151303+00:00",
-      "amount": 5.44,
+      "amount": 8.94,
       "threshold": 5.0
     }
   },
@@ -485,7 +522,7 @@
     "IN:TABGD": 5.02
   },
   "kap": {
-    "son_index": 1716353,
+    "son_index": 1716371,
     "bekleyen": [
       {
         "idx": 1715970,
