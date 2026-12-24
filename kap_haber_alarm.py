@@ -121,7 +121,11 @@ def piyasa_tepkisi(kod: str, simdi=None):
         r.raise_for_status()
         res = (r.json().get("chart", {}).get("result") or [None])[0]
         meta = res.get("meta", {})
-        fiyat, onceki = meta.get("regularMarketPrice"), meta.get("chartPreviousClose") or meta.get("previousClose")
+        # DİKKAT: chartPreviousClose, 10 günlük aralığın ÖNCESİNDEKİ kapanıştır; dünkü kapanış değildir.
+        kapanislar = [float(c) for c in ((res.get("indicators", {}).get("quote") or [{}])[0].get("close") or [])
+                      if c is not None]
+        fiyat = meta.get("regularMarketPrice")
+        onceki = meta.get("previousClose") or (kapanislar[-2] if len(kapanislar) >= 2 else None)
         gunluk = (float(fiyat) / float(onceki) - 1) * 100 if fiyat and onceki else None
         hac = [float(v) for v in ((res.get("indicators", {}).get("quote") or [{}])[0].get("volume") or [])
                if v is not None and float(v) > 0]
@@ -147,6 +151,42 @@ def piyasa_tepkisi(kod: str, simdi=None):
     else:
         etiket = "🟡 henüz belirgin tepki yok"
     return gunluk, oran, etiket
+
+
+def haber_sonrasi(kod: str, yayin):
+    """(anlık fiyat, haberden beri %). Seans içi haberde baz = haberden önceki son 5 dk mumu;
+    seans dışı haberde baz = haberden önceki son resmi kapanış (Yahoo, ~15 dk gecikmeli). Veri yoksa (None, None)."""
+    from datetime import datetime, time
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Istanbul")
+    pub = _tarih(yayin)
+    if pub is None:
+        return None, None
+
+    def _grafik(aralik, sure):
+        r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{kod}.IS?interval={aralik}&range={sure}",
+                         headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        r.raise_for_status()
+        res = (r.json().get("chart", {}).get("result") or [None])[0]
+        kap = (res.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
+        return res.get("meta", {}), [(datetime.fromtimestamp(t, tz), float(c))
+                                     for t, c in zip(res.get("timestamp") or [], kap) if c is not None]
+    try:
+        seans_ici = pub.weekday() < 5 and time(10, 0) <= pub.time() < time(17, 55)
+        if seans_ici:
+            meta, mumlar = _grafik("5m", "5d")
+            hedef = pub.replace(tzinfo=tz)
+            once = [c for t, c in mumlar if t.timestamp() + 300 <= hedef.timestamp()]
+        else:
+            meta, mumlar = _grafik("1d", "1mo")
+            sinir = pub.date() if pub.time() >= time(18, 0) else None
+            once = [c for t, c in mumlar if (t.date() <= sinir if sinir else t.date() < pub.date())]
+        fiyat = meta.get("regularMarketPrice")
+        fiyat = float(fiyat) if fiyat else None
+        baz = once[-1] if once else None
+        return fiyat, ((fiyat / baz - 1) * 100 if fiyat and baz else None)
+    except Exception:
+        return None, None
 
 
 def _tepki_olculur_mu(yayin, simdi=None) -> bool:
@@ -197,6 +237,11 @@ def _satir(h, gunluk, oran, etiket, not_=""):
     saat = str(h.get("publishDate", ""))[-8:-3]
     ozet = re.sub(r"\s+", " ", str(h.get("summary", "")).strip())[:160]
     oz = []
+    fiyat, beri = h.get("_anlik") or (None, None)
+    if fiyat is not None:
+        oz.append(f"fiyat {fiyat:.2f}".replace(".", ","))
+    if beri is not None and (gunluk is None or abs(beri - gunluk) > 0.05):   # gece haberinde ikisi aynıdır
+        oz.append(f"haberden beri %{beri:+.2f}".replace(".", ","))
     if gunluk is not None:
         oz.append(f"bugün %{gunluk:+.2f}".replace(".", ","))
     if oran is not None:
@@ -218,9 +263,7 @@ def mesaj_metni(yesil: list, kirmizi: list) -> str:
         satirlar += [f"⚠️🔴 KAP – ELİNDEKİ HİSSEDE OLUMSUZ TEPKİ ({len(kirmizi)})", ""]
         for x in kirmizi[:MESAJ_MAX]:
             satirlar += _satir(*x)
-    satirlar.append("🟢 = haber + fiyat artıda + hacim normalin üstünde. 🔴 yalnız elindeki hisseler için gelir: "
-                    "stop'unu kontrol et. Haber bildirimidir, AL kararı değildir; robot listesine bak. "
-                    "Tarama aracıdır, yatırım tavsiyesi değildir.")
+    satirlar.append("Yatırım tavsiyesi değildir.")
     return "\n".join(satirlar)
 
 
@@ -307,7 +350,8 @@ def calistir(gonder=telegram_gonder) -> None:
     _filtrele_gonder(kap, haberler, gonder, durum)
 
 
-def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=elindeki_hisseler, simdi=None):
+def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=elindeki_hisseler, simdi=None,
+                     anlik=haber_sonrasi):
     """Yeni + bekleyen haberleri değerlendirir; 🟢'leri ve elindeki hisselerin 🔴'lerini gönderir."""
     from datetime import datetime, timezone
     from zoneinfo import ZoneInfo
@@ -333,6 +377,9 @@ def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=
                 h = {**h, "kirmizi_gonderildi": True}
         kalan.append(h)   # 🟡 / ⏳ / portföy dışı 🔴: o seans boyunca izlenir (🟢'ye dönerse gönderilir)
     if yesil or kirmizi:
+        for liste in (yesil, kirmizi):
+            for i, x in enumerate(liste):
+                liste[i] = ({**x[0], "_anlik": anlik(x[0]["kod"], x[0].get("publishDate"))},) + tuple(x[1:])
         try:
             gonder(mesaj_metni(yesil, kirmizi))
             print("KAP mesaji gonderildi:", ", ".join(x[0]["kod"] for x in yesil + kirmizi))
