@@ -328,17 +328,74 @@
         "FROTO": 3.81,
         "BRSAN": 3.53
       }
+    },
+    {
+      "time": "2026-12-25T08:45:33.752351+00:00",
+      "inflow": {
+        "ISCTR": 86.5,
+        "EUPWR": 13.77,
+        "PGSUS": 9.82,
+        "SAHOL": 6.69,
+        "ENERY": 6.41,
+        "KCAER": 6.05,
+        "PETKM": 5.35,
+        "GENIL": 5.18,
+        "ODINE": 4.12,
+        "TOASO": 3.85,
+        "EFOR": 3.83,
+        "CVKMD": 3.56,
+        "KRDMB": 3.56,
+        "TAVHL": 3.37,
+        "RTALB": 3.25,
+        "ANGEN": 3.11,
+        "ENKAI": 3.1,
+        "INFO": 3.03,
+        "BIMAS": 2.96,
+        "MIATK": 2.26
+      },
+      "outflow": {
+        "ASELS": 54.03,
+        "ASTOR": 43.02,
+        "KCHOL": 36.56,
+        "TUPRS": 28.78,
+        "YKBNK": 18.14,
+        "BAHKM": 15.07,
+        "TCELL": 14.56,
+        "EREGL": 13.36,
+        "KRDMD": 12.2,
+        "MARTI": 11.72,
+        "EKGYO": 10.05,
+        "KTLEV": 8.23,
+        "MGROS": 7.12,
+        "THYAO": 6.72,
+        "SELEC": 6.5,
+        "SASA": 6.46,
+        "FROTO": 6.05,
+        "HALKB": 6.01,
+        "TRALT": 5.96,
+        "ECILC": 4.92
+      }
     }
   ],
   "active": {
-    "IN:ISCTR": {
-      "since": "2026-12-25T08:30:45.937887+00:00",
-      "amount": 73.68,
-      "threshold": 22.7
+    "IN:EUPWR": {
+      "since": "2026-12-25T08:45:33.752351+00:00",
+      "amount": 13.77,
+      "threshold": 5.0
     },
-    "IN:GARAN": {
-      "since": "2026-12-25T08:30:45.937887+00:00",
-      "amount": 6.59,
+    "IN:PGSUS": {
+      "since": "2026-12-25T08:45:33.752351+00:00",
+      "amount": 9.82,
+      "threshold": 5.0
+    },
+    "IN:KCAER": {
+      "since": "2026-12-25T08:45:33.752351+00:00",
+      "amount": 6.05,
+      "threshold": 5.0
+    },
+    "IN:PETKM": {
+      "since": "2026-12-25T08:45:33.752351+00:00",
+      "amount": 5.35,
       "threshold": 5.0
     }
   },
@@ -516,7 +573,8 @@
     "IN:ATATP": "2026-12-17T12:15:37.784280+00:00",
     "IN:BALSU": "2026-12-24T14:45:54.164516+00:00",
     "IN:TSKB": "2026-12-23T13:45:38.015993+00:00",
-    "IN:TABGD": "2026-12-23T13:01:00.412099+00:00"
+    "IN:TABGD": "2026-12-23T13:01:00.412099+00:00",
+    "IN:KCAER": "2026-12-25T08:45:33.752351+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 11.34,
@@ -655,10 +713,11 @@
     "IN:ATATP": 9.9,
     "IN:BALSU": 8.31,
     "IN:TSKB": 20.96,
-    "IN:TABGD": 5.02
+    "IN:TABGD": 5.02,
+    "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717055,
+    "son_index": 1717069,
     "bekleyen": [
       {
         "idx": 1716809,
