@@ -1,100 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-25T10:00:54.886637+00:00",
-      "inflow": {
-        "ISCTR": 78.66,
-        "EUPWR": 17.77,
-        "ENERY": 8.96,
-        "GARAN": 7.48,
-        "PGSUS": 6.1,
-        "TAVHL": 5.66,
-        "PETKM": 5.59,
-        "CVKMD": 4.84,
-        "SAHOL": 4.78,
-        "KCAER": 3.76,
-        "TOASO": 3.75,
-        "GENIL": 3.61,
-        "ANGEN": 3.57,
-        "ODINE": 3.39,
-        "RTALB": 3.35,
-        "GLRMK": 3.04,
-        "EFOR": 2.95,
-        "MPARK": 2.81,
-        "HEDEF": 2.64,
-        "KRDMB": 2.62
-      },
-      "outflow": {
-        "ASELS": 68.5,
-        "ASTOR": 39.52,
-        "KCHOL": 30.84,
-        "KRDMD": 29.53,
-        "TCELL": 24.7,
-        "EREGL": 22.69,
-        "TRALT": 22.31,
-        "MGROS": 17.85,
-        "BAHKM": 15.13,
-        "THYAO": 13.78,
-        "MARTI": 12.12,
-        "MAGEN": 10.11,
-        "TUPRS": 9.82,
-        "BIMAS": 9.38,
-        "KTLEV": 8.49,
-        "SELEC": 8.49,
-        "HALKB": 7.35,
-        "SISE": 7.14,
-        "AKBNK": 6.35,
-        "YKBNK": 5.88
-      }
-    },
-    {
-      "time": "2026-12-25T10:15:34.040678+00:00",
-      "inflow": {
-        "ISCTR": 91.43,
-        "EUPWR": 16.96,
-        "ENERY": 10.11,
-        "GARAN": 7.87,
-        "PGSUS": 5.99,
-        "PETKM": 5.93,
-        "CVKMD": 4.7,
-        "TAVHL": 4.63,
-        "GLRMK": 4.14,
-        "AKSEN": 4.1,
-        "KCAER": 3.75,
-        "ANGEN": 3.69,
-        "RTALB": 3.35,
-        "EFOR": 3.21,
-        "SAHOL": 3.12,
-        "MPARK": 2.67,
-        "ODINE": 2.31,
-        "INFO": 2.28,
-        "KRDMB": 2.06,
-        "ORZAX": 2.06
-      },
-      "outflow": {
-        "ASELS": 73.63,
-        "ASTOR": 40.28,
-        "KRDMD": 35.66,
-        "EREGL": 31.5,
-        "KCHOL": 31.43,
-        "TCELL": 25.42,
-        "TRALT": 18.95,
-        "MGROS": 17.44,
-        "BAHKM": 15.13,
-        "KTLEV": 14.83,
-        "YKBNK": 13.28,
-        "MAGEN": 12.12,
-        "BIMAS": 11.76,
-        "MARTI": 11.51,
-        "AKBNK": 8.97,
-        "SELEC": 8.51,
-        "HALKB": 7.46,
-        "SASA": 6.24,
-        "BRSAN": 6.2,
-        "SISE": 5.54
-      }
-    },
-    {
       "time": "2026-12-25T10:30:46.442425+00:00",
       "inflow": {
         "ISCTR": 105.33,
@@ -610,17 +516,74 @@
         "SELEC": 7.01,
         "TUPRS": 6.9
       }
+    },
+    {
+      "time": "2026-12-25T13:15:34.175903+00:00",
+      "inflow": {
+        "ISCTR": 178.21,
+        "TAVHL": 15.59,
+        "EUPWR": 15.12,
+        "AKSEN": 14.87,
+        "EFOR": 13.25,
+        "ENERY": 9.51,
+        "GLRMK": 8.34,
+        "PGSUS": 7.41,
+        "SOKM": 7.32,
+        "KCAER": 6.11,
+        "FROTO": 5.44,
+        "KRDMB": 4.06,
+        "RTALB": 3.6,
+        "TRMET": 3.6,
+        "CVKMD": 3.54,
+        "GUBRF": 3.36,
+        "ANGEN": 3.25,
+        "PETKM": 2.81,
+        "AEFES": 2.62,
+        "TOASO": 2.37
+      },
+      "outflow": {
+        "KTLEV": 106.75,
+        "KRDMD": 69.05,
+        "MAGEN": 37.88,
+        "THYAO": 37.73,
+        "ASELS": 33.76,
+        "ASTOR": 28.86,
+        "TCELL": 25.89,
+        "KCHOL": 25.68,
+        "TUPRS": 17.32,
+        "YKBNK": 16.02,
+        "BAHKM": 14.17,
+        "ECILC": 13.01,
+        "MGROS": 13.01,
+        "AKBNK": 12.33,
+        "BRSAN": 12.18,
+        "BIMAS": 10.34,
+        "MARTI": 10.27,
+        "TSKB": 7.94,
+        "TRALT": 7.22,
+        "SELEC": 6.96
+      }
     }
   ],
   "active": {
-    "IN:AKSEN": {
-      "since": "2026-12-25T13:00:54.823630+00:00",
-      "amount": 15.84,
+    "IN:EUPWR": {
+      "since": "2026-12-25T13:15:34.175903+00:00",
+      "amount": 15.12,
       "threshold": 5.0
     },
     "IN:EFOR": {
       "since": "2026-12-25T13:00:54.823630+00:00",
-      "amount": 12.78,
+      "amount": 13.25,
+      "threshold": 5.0
+    },
+    "IN:GLRMK": {
+      "since": "2026-12-25T13:15:34.175903+00:00",
+      "amount": 8.34,
+      "threshold": 5.0
+    },
+    "IN:SOKM": {
+      "since": "2026-12-25T13:15:34.175903+00:00",
+      "amount": 7.32,
       "threshold": 5.0
     }
   },
@@ -744,7 +707,7 @@
     "IN:MPARK": "2026-12-09T14:15:33.119655+00:00",
     "IN:AKFYE": "2026-11-12T14:15:38.513922+00:00",
     "IN:OYAKC": "2026-12-17T10:00:56.801362+00:00",
-    "IN:EUPWR": "2026-12-25T11:45:33.725594+00:00",
+    "IN:EUPWR": "2026-12-25T13:15:34.175903+00:00",
     "IN:HEDEF": "2026-12-10T11:15:36.508841+00:00",
     "IN:LIDER": "2026-11-13T13:25:42.305289+00:00",
     "IN:AKFIS": "2026-12-24T12:00:57.771433+00:00",
@@ -758,7 +721,7 @@
     "IN:PAHOL": "2026-11-16T14:25:40.880401+00:00",
     "IN:VESTL": "2026-11-16T14:30:46.548118+00:00",
     "IN:EGEGY": "2026-11-16T14:25:40.880401+00:00",
-    "IN:GLRMK": "2026-12-25T12:15:41.435751+00:00",
+    "IN:GLRMK": "2026-12-25T13:15:34.175903+00:00",
     "IN:TOASO": "2026-12-17T14:15:30.839447+00:00",
     "IN:TRMET": "2026-11-16T14:25:40.880401+00:00",
     "IN:FZLGY": "2026-12-22T11:30:46.334700+00:00",
@@ -779,7 +742,7 @@
     "IN:NETCD": "2026-11-18T10:35:26.408073+00:00",
     "IN:TSPOR": "2026-11-19T14:45:32.673123+00:00",
     "IN:HEKTS": "2026-11-26T10:15:34.057292+00:00",
-    "IN:SOKM": "2026-12-25T12:45:33.430410+00:00",
+    "IN:SOKM": "2026-12-25T13:15:34.175903+00:00",
     "IN:KRDMA": "2026-11-19T14:15:47.542958+00:00",
     "IN:DMRGD": "2026-12-24T13:30:48.854055+00:00",
     "IN:EFOR": "2026-12-25T13:00:54.823630+00:00",
@@ -884,7 +847,7 @@
     "IN:MPARK": 7.94,
     "IN:AKFYE": 9.27,
     "IN:OYAKC": 6.01,
-    "IN:EUPWR": 16.89,
+    "IN:EUPWR": 15.12,
     "IN:HEDEF": 7.07,
     "IN:LIDER": 6.14,
     "IN:AKFIS": 7.78,
@@ -898,7 +861,7 @@
     "IN:PAHOL": 6.26,
     "IN:VESTL": 7.15,
     "IN:EGEGY": 5.5,
-    "IN:GLRMK": 8.67,
+    "IN:GLRMK": 8.34,
     "IN:TOASO": 12.95,
     "IN:TRMET": 12.23,
     "IN:FZLGY": 6.71,
@@ -919,7 +882,7 @@
     "IN:NETCD": 5.01,
     "IN:TSPOR": 5.61,
     "IN:HEKTS": 12.29,
-    "IN:SOKM": 7.42,
+    "IN:SOKM": 7.32,
     "IN:KRDMA": 5.16,
     "IN:DMRGD": 9.53,
     "IN:EFOR": 12.78,
@@ -942,7 +905,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717318,
+    "son_index": 1717331,
     "bekleyen": [
       {
         "idx": 1716809,
@@ -1055,6 +1018,27 @@
         "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
         "summary": "2025 Yılı Kar Payı Dağıtımına İlişkin Olağan Genel Kurul Sonucu",
         "publishDate": "25.12.2026 15:26:31"
+      },
+      {
+        "idx": 1717324,
+        "kod": "MEDTR",
+        "subject": "İhale Süreci / Sonucu",
+        "summary": "İstanbul İl Sağlık Müdürlüğü İhalesinin Sonucu Hk.",
+        "publishDate": "25.12.2026 16:07:28"
+      },
+      {
+        "idx": 1717326,
+        "kod": "EKGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Van Edremit Eminpaşa İhalesi 2. Oturum Tarihi",
+        "publishDate": "25.12.2026 16:07:40"
+      },
+      {
+        "idx": 1717327,
+        "kod": "METEN",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "R26-Sivas RES Yarışması Kapsamında Teminat Mektubunun Sunulması ve Sözleşmenin İmzalanma Süreci Hakkında",
+        "publishDate": "25.12.2026 16:08:02"
       }
     ]
   }
