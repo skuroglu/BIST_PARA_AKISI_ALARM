@@ -563,15 +563,56 @@
         "SAHOL": 8.06,
         "VAKBN": 7.35
       }
+    },
+    {
+      "time": "2026-12-25T14:00:57.387397+00:00",
+      "inflow": {
+        "ISCTR": 144.08,
+        "TAVHL": 17.06,
+        "GARAN": 14.83,
+        "EUPWR": 14.06,
+        "GLRMK": 12.11,
+        "EFOR": 11.19,
+        "ENERY": 10.93,
+        "SOKM": 9.64,
+        "AKSEN": 9.48,
+        "KCAER": 6.72,
+        "FROTO": 6.09,
+        "TRMET": 5.86,
+        "PETKM": 5.45,
+        "PGSUS": 5.43,
+        "MPARK": 4.16,
+        "KRDMB": 4.1,
+        "RTALB": 3.68,
+        "DOHOL": 3.49,
+        "MIATK": 3.48,
+        "TOASO": 3.34
+      },
+      "outflow": {
+        "KTLEV": 127.31,
+        "KRDMD": 65.56,
+        "THYAO": 49.44,
+        "MAGEN": 36.32,
+        "KCHOL": 34.49,
+        "ASELS": 34.16,
+        "TCELL": 28.34,
+        "ASTOR": 21.67,
+        "TUPRS": 18.68,
+        "BAHKM": 14.21,
+        "YKBNK": 13.27,
+        "BIMAS": 13.12,
+        "EREGL": 12.72,
+        "MGROS": 12.35,
+        "TRALT": 12.15,
+        "MARTI": 9.67,
+        "SAHOL": 9.65,
+        "VAKBN": 8.96,
+        "DOAS": 8.15,
+        "TSKB": 7.78
+      }
     }
   ],
-  "active": {
-    "IN:AKSEN": {
-      "since": "2026-12-25T13:45:35.027704+00:00",
-      "amount": 15.13,
-      "threshold": 5.0
-    }
-  },
+  "active": {},
   "last_alert": {
     "OUT:THYAO:30": "2026-10-30T12:22:49.091409+00:00",
     "OUT:ASELS:30": "2026-11-10T10:05:26.085669+00:00",
@@ -890,7 +931,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717349,
+    "son_index": 1717372,
     "bekleyen": [
       {
         "idx": 1716809,
