@@ -254,7 +254,7 @@ def mesaj_metni(yesil: list, kirmizi: list) -> str:
     """yesil/kirmizi: [(haber, günlük, hacim, etiket, not)]"""
     satirlar = []
     if yesil:
-        satirlar += [f"📰🟢 KAP – ALIŞA YAKIN HABER ({len(yesil)})", ""]
+        satirlar += [f"📰🟢 KAP – LİSTEDEKİ HİSSEDE OLUMLU HABER ({len(yesil)})", ""]
         for x in yesil[:MESAJ_MAX]:
             satirlar += _satir(*x)
         if len(yesil) > MESAJ_MAX:
@@ -275,6 +275,67 @@ def elindeki_hisseler():
     except Exception as e:
         print(f"KAP: elindeki hisseler okunamadi ({type(e).__name__}: {e}).")
         return None
+
+
+ROBOT_REPO = "skuroglu/BIST100_ROBOT"
+ERKEN_DOSYA = "BIST100_Erken_Sinyaller.csv"
+IZLENEN_DOSYA = "BIST100_Izlenenler.json"
+ERKEN_PENCERE_GUN = 5   # son 5 işgününde ERKEN sinyali almış hisseler "ilgili" sayılır
+
+
+def _robot_dosya(ad):
+    """Robot reposundan (özel) dosya okur; PORTFOY_READ_TOKEN kullanır. Okunamazsa None."""
+    token = os.environ.get("PORTFOY_READ_TOKEN", "").strip()
+    if not token:
+        return None
+    try:
+        r = requests.get(f"https://api.github.com/repos/{ROBOT_REPO}/contents/{ad}",
+                         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github.raw+json",
+                                  "X-GitHub-Api-Version": "2022-11-28"}, params={"ref": "main"}, timeout=30)
+        if r.status_code == 404:
+            return ""
+        r.raise_for_status()
+        return r.content.decode("utf-8-sig")
+    except Exception as e:
+        print(f"KAP: robot dosyasi okunamadi ({ad}: {type(e).__name__}: {e}).")
+        return None
+
+
+def ilgili_hisseler(simdi=None, erken_metin=None, izlenen_metin=None):
+    """{hisse: neden}: son 5 işgününün ERKEN sinyalleri + robotun ③ Sonuç / ② Gelişme listesi.
+    Hiçbiri okunamazsa None."""
+    from datetime import datetime, timedelta, timezone
+    from zoneinfo import ZoneInfo
+    simdi = simdi or datetime.now(timezone.utc).astimezone(ZoneInfo("Europe/Istanbul")).replace(tzinfo=None)
+    erken_metin = _robot_dosya(ERKEN_DOSYA) if erken_metin is None else erken_metin
+    izlenen_metin = _robot_dosya(IZLENEN_DOSYA) if izlenen_metin is None else izlenen_metin
+    if erken_metin is None and izlenen_metin is None:
+        return None
+    bas, gun = simdi.date(), 0
+    while gun < ERKEN_PENCERE_GUN:
+        bas -= timedelta(days=1)
+        if bas.weekday() < 5:
+            gun += 1
+    sonuc = {}
+    for satir in (erken_metin or "").strip().splitlines()[1:]:
+        p = satir.split(",")
+        try:
+            t = datetime.strptime(p[0].strip(), "%Y-%m-%d").date()
+        except Exception:
+            continue
+        if bas <= t <= simdi.date():
+            sonuc[p[2].strip().upper()] = f"🚀 ERKEN {t.strftime('%d.%m')}"
+    try:
+        iz = json.loads(izlenen_metin) if izlenen_metin else {}
+        t = datetime.strptime(str(iz.get("tarih", "")), "%Y-%m-%d").date() if iz.get("tarih") else None
+        if t and (simdi.date() - t).days <= 4:
+            for h in iz.get("gelisme") or []:
+                sonuc.setdefault(str(h).upper(), "② Gelişme")
+            for h in iz.get("sonuc") or []:
+                sonuc[str(h).upper()] = "③ Sonuç"
+    except Exception as e:
+        print(f"KAP: izlenen listesi okunamadi ({type(e).__name__}: {e}).")
+    return sonuc
 
 
 def telegram_gonder(mesaj: str) -> None:
@@ -351,7 +412,7 @@ def calistir(gonder=telegram_gonder) -> None:
 
 
 def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=elindeki_hisseler, simdi=None,
-                     anlik=haber_sonrasi):
+                     anlik=haber_sonrasi, ilgili=None):
     """Yeni + bekleyen haberleri değerlendirir; 🟢'leri ve elindeki hisselerin 🔴'lerini gönderir."""
     from datetime import datetime, timezone
     from zoneinfo import ZoneInfo
@@ -363,11 +424,22 @@ def _filtrele_gonder(kap, haberler, gonder, durum, tepki=piyasa_tepkisi, elinde=
                           for h in haberler if h["idx"] not in gorulen]
     cache, yesil, kirmizi, kalan = {}, [], [], []
     portfoy = None
+    ilgili_set = ilgili if ilgili is not None else "oku"
     for h in adaylar:
         sinif, gunluk, oran, etiket = _tepki(h, tepki, cache, simdi)
         not_ = "" if h["idx"] not in gorulen else " (önceki haber, tepki şimdi geldi)"
         if sinif == "yesil":
-            yesil.append((h, gunluk, oran, etiket, not_))
+            # Filtre (kullanıcı isteği): 🟢 yalnız ERKEN / ③ Sonuç / ② Gelişme listesindeki hisseler için gelir.
+            if ilgili_set == "oku":
+                ilgili_set = ilgili_hisseler(simdi)
+                if ilgili_set is None:
+                    print("KAP: ERKEN/robot listesi okunamadi; 🟢 haberler bekletiliyor.")
+                    ilgili_set = {}
+            neden = ilgili_set.get(h["kod"])
+            if neden:
+                yesil.append((h, gunluk, oran, etiket, f"{not_} · {neden}"))
+                continue
+            kalan.append(h)   # listede değil: o seans izlenir (sonradan listeye girerse gönderilir)
             continue
         if sinif == "kirmizi" and not h.get("kirmizi_gonderildi"):
             if portfoy is None:
