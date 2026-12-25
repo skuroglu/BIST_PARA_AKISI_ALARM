@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-25T09:30:47.993205+00:00",
-      "inflow": {
-        "ISCTR": 82.21,
-        "EUPWR": 17.63,
-        "ENERY": 8.98,
-        "SAHOL": 7.02,
-        "PETKM": 6.5,
-        "PGSUS": 6.38,
-        "CVKMD": 6.0,
-        "KCAER": 5.0,
-        "EFOR": 4.72,
-        "TOASO": 4.54,
-        "TAVHL": 3.83,
-        "ANGEN": 3.53,
-        "KRDMB": 3.39,
-        "RTALB": 3.35,
-        "INFO": 2.93,
-        "ODINE": 2.81,
-        "ORZAX": 2.71,
-        "MPARK": 2.7,
-        "BIGEN": 2.4,
-        "GENIL": 2.28
-      },
-      "outflow": {
-        "ASELS": 67.66,
-        "ASTOR": 41.2,
-        "KCHOL": 35.41,
-        "KRDMD": 26.56,
-        "EREGL": 23.93,
-        "TUPRS": 16.48,
-        "TCELL": 15.62,
-        "BAHKM": 15.1,
-        "TRALT": 12.89,
-        "MGROS": 12.39,
-        "MARTI": 11.52,
-        "YKBNK": 10.11,
-        "SELEC": 8.38,
-        "KTLEV": 8.27,
-        "HALKB": 7.26,
-        "FROTO": 6.32,
-        "EKGYO": 5.93,
-        "BIMAS": 5.53,
-        "SASA": 5.49,
-        "MAGEN": 5.13
-      }
-    },
-    {
       "time": "2026-12-25T09:45:35.902288+00:00",
       "inflow": {
         "ISCTR": 89.44,
@@ -563,27 +516,69 @@
         "TUPRS": 7.54,
         "VAKBN": 7.52
       }
+    },
+    {
+      "time": "2026-12-25T12:30:51.340879+00:00",
+      "inflow": {
+        "ISCTR": 171.0,
+        "EUPWR": 16.44,
+        "AKSEN": 14.75,
+        "TAVHL": 12.49,
+        "ENERY": 8.87,
+        "PGSUS": 8.66,
+        "GLRMK": 8.45,
+        "SOKM": 6.59,
+        "KCAER": 6.01,
+        "KRDMB": 3.57,
+        "RTALB": 3.56,
+        "FROTO": 3.33,
+        "ANGEN": 3.31,
+        "TRMET": 3.3,
+        "TOASO": 3.25,
+        "EFOR": 2.86,
+        "ALARK": 2.38,
+        "AEFES": 2.31,
+        "MIATK": 2.17,
+        "AKSA": 2.07
+      },
+      "outflow": {
+        "KTLEV": 97.26,
+        "KRDMD": 62.78,
+        "ASELS": 37.2,
+        "ASTOR": 35.3,
+        "KCHOL": 29.25,
+        "TCELL": 24.39,
+        "MAGEN": 23.54,
+        "THYAO": 19.23,
+        "ECILC": 15.65,
+        "TRALT": 14.64,
+        "EREGL": 14.2,
+        "BAHKM": 14.05,
+        "MGROS": 12.19,
+        "MARTI": 10.04,
+        "BRSAN": 9.84,
+        "TSKB": 7.72,
+        "BIMAS": 7.65,
+        "AKBNK": 7.54,
+        "VAKBN": 7.36,
+        "SELEC": 7.01
+      }
     }
   ],
   "active": {
     "IN:ISCTR": {
       "since": "2026-12-25T12:15:41.435751+00:00",
-      "amount": 141.76,
-      "threshold": 31.09
+      "amount": 171.0,
+      "threshold": 31.69
     },
-    "IN:AKSEN": {
-      "since": "2026-12-25T12:00:55.325724+00:00",
-      "amount": 16.59,
+    "IN:PGSUS": {
+      "since": "2026-12-25T12:30:51.340879+00:00",
+      "amount": 8.66,
       "threshold": 5.0
     },
-    "IN:TAVHL": {
-      "since": "2026-12-25T12:00:55.325724+00:00",
-      "amount": 11.57,
-      "threshold": 5.0
-    },
-    "IN:GLRMK": {
-      "since": "2026-12-25T12:15:41.435751+00:00",
-      "amount": 8.67,
+    "IN:SOKM": {
+      "since": "2026-12-25T12:30:51.340879+00:00",
+      "amount": 6.59,
       "threshold": 5.0
     }
   },
@@ -629,7 +624,7 @@
     "IN:GARAN": "2026-12-22T12:15:50.415441+00:00",
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
     "IN:EREGL": "2026-12-24T14:45:54.164516+00:00",
-    "IN:ISCTR": "2026-12-25T12:15:41.435751+00:00",
+    "IN:ISCTR": "2026-12-25T12:30:51.340879+00:00",
     "IN:TTKOM": "2026-12-24T14:45:54.164516+00:00",
     "IN:MGROS": "2026-12-11T11:01:02.327992+00:00",
     "IN:ENKAI": "2026-12-24T12:00:57.771433+00:00",
@@ -770,7 +765,7 @@
     "IN:GARAN": 24.42,
     "IN:AKBNK": 144.06,
     "IN:MGROS": 10.96,
-    "IN:ISCTR": 141.76,
+    "IN:ISCTR": 171.0,
     "IN:FROTO": 13.28,
     "IN:TTKOM": 8.76,
     "IN:ENKAI": 12.26,
@@ -905,7 +900,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717279,
+    "son_index": 1717302,
     "bekleyen": [
       {
         "idx": 1716809,
@@ -1011,6 +1006,13 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Teşvik Belgesi Kapama Başvurusu",
         "publishDate": "25.12.2026 14:56:52"
+      },
+      {
+        "idx": 1717298,
+        "kod": "AVHOL",
+        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+        "summary": "2025 Yılı Kar Payı Dağıtımına İlişkin Olağan Genel Kurul Sonucu",
+        "publishDate": "25.12.2026 15:26:31"
       }
     ]
   }
