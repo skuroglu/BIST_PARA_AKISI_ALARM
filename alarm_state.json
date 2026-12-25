@@ -422,17 +422,64 @@
         "HALKB": 5.36,
         "TTKOM": 4.32
       }
+    },
+    {
+      "time": "2026-12-25T09:15:35.089344+00:00",
+      "inflow": {
+        "ISCTR": 104.51,
+        "EUPWR": 15.94,
+        "SAHOL": 9.55,
+        "ENERY": 8.73,
+        "PGSUS": 6.9,
+        "CVKMD": 6.75,
+        "PETKM": 5.98,
+        "KCAER": 5.84,
+        "TOASO": 4.49,
+        "EFOR": 4.47,
+        "GENIL": 3.76,
+        "ODINE": 3.69,
+        "KRDMB": 3.44,
+        "RTALB": 3.31,
+        "HEDEF": 3.3,
+        "ANGEN": 3.15,
+        "TAVHL": 2.94,
+        "INFO": 2.91,
+        "BIGEN": 2.6,
+        "MIATK": 2.46
+      },
+      "outflow": {
+        "ASELS": 67.01,
+        "ASTOR": 39.25,
+        "KCHOL": 32.63,
+        "EREGL": 27.11,
+        "TUPRS": 27.05,
+        "KRDMD": 22.7,
+        "TCELL": 15.96,
+        "YKBNK": 15.4,
+        "BAHKM": 15.09,
+        "TRALT": 14.35,
+        "KTLEV": 13.4,
+        "MGROS": 11.87,
+        "MARTI": 11.64,
+        "THYAO": 10.75,
+        "SELEC": 8.03,
+        "EKGYO": 6.8,
+        "SASA": 6.36,
+        "FROTO": 6.29,
+        "HALKB": 5.69,
+        "TTKOM": 4.74
+      }
     }
   ],
   "active": {
-    "IN:ISCTR": {
-      "since": "2026-12-25T09:00:55.375877+00:00",
-      "amount": 82.8,
-      "threshold": 25.48
+    "IN:PGSUS": {
+      "since": "2026-12-25T09:15:35.089344+00:00",
+      "amount": 6.9,
+      "threshold": 5.0
     },
-    "IN:EUPWR": {
-      "since": "2026-12-25T08:45:33.752351+00:00",
-      "amount": 17.3,
+    "IN:PETKM": {
+      "since": "2026-12-25T09:15:35.089344+00:00",
+      "amount": 5.98,
       "threshold": 5.0
     }
   },
@@ -539,7 +586,7 @@
     "IN:SELEC": "2026-12-10T14:15:39.919471+00:00",
     "IN:VAKBN": "2026-12-24T14:00:58.478666+00:00",
     "IN:HALKB": "2026-12-24T13:30:48.854055+00:00",
-    "IN:PETKM": "2026-12-25T08:15:36.898763+00:00",
+    "IN:PETKM": "2026-12-25T09:15:35.089344+00:00",
     "IN:BRSAN": "2026-12-17T14:30:49.781567+00:00",
     "IN:TURSG": "2026-12-24T14:30:51.693268+00:00",
     "IN:SKBNK": "2026-12-11T12:45:32.715849+00:00",
@@ -679,7 +726,7 @@
     "OUT:ASELS": 51.02,
     "IN:VAKBN": 39.03,
     "IN:HALKB": 32.4,
-    "IN:PETKM": 7.85,
+    "IN:PETKM": 5.98,
     "IN:BRSAN": 35.52,
     "IN:TURSG": 20.38,
     "IN:SKBNK": 5.03,
@@ -754,7 +801,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717082,
+    "son_index": 1717091,
     "bekleyen": [
       {
         "idx": 1716809,
@@ -825,6 +872,13 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "Yeni İş İlişkisi Hakkında",
         "publishDate": "25.12.2026 11:04:54"
+      },
+      {
+        "idx": 1717091,
+        "kod": "ISYAT",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Risk Yönetimi Sistemleri Hizmet Sözleşmesi'nin süresinin uzatılması",
+        "publishDate": "25.12.2026 12:14:29"
       }
     ]
   }
