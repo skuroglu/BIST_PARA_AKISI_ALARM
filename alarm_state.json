@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-25T11:30:44.517771+00:00",
-      "inflow": {
-        "ISCTR": 135.87,
-        "AKSEN": 20.82,
-        "EUPWR": 15.88,
-        "ENERY": 10.64,
-        "PGSUS": 10.03,
-        "TAVHL": 8.13,
-        "KCAER": 5.66,
-        "PETKM": 5.38,
-        "SOKM": 4.5,
-        "TOASO": 4.24,
-        "ANGEN": 3.48,
-        "RTALB": 3.43,
-        "GLRMK": 2.81,
-        "SISE": 2.72,
-        "ARDYZ": 2.62,
-        "HEDEF": 2.58,
-        "INFO": 2.5,
-        "ALARK": 2.35,
-        "CCOLA": 2.26,
-        "MIATK": 1.99
-      },
-      "outflow": {
-        "KTLEV": 63.08,
-        "ASELS": 59.16,
-        "KRDMD": 46.13,
-        "ASTOR": 34.09,
-        "TCELL": 30.2,
-        "KCHOL": 23.4,
-        "TRALT": 21.78,
-        "MGROS": 18.78,
-        "EREGL": 18.11,
-        "THYAO": 17.6,
-        "MAGEN": 17.48,
-        "BAHKM": 14.1,
-        "AKBNK": 12.85,
-        "BIMAS": 10.78,
-        "MARTI": 9.93,
-        "YKBNK": 8.58,
-        "BRSAN": 8.02,
-        "ECILC": 7.94,
-        "SELEC": 7.5,
-        "VAKBN": 6.63
-      }
-    },
-    {
       "time": "2026-12-25T11:45:33.725594+00:00",
       "inflow": {
         "ISCTR": 132.17,
@@ -563,37 +516,64 @@
         "TURSG": 8.75,
         "DOAS": 8.09
       }
+    },
+    {
+      "time": "2026-12-25T14:30:46.533175+00:00",
+      "inflow": {
+        "ISCTR": 153.76,
+        "TAVHL": 14.94,
+        "GLRMK": 13.68,
+        "EFOR": 12.95,
+        "ENERY": 12.1,
+        "GARAN": 9.08,
+        "SOKM": 8.6,
+        "EUPWR": 8.47,
+        "AKSEN": 8.03,
+        "PGSUS": 7.56,
+        "KCAER": 7.18,
+        "PETKM": 6.3,
+        "TRMET": 5.57,
+        "TOASO": 4.82,
+        "FROTO": 4.44,
+        "RTALB": 4.34,
+        "MPARK": 4.21,
+        "DOHOL": 4.16,
+        "GUBRF": 3.77,
+        "MIATK": 3.67
+      },
+      "outflow": {
+        "KTLEV": 121.65,
+        "KRDMD": 61.21,
+        "THYAO": 40.13,
+        "MAGEN": 40.04,
+        "KCHOL": 35.22,
+        "TCELL": 28.78,
+        "ASTOR": 24.75,
+        "BAHKM": 14.21,
+        "YKBNK": 12.56,
+        "MGROS": 11.58,
+        "TRALT": 10.93,
+        "VAKBN": 9.43,
+        "SAHOL": 9.09,
+        "TURSG": 9.06,
+        "MARTI": 9.04,
+        "TUPRS": 9.0,
+        "DOAS": 8.34,
+        "ASELS": 7.82,
+        "ECILC": 7.03,
+        "HEDEF": 6.96
+      }
     }
   ],
   "active": {
-    "IN:ISCTR": {
-      "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 152.86,
-      "threshold": 42.1
-    },
-    "IN:GLRMK": {
-      "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 11.04,
-      "threshold": 5.0
-    },
-    "IN:SOKM": {
-      "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 9.62,
-      "threshold": 5.0
-    },
-    "IN:EUPWR": {
-      "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 9.35,
+    "IN:ENERY": {
+      "since": "2026-12-25T14:30:46.533175+00:00",
+      "amount": 12.1,
       "threshold": 5.0
     },
     "IN:AKSEN": {
       "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 8.35,
-      "threshold": 5.0
-    },
-    "IN:TRMET": {
-      "since": "2026-12-25T14:15:35.273839+00:00",
-      "amount": 5.73,
+      "amount": 8.03,
       "threshold": 5.0
     }
   },
@@ -735,7 +715,7 @@
     "IN:TOASO": "2026-12-17T14:15:30.839447+00:00",
     "IN:TRMET": "2026-12-25T14:15:35.273839+00:00",
     "IN:FZLGY": "2026-12-22T11:30:46.334700+00:00",
-    "IN:ENERY": "2026-12-25T13:30:54.748384+00:00",
+    "IN:ENERY": "2026-12-25T14:30:46.533175+00:00",
     "IN:SARAE": "2026-12-16T11:45:29.360133+00:00",
     "IN:OZATD": "2026-11-19T13:01:02.026177+00:00",
     "IN:KARCL": "2026-11-19T14:30:51.187876+00:00",
@@ -875,7 +855,7 @@
     "IN:TOASO": 12.95,
     "IN:TRMET": 5.73,
     "IN:FZLGY": 6.71,
-    "IN:ENERY": 9.3,
+    "IN:ENERY": 12.1,
     "IN:SARAE": 5.22,
     "IN:OZATD": 5.53,
     "IN:KARCL": 8.25,
@@ -915,7 +895,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717379,
+    "son_index": 1717394,
     "bekleyen": [
       {
         "idx": 1716809,
