@@ -46,6 +46,53 @@
         "ENERY": 0.24,
         "FZLGY": 0.24
       }
+    },
+    {
+      "time": "2026-12-25T07:15:37.995606+00:00",
+      "inflow": {
+        "KTLEV": 28.11,
+        "PGSUS": 9.46,
+        "ISCTR": 7.93,
+        "HEDEF": 5.92,
+        "ONCSM": 4.41,
+        "SAHOL": 3.73,
+        "GARAN": 3.39,
+        "KCAER": 3.17,
+        "EFOR": 3.02,
+        "RTALB": 2.52,
+        "VAKBN": 2.45,
+        "ODINE": 2.22,
+        "MRGYO": 2.16,
+        "ANGEN": 1.95,
+        "SARAE": 1.84,
+        "INFO": 1.83,
+        "PETKM": 1.74,
+        "SASA": 1.12,
+        "CWENE": 1.11,
+        "TOASO": 1.07
+      },
+      "outflow": {
+        "ASELS": 24.55,
+        "AKBNK": 15.44,
+        "ECILC": 9.63,
+        "THYAO": 7.66,
+        "TUPRS": 5.51,
+        "TRALT": 5.11,
+        "MARTI": 4.98,
+        "DEVA": 4.94,
+        "CRFSA": 2.66,
+        "MPARK": 2.4,
+        "KCHOL": 2.31,
+        "EREGL": 1.99,
+        "MGROS": 1.88,
+        "YKBNK": 1.79,
+        "ASTOR": 1.63,
+        "SOKM": 1.5,
+        "EKGYO": 1.48,
+        "ARDYZ": 1.44,
+        "TKFEN": 1.35,
+        "ENERY": 1.2
+      }
     }
   ],
   "active": {},
@@ -365,113 +412,8 @@
     "IN:TABGD": 5.02
   },
   "kap": {
-    "son_index": 1716817,
+    "son_index": 1716997,
     "bekleyen": [
-      {
-        "idx": 1715970,
-        "kod": "AYES",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bağlı Ortaklık Paylarının Devri",
-        "publishDate": "23.12.2026 17:20:28"
-      },
-      {
-        "idx": 1716098,
-        "kod": "GLCVY",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "İhale sonrası Devir ve Temlik İşlemlerinin tamamlanması hk.\n",
-        "publishDate": "23.12.2026 18:10:56"
-      },
-      {
-        "idx": 1716101,
-        "kod": "GLCVY",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "İhale sonrası Devir ve Temlik İşlemlerinin tamamlanması hk. ",
-        "publishDate": "23.12.2026 18:11:18"
-      },
-      {
-        "idx": 1716119,
-        "kod": "YKB",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bankasürans iş birliğine ilişkin ihale sürecinin başlatılması",
-        "publishDate": "23.12.2026 18:17:19"
-      },
-      {
-        "idx": 1716184,
-        "kod": "GSDHO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "GSD Varlık Yönetim A.Ş.- İhale sonrası devir ve temlik işlemlerinin tamamlanması hk.",
-        "publishDate": "23.12.2026 18:43:32"
-      },
-      {
-        "idx": 1716210,
-        "kod": "FLAP",
-        "subject": "Esas Sözleşme",
-        "summary": "Güncel Esas Sözleşme",
-        "publishDate": "23.12.2026 19:42:48"
-      },
-      {
-        "idx": 1716250,
-        "kod": "BALAT",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "2025 Yılı Kar Dağıtım Önerisi Hakkında",
-        "publishDate": "23.12.2026 22:39:11"
-      },
-      {
-        "idx": 1716255,
-        "kod": "FORTE",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "Devlet Malzeme Ofisi ile Sözleşme İmzalanması",
-        "publishDate": "24.12.2026 08:47:15"
-      },
-      {
-        "idx": 1716284,
-        "kod": "EKGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "İstanbul Esenler Atışalanı Kuzey 1. Etap İhalesi 2. Oturum Tarihi",
-        "publishDate": "24.12.2026 09:45:00"
-      },
-      {
-        "idx": 1716286,
-        "kod": "EKGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Muğla Bodrum Turgutreis İhalesi 2. Oturum Tarihi",
-        "publishDate": "24.12.2026 09:45:21"
-      },
-      {
-        "idx": 1716328,
-        "kod": "EUPWR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İhale Süreci Hakkında",
-        "publishDate": "24.12.2026 10:06:42"
-      },
-      {
-        "idx": 1716440,
-        "kod": "BIENY",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni İş İlişkisi",
-        "publishDate": "24.12.2026 11:55:42"
-      },
-      {
-        "idx": 1716526,
-        "kod": "TDGYO",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "2025 Yılı Kar Payı dağıtımına ilişkin yönetim kurulu önerisinin onaylanması",
-        "publishDate": "24.12.2026 14:04:43"
-      },
-      {
-        "idx": 1716562,
-        "kod": "TSPOR",
-        "subject": "Sözleşme İmzalanması",
-        "summary": "Richarlison de Andrade İle Sözleşme İmzalanması Hakkında.",
-        "publishDate": "24.12.2026 15:00:18"
-      },
-      {
-        "idx": 1716648,
-        "kod": "ZGYO",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "publishDate": "24.12.2026 16:19:28"
-      },
       {
         "idx": 1716809,
         "kod": "EUPWR",
@@ -485,6 +427,55 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
         "publishDate": "24.12.2026 17:40:10"
+      },
+      {
+        "idx": 1716860,
+        "kod": "ALFAS",
+        "subject": "Esas Sözleşme",
+        "summary": "Esas Sözleşme",
+        "publishDate": "24.12.2026 18:15:50"
+      },
+      {
+        "idx": 1716875,
+        "kod": "ISSEN",
+        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
+        "summary": "SPK Onaylı Duyuru Metni",
+        "publishDate": "24.12.2026 18:27:33"
+      },
+      {
+        "idx": 1716893,
+        "kod": "ARDYZ",
+        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+        "summary": "2025 Yılı Kar Payı Dağıtımına İlişkin Genel Kurul Kararı",
+        "publishDate": "24.12.2026 18:43:15"
+      },
+      {
+        "idx": 1716903,
+        "kod": "MARTI",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Bağlı ortaklığımız Nova Sol?un Hyatt ile stratejik iş birliği anlaşması imzalaması",
+        "publishDate": "24.12.2026 18:55:47"
+      },
+      {
+        "idx": 1716931,
+        "kod": "MANAS",
+        "subject": "İhale Süreci / Sonucu",
+        "summary": "Kocaeli Su ve Kanalizasyon İdaresi Genel Müdürlüğünün Açtığı İhale Hakkında",
+        "publishDate": "24.12.2026 22:02:21"
+      },
+      {
+        "idx": 1716955,
+        "kod": "ARDYZ",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yapay Zekâ Destekli Yazılım ve Donanım Ürünleri Sözleşme İmzalanması hk.",
+        "publishDate": "25.12.2026 09:21:52"
+      },
+      {
+        "idx": 1716962,
+        "kod": "EUPWR",
+        "subject": "İhale Süreci / Sonucu",
+        "summary": "İhale Süreci Hakkında",
+        "publishDate": "25.12.2026 09:36:44"
       }
     ]
   }
