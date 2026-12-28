@@ -46,6 +46,53 @@
         "EKGYO": 0.46,
         "AVOD": 0.39
       }
+    },
+    {
+      "time": "2026-12-28T07:15:37.844891+00:00",
+      "inflow": {
+        "ASTOR": 15.39,
+        "KRDMD": 7.01,
+        "TUPRS": 6.75,
+        "GENIL": 4.68,
+        "TRALT": 4.34,
+        "ONCSM": 4.33,
+        "EFOR": 4.32,
+        "AKSA": 4.03,
+        "INFO": 3.64,
+        "TTKOM": 3.03,
+        "GARAN": 3.02,
+        "KARTN": 2.79,
+        "VAKBN": 2.39,
+        "TCELL": 2.08,
+        "HRKET": 1.85,
+        "VESTL": 1.69,
+        "CWENE": 1.64,
+        "MAVI": 1.54,
+        "TOASO": 1.3,
+        "ULKER": 1.01
+      },
+      "outflow": {
+        "ASELS": 57.8,
+        "AKBNK": 33.41,
+        "THYAO": 26.98,
+        "BIMAS": 19.9,
+        "ISCTR": 9.72,
+        "ECILC": 9.33,
+        "EREGL": 9.15,
+        "KTLEV": 7.43,
+        "KCHOL": 7.34,
+        "ODINE": 6.39,
+        "BRSAN": 5.37,
+        "SASA": 4.49,
+        "ARDYZ": 4.03,
+        "MGROS": 3.58,
+        "TAVHL": 3.43,
+        "ENERY": 3.05,
+        "ENKAI": 2.91,
+        "CVKMD": 2.89,
+        "AEFES": 2.77,
+        "BAHKM": 2.38
+      }
     }
   ],
   "active": {},
@@ -367,147 +414,42 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717411,
+    "son_index": 1717611,
     "bekleyen": [
-      {
-        "idx": 1716809,
-        "kod": "EUPWR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İhale Sonucu Hakkında",
-        "publishDate": "24.12.2026 17:30:33"
-      },
-      {
-        "idx": 1716812,
-        "kod": "CWENE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
-        "publishDate": "24.12.2026 17:40:10"
-      },
-      {
-        "idx": 1716860,
-        "kod": "ALFAS",
-        "subject": "Esas Sözleşme",
-        "summary": "Esas Sözleşme",
-        "publishDate": "24.12.2026 18:15:50"
-      },
-      {
-        "idx": 1716875,
-        "kod": "ISSEN",
-        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
-        "summary": "SPK Onaylı Duyuru Metni",
-        "publishDate": "24.12.2026 18:27:33"
-      },
-      {
-        "idx": 1716893,
-        "kod": "ARDYZ",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "2025 Yılı Kar Payı Dağıtımına İlişkin Genel Kurul Kararı",
-        "publishDate": "24.12.2026 18:43:15"
-      },
-      {
-        "idx": 1716903,
-        "kod": "MARTI",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bağlı ortaklığımız Nova Sol?un Hyatt ile stratejik iş birliği anlaşması imzalaması",
-        "publishDate": "24.12.2026 18:55:47"
-      },
-      {
-        "idx": 1716931,
-        "kod": "MANAS",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "Kocaeli Su ve Kanalizasyon İdaresi Genel Müdürlüğünün Açtığı İhale Hakkında",
-        "publishDate": "24.12.2026 22:02:21"
-      },
-      {
-        "idx": 1716955,
-        "kod": "ARDYZ",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yapay Zekâ Destekli Yazılım ve Donanım Ürünleri Sözleşme İmzalanması hk.",
-        "publishDate": "25.12.2026 09:21:52"
-      },
-      {
-        "idx": 1716962,
-        "kod": "EUPWR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İhale Süreci Hakkında",
-        "publishDate": "25.12.2026 09:36:44"
-      },
-      {
-        "idx": 1717036,
-        "kod": "SDTTR",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni İş İlişkisi Hakkında",
-        "publishDate": "25.12.2026 11:04:54"
-      },
-      {
-        "idx": 1717091,
-        "kod": "ISYAT",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Risk Yönetimi Sistemleri Hizmet Sözleşmesi'nin süresinin uzatılması",
-        "publishDate": "25.12.2026 12:14:29"
-      },
-      {
-        "idx": 1717139,
-        "kod": "BETAE",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İhale Süreci Hakkında",
-        "publishDate": "25.12.2026 13:47:34"
-      },
-      {
-        "idx": 1717169,
-        "kod": "GENIL",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "Yönetim Kurulu'nun Kâr Payının ikinci ve üçüncü Taksit Dağıtım Tarihine İlişkin Kararı",
-        "publishDate": "25.12.2026 14:04:46"
-      },
-      {
-        "idx": 1717250,
-        "kod": "MARBL",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Ocak ruhsatı devralımı",
-        "publishDate": "25.12.2026 14:47:26"
-      },
-      {
-        "idx": 1717255,
-        "kod": "EUREN",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Teşvik Belgesi Kapama Başvurusu",
-        "publishDate": "25.12.2026 14:56:52"
-      },
-      {
-        "idx": 1717298,
-        "kod": "AVHOL",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "2025 Yılı Kar Payı Dağıtımına İlişkin Olağan Genel Kurul Sonucu",
-        "publishDate": "25.12.2026 15:26:31"
-      },
-      {
-        "idx": 1717324,
-        "kod": "MEDTR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İstanbul İl Sağlık Müdürlüğü İhalesinin Sonucu Hk.",
-        "publishDate": "25.12.2026 16:07:28"
-      },
-      {
-        "idx": 1717326,
-        "kod": "EKGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Van Edremit Eminpaşa İhalesi 2. Oturum Tarihi",
-        "publishDate": "25.12.2026 16:07:40"
-      },
-      {
-        "idx": 1717327,
-        "kod": "METEN",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "R26-Sivas RES Yarışması Kapsamında Teminat Mektubunun Sunulması ve Sözleşmenin İmzalanma Süreci Hakkında",
-        "publishDate": "25.12.2026 16:08:02"
-      },
       {
         "idx": 1717375,
         "kod": "CWENE",
         "subject": "Yeni İş İlişkisi",
         "summary": "Hücre, Alüminyum Çerçeve ve Eva satışı hk.",
         "publishDate": "25.12.2026 17:05:55"
+      },
+      {
+        "idx": 1717526,
+        "kod": "FORTE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni Sözleşme İmzalanması",
+        "publishDate": "28.12.2026 08:46:29"
+      },
+      {
+        "idx": 1717528,
+        "kod": "ASELS",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Sözleşme İmzalanması",
+        "publishDate": "28.12.2026 09:00:14"
+      },
+      {
+        "idx": 1717557,
+        "kod": "ARDYZ",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yazılım, Donanım ve Bilişim Sistemlerinin Tedarikine İlişkin Sözleşme İmzalanması Hk.",
+        "publishDate": "28.12.2026 09:18:36"
+      },
+      {
+        "idx": 1717562,
+        "kod": "AKSEN",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Yeni Elektrik Üretim A.Ş. ile İmzalanan Varlık Satın Alma Sözleşmesi Hakkında",
+        "publishDate": "28.12.2026 09:33:45"
       }
     ]
   }
