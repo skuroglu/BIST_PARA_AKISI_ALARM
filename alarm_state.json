@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-28T09:45:39.165109+00:00",
-      "inflow": {
-        "TUPRS": 74.32,
-        "ASTOR": 70.05,
-        "ISCTR": 41.03,
-        "EFOR": 16.3,
-        "PGSUS": 13.45,
-        "AKSA": 9.1,
-        "TTKOM": 8.69,
-        "TOASO": 8.48,
-        "GARAN": 7.03,
-        "ONCSM": 6.77,
-        "ULKER": 6.31,
-        "TEHOL": 6.05,
-        "EKGYO": 5.88,
-        "EUPWR": 5.45,
-        "BRSAN": 5.22,
-        "MAVI": 5.11,
-        "AYGAZ": 4.42,
-        "KRDMD": 4.38,
-        "THYAO": 3.59,
-        "ENKAI": 3.55
-      },
-      "outflow": {
-        "ASELS": 35.06,
-        "AKBNK": 34.17,
-        "HALKB": 22.51,
-        "BIMAS": 20.27,
-        "ECILC": 18.47,
-        "EREGL": 18.14,
-        "ORZAX": 17.2,
-        "SISE": 15.03,
-        "KTLEV": 12.5,
-        "CVKMD": 9.53,
-        "AEFES": 8.61,
-        "TNZTP": 8.22,
-        "PETKM": 7.32,
-        "ENERY": 6.59,
-        "SELEC": 6.51,
-        "SASA": 6.02,
-        "ARDYZ": 5.92,
-        "GENIL": 5.53,
-        "BAHKM": 5.38,
-        "ALTNY": 4.92
-      }
-    },
-    {
       "time": "2026-12-28T10:00:59.754100+00:00",
       "inflow": {
         "ASTOR": 99.34,
@@ -610,27 +563,69 @@
         "PETKM": 8.4,
         "BAHKM": 8.2
       }
+    },
+    {
+      "time": "2026-12-28T13:00:59.350251+00:00",
+      "inflow": {
+        "ASTOR": 132.23,
+        "TUPRS": 127.53,
+        "ISCTR": 70.14,
+        "EFOR": 29.47,
+        "TRALT": 18.44,
+        "EKGYO": 18.1,
+        "PGSUS": 17.4,
+        "AKSA": 12.79,
+        "ULKER": 11.22,
+        "TOASO": 10.32,
+        "AYGAZ": 10.09,
+        "CWENE": 8.75,
+        "TRMET": 7.59,
+        "YKBNK": 7.43,
+        "AKSEN": 6.99,
+        "KCAER": 6.53,
+        "ENKAI": 6.4,
+        "DOHOL": 6.1,
+        "EUPWR": 5.46,
+        "ENJSA": 4.6
+      },
+      "outflow": {
+        "AKBNK": 128.71,
+        "ASELS": 78.94,
+        "KTLEV": 43.23,
+        "KCHOL": 31.58,
+        "SAHOL": 30.45,
+        "THYAO": 29.62,
+        "ORZAX": 29.09,
+        "SISE": 24.42,
+        "ECILC": 20.76,
+        "BIMAS": 17.83,
+        "ENERY": 16.69,
+        "EREGL": 14.39,
+        "TNZTP": 12.01,
+        "TKFEN": 12.0,
+        "MAGEN": 10.97,
+        "SASA": 9.71,
+        "CVKMD": 8.54,
+        "SELEC": 8.32,
+        "BAHKM": 8.3,
+        "PETKM": 7.95
+      }
     }
   ],
   "active": {
-    "IN:TUPRS": {
-      "since": "2026-12-28T12:45:37.868028+00:00",
-      "amount": 121.59,
-      "threshold": 17.79
-    },
-    "IN:AYGAZ": {
-      "since": "2026-12-28T12:30:48.127733+00:00",
-      "amount": 9.18,
+    "IN:EFOR": {
+      "since": "2026-12-28T13:00:59.350251+00:00",
+      "amount": 29.47,
       "threshold": 5.0
     },
-    "IN:EUPWR": {
-      "since": "2026-12-28T12:45:37.868028+00:00",
-      "amount": 9.0,
+    "IN:EKGYO": {
+      "since": "2026-12-28T13:00:59.350251+00:00",
+      "amount": 18.1,
       "threshold": 5.0
     },
-    "IN:ENKAI": {
-      "since": "2026-12-28T12:45:37.868028+00:00",
-      "amount": 5.92,
+    "IN:KCAER": {
+      "since": "2026-12-28T13:00:59.350251+00:00",
+      "amount": 6.53,
       "threshold": 5.0
     }
   },
@@ -792,7 +787,7 @@
     "IN:SOKM": "2026-12-25T14:45:35.514739+00:00",
     "IN:KRDMA": "2026-11-19T14:15:47.542958+00:00",
     "IN:DMRGD": "2026-12-24T13:30:48.854055+00:00",
-    "IN:EFOR": "2026-12-28T11:45:40.191850+00:00",
+    "IN:EFOR": "2026-12-28T13:00:59.350251+00:00",
     "IN:MCARD": "2026-11-23T14:45:37.334185+00:00",
     "IN:HRKET": "2026-12-18T13:45:33.957115+00:00",
     "IN:CRFSA": "2026-11-23T12:00:58.789654+00:00",
@@ -809,7 +804,7 @@
     "IN:BALSU": "2026-12-24T14:45:54.164516+00:00",
     "IN:TSKB": "2026-12-23T13:45:38.015993+00:00",
     "IN:TABGD": "2026-12-23T13:01:00.412099+00:00",
-    "IN:KCAER": "2026-12-25T08:45:33.752351+00:00"
+    "IN:KCAER": "2026-12-28T13:00:59.350251+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 6.07,
@@ -932,7 +927,7 @@
     "IN:SOKM": 7.52,
     "IN:KRDMA": 5.16,
     "IN:DMRGD": 9.53,
-    "IN:EFOR": 23.78,
+    "IN:EFOR": 29.47,
     "IN:MCARD": 12.26,
     "IN:HRKET": 7.12,
     "IN:CRFSA": 5.13,
@@ -949,10 +944,10 @@
     "IN:BALSU": 8.31,
     "IN:TSKB": 20.96,
     "IN:TABGD": 5.02,
-    "IN:KCAER": 6.05
+    "IN:KCAER": 6.53
   },
   "kap": {
-    "son_index": 1717906,
+    "son_index": 1717928,
     "bekleyen": [
       {
         "idx": 1717375,
@@ -1023,6 +1018,13 @@
         "subject": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)",
         "summary": "Empa Elektronik Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu",
         "publishDate": "28.12.2026 15:23:07"
+      },
+      {
+        "idx": 1717918,
+        "kod": "OZYSR",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Amerika Birleşik Devletleri (\"ABD\") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında ",
+        "publishDate": "28.12.2026 15:51:32"
       }
     ]
   }
