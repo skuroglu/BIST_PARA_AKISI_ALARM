@@ -187,17 +187,64 @@
         "ENERY": 5.7,
         "SASA": 4.97
       }
+    },
+    {
+      "time": "2026-12-28T08:01:16.775649+00:00",
+      "inflow": {
+        "TUPRS": 31.65,
+        "ISCTR": 23.02,
+        "GARAN": 15.71,
+        "ASTOR": 10.68,
+        "GENIL": 8.36,
+        "AKSA": 6.76,
+        "EFOR": 6.33,
+        "ONCSM": 6.07,
+        "YKBNK": 5.96,
+        "TEHOL": 4.57,
+        "TOASO": 4.5,
+        "MAVI": 3.15,
+        "KARTN": 2.89,
+        "MANAS": 2.84,
+        "AYGAZ": 2.74,
+        "UFUK": 2.6,
+        "DOHOL": 2.32,
+        "TRMET": 2.23,
+        "KCAER": 2.19,
+        "IEYHO": 1.91
+      },
+      "outflow": {
+        "ASELS": 112.32,
+        "AKBNK": 24.65,
+        "KCHOL": 18.82,
+        "ECILC": 16.27,
+        "EREGL": 15.38,
+        "THYAO": 12.94,
+        "HALKB": 11.14,
+        "ORZAX": 10.68,
+        "BIMAS": 9.94,
+        "SISE": 9.64,
+        "BRSAN": 9.03,
+        "AEFES": 8.74,
+        "VAKBN": 8.37,
+        "KTLEV": 8.11,
+        "SASA": 7.75,
+        "MGROS": 7.52,
+        "ENERY": 5.7,
+        "TNZTP": 5.37,
+        "ARDYZ": 5.13,
+        "PETKM": 4.74
+      }
     }
   ],
   "active": {
-    "IN:GARAN": {
-      "since": "2026-12-28T07:45:37.234925+00:00",
-      "amount": 8.0,
+    "IN:GENIL": {
+      "since": "2026-12-28T08:01:16.775649+00:00",
+      "amount": 8.36,
       "threshold": 5.0
     },
     "IN:AKSA": {
       "since": "2026-12-28T07:45:37.234925+00:00",
-      "amount": 6.6,
+      "amount": 6.76,
       "threshold": 5.0
     }
   },
@@ -317,7 +364,7 @@
     "IN:CANTE": "2026-11-12T13:10:43.345014+00:00",
     "IN:TCKRC": "2026-12-04T13:45:33.400544+00:00",
     "IN:CWENE": "2026-12-01T13:45:33.538439+00:00",
-    "IN:GENIL": "2026-12-24T09:15:39.125452+00:00",
+    "IN:GENIL": "2026-12-28T08:01:16.775649+00:00",
     "IN:MPARK": "2026-12-09T14:15:33.119655+00:00",
     "IN:AKFYE": "2026-11-12T14:15:38.513922+00:00",
     "IN:OYAKC": "2026-12-17T10:00:56.801362+00:00",
@@ -457,7 +504,7 @@
     "IN:CANTE": 10.1,
     "IN:TCKRC": 17.28,
     "IN:CWENE": 25.32,
-    "IN:GENIL": 9.56,
+    "IN:GENIL": 8.36,
     "IN:MPARK": 7.94,
     "IN:AKFYE": 9.27,
     "IN:OYAKC": 6.01,
@@ -519,7 +566,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717645,
+    "son_index": 1717660,
     "bekleyen": [
       {
         "idx": 1717375,
@@ -555,6 +602,13 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Yeni Elektrik Üretim A.Ş. ile İmzalanan Varlık Satın Alma Sözleşmesi Hakkında",
         "publishDate": "28.12.2026 09:33:45"
+      },
+      {
+        "idx": 1717659,
+        "kod": "SNICA",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması",
+        "publishDate": "28.12.2026 10:59:46"
       }
     ]
   }
