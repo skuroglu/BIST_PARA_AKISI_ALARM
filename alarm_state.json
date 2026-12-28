@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-28T09:15:35.625818+00:00",
-      "inflow": {
-        "TUPRS": 85.92,
-        "ASTOR": 68.82,
-        "ISCTR": 61.3,
-        "THYAO": 21.9,
-        "PGSUS": 16.92,
-        "EFOR": 15.46,
-        "TTKOM": 8.77,
-        "AKSA": 8.51,
-        "GARAN": 7.74,
-        "AYGAZ": 6.6,
-        "ONCSM": 6.57,
-        "EKGYO": 6.38,
-        "TEHOL": 5.87,
-        "YKBNK": 5.65,
-        "ULKER": 5.33,
-        "KRDMD": 4.88,
-        "TCELL": 4.65,
-        "TOASO": 4.63,
-        "MAVI": 4.12,
-        "KCHOL": 3.97
-      },
-      "outflow": {
-        "ASELS": 46.74,
-        "AKBNK": 31.9,
-        "ECILC": 23.15,
-        "HALKB": 18.13,
-        "ORZAX": 15.58,
-        "MGROS": 15.43,
-        "KTLEV": 14.77,
-        "BIMAS": 12.07,
-        "PETKM": 10.03,
-        "AEFES": 8.71,
-        "SISE": 8.45,
-        "TNZTP": 7.67,
-        "SASA": 6.67,
-        "EREGL": 6.11,
-        "ENERY": 6.02,
-        "CVKMD": 5.92,
-        "ANGEN": 5.59,
-        "ARDYZ": 4.7,
-        "MPARK": 4.7,
-        "BAHKM": 4.42
-      }
-    },
-    {
       "time": "2026-12-28T09:30:46.679983+00:00",
       "inflow": {
         "TUPRS": 81.87,
@@ -563,27 +516,74 @@
         "PETKM": 7.43,
         "BAHKM": 6.51
       }
+    },
+    {
+      "time": "2026-12-28T12:15:40.013359+00:00",
+      "inflow": {
+        "ASTOR": 112.94,
+        "TUPRS": 109.42,
+        "ISCTR": 86.38,
+        "EFOR": 26.12,
+        "TRALT": 18.11,
+        "PGSUS": 16.68,
+        "ULKER": 13.98,
+        "TOASO": 11.34,
+        "EUPWR": 9.83,
+        "AKSA": 9.54,
+        "AYGAZ": 9.2,
+        "ONCSM": 7.61,
+        "EKGYO": 7.12,
+        "TRMET": 7.06,
+        "CWENE": 6.78,
+        "YKBNK": 6.13,
+        "ENKAI": 5.64,
+        "AKSEN": 5.63,
+        "RTALB": 4.94,
+        "GUBRF": 4.74
+      },
+      "outflow": {
+        "ASELS": 56.97,
+        "AKBNK": 47.28,
+        "SISE": 28.02,
+        "ORZAX": 23.3,
+        "KCHOL": 20.61,
+        "CVKMD": 18.67,
+        "SASA": 18.66,
+        "ECILC": 18.41,
+        "KTLEV": 18.13,
+        "BIMAS": 17.79,
+        "EREGL": 17.78,
+        "SAHOL": 15.84,
+        "ENERY": 13.88,
+        "TKFEN": 10.82,
+        "TNZTP": 10.81,
+        "MAGEN": 9.94,
+        "AEFES": 8.55,
+        "SELEC": 8.38,
+        "GENIL": 7.74,
+        "BAHKM": 7.71
+      }
     }
   ],
   "active": {
-    "IN:PGSUS": {
-      "since": "2026-12-28T11:45:40.191850+00:00",
-      "amount": 16.23,
+    "IN:TUPRS": {
+      "since": "2026-12-28T12:15:40.013359+00:00",
+      "amount": 109.42,
+      "threshold": 16.98
+    },
+    "IN:TOASO": {
+      "since": "2026-12-28T12:15:40.013359+00:00",
+      "amount": 11.34,
       "threshold": 5.0
     },
-    "IN:AYGAZ": {
-      "since": "2026-12-28T12:01:19.659917+00:00",
-      "amount": 9.08,
+    "IN:EKGYO": {
+      "since": "2026-12-28T12:15:40.013359+00:00",
+      "amount": 7.12,
       "threshold": 5.0
     },
     "IN:CWENE": {
       "since": "2026-12-28T11:45:40.191850+00:00",
-      "amount": 8.52,
-      "threshold": 5.0
-    },
-    "IN:TRMET": {
-      "since": "2026-12-28T12:01:19.659917+00:00",
-      "amount": 7.71,
+      "amount": 6.78,
       "threshold": 5.0
     }
   },
@@ -661,7 +661,7 @@
     "IN:ASELS": "2026-12-24T14:45:54.164516+00:00",
     "OUT:SAHOL": "2026-11-11T07:30:44.864882+00:00",
     "IN:INFO": "2026-12-15T09:15:30.282288+00:00",
-    "IN:TUPRS": "2026-12-28T11:31:11.760122+00:00",
+    "IN:TUPRS": "2026-12-28T12:15:40.013359+00:00",
     "IN:KRDMD": "2026-12-15T12:15:34.301031+00:00",
     "OUT:INDES": "2026-11-11T11:40:33.583812+00:00",
     "IN:SASA": "2026-12-24T07:30:48.151303+00:00",
@@ -799,7 +799,7 @@
     "IN:ASELS": 198.19,
     "OUT:SAHOL": 14.57,
     "IN:INFO": 5.79,
-    "IN:TUPRS": 105.64,
+    "IN:TUPRS": 109.42,
     "IN:KRDMD": 11.53,
     "OUT:INDES": 8.88,
     "IN:SASA": 9.84,
@@ -905,7 +905,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717835,
+    "son_index": 1717868,
     "bekleyen": [
       {
         "idx": 1717375,
@@ -962,6 +962,13 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
         "publishDate": "28.12.2026 14:42:27"
+      },
+      {
+        "idx": 1717857,
+        "kod": "ALBRK",
+        "subject": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
+        "summary": "Esas Sözleşme Değişikliğine İlişkin SPK Onayı Hk.",
+        "publishDate": "28.12.2026 15:09:41"
       }
     ]
   }
