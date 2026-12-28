@@ -563,17 +563,89 @@
         "ARDYZ": 5.67,
         "ALTNY": 4.98
       }
+    },
+    {
+      "time": "2026-12-28T10:15:36.201383+00:00",
+      "inflow": {
+        "ASTOR": 95.12,
+        "TUPRS": 88.79,
+        "THYAO": 19.54,
+        "EFOR": 17.18,
+        "TTKOM": 12.76,
+        "PGSUS": 12.65,
+        "ISCTR": 12.05,
+        "TCELL": 9.15,
+        "TOASO": 8.86,
+        "AKSA": 8.15,
+        "ULKER": 8.05,
+        "AYGAZ": 7.78,
+        "ONCSM": 6.94,
+        "EUPWR": 5.56,
+        "MAVI": 5.46,
+        "BRSAN": 5.41,
+        "TEHOL": 5.27,
+        "RTALB": 4.69,
+        "KUYAS": 4.32,
+        "KCAER": 4.26
+      },
+      "outflow": {
+        "AKBNK": 51.08,
+        "BIMAS": 37.56,
+        "ASELS": 33.0,
+        "KTLEV": 20.48,
+        "ORZAX": 19.59,
+        "ECILC": 19.34,
+        "HALKB": 16.33,
+        "SISE": 15.58,
+        "EREGL": 12.48,
+        "ENERY": 11.23,
+        "AEFES": 10.92,
+        "CVKMD": 9.72,
+        "TNZTP": 9.05,
+        "PETKM": 8.02,
+        "MAGEN": 7.09,
+        "SELEC": 6.8,
+        "ARDYZ": 5.69,
+        "SAHOL": 5.45,
+        "ALTNY": 5.31,
+        "BAHKM": 4.37
+      }
     }
   ],
   "active": {
+    "IN:ASTOR": {
+      "since": "2026-12-28T10:15:36.201383+00:00",
+      "amount": 95.12,
+      "threshold": 16.48
+    },
+    "IN:TUPRS": {
+      "since": "2026-12-28T10:15:36.201383+00:00",
+      "amount": 88.79,
+      "threshold": 14.04
+    },
+    "IN:EFOR": {
+      "since": "2026-12-28T10:15:36.201383+00:00",
+      "amount": 17.18,
+      "threshold": 5.0
+    },
+    "IN:TTKOM": {
+      "since": "2026-12-28T10:15:36.201383+00:00",
+      "amount": 12.76,
+      "threshold": 5.0
+    },
     "IN:AKSA": {
       "since": "2026-12-28T09:45:39.165109+00:00",
-      "amount": 9.85,
+      "amount": 8.15,
       "threshold": 5.0
     },
     "IN:ULKER": {
       "since": "2026-12-28T09:45:39.165109+00:00",
-      "amount": 8.25,
+      "amount": 8.05,
+      "threshold": 5.0
+    },
+    "IN:EUPWR": {
+      "since": "2026-12-28T10:15:36.201383+00:00",
+      "amount": 5.56,
       "threshold": 5.0
     }
   },
@@ -651,7 +723,7 @@
     "IN:ASELS": "2026-12-24T14:45:54.164516+00:00",
     "OUT:SAHOL": "2026-11-11T07:30:44.864882+00:00",
     "IN:INFO": "2026-12-15T09:15:30.282288+00:00",
-    "IN:TUPRS": "2026-12-28T09:15:35.625818+00:00",
+    "IN:TUPRS": "2026-12-28T10:15:36.201383+00:00",
     "IN:KRDMD": "2026-12-15T12:15:34.301031+00:00",
     "OUT:INDES": "2026-11-11T11:40:33.583812+00:00",
     "IN:SASA": "2026-12-24T07:30:48.151303+00:00",
@@ -735,7 +807,7 @@
     "IN:SOKM": "2026-12-25T14:45:35.514739+00:00",
     "IN:KRDMA": "2026-11-19T14:15:47.542958+00:00",
     "IN:DMRGD": "2026-12-24T13:30:48.854055+00:00",
-    "IN:EFOR": "2026-12-28T09:30:46.679983+00:00",
+    "IN:EFOR": "2026-12-28T10:15:36.201383+00:00",
     "IN:MCARD": "2026-11-23T14:45:37.334185+00:00",
     "IN:HRKET": "2026-12-18T13:45:33.957115+00:00",
     "IN:CRFSA": "2026-11-23T12:00:58.789654+00:00",
@@ -789,7 +861,7 @@
     "IN:ASELS": 198.19,
     "OUT:SAHOL": 14.57,
     "IN:INFO": 5.79,
-    "IN:TUPRS": 85.92,
+    "IN:TUPRS": 88.79,
     "IN:KRDMD": 11.53,
     "OUT:INDES": 8.88,
     "IN:SASA": 9.84,
@@ -875,7 +947,7 @@
     "IN:SOKM": 7.52,
     "IN:KRDMA": 5.16,
     "IN:DMRGD": 9.53,
-    "IN:EFOR": 15.35,
+    "IN:EFOR": 17.18,
     "IN:MCARD": 12.26,
     "IN:HRKET": 7.12,
     "IN:CRFSA": 5.13,
@@ -895,7 +967,7 @@
     "IN:KCAER": 6.05
   },
   "kap": {
-    "son_index": 1717732,
+    "son_index": 1717738,
     "bekleyen": [
       {
         "idx": 1717375,
@@ -938,6 +1010,13 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması",
         "publishDate": "28.12.2026 10:59:46"
+      },
+      {
+        "idx": 1717738,
+        "kod": "CWENE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
+        "publishDate": "28.12.2026 13:15:08"
       }
     ]
   }
