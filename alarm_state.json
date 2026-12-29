@@ -563,47 +563,94 @@
         "CIMSA": 3.44,
         "ORZAX": 3.42
       }
+    },
+    {
+      "time": "2026-12-29T13:15:35.543904+00:00",
+      "inflow": {
+        "ASELS": 284.88,
+        "ISCTR": 284.33,
+        "KCHOL": 177.25,
+        "SAHOL": 88.17,
+        "GARAN": 81.76,
+        "TUPRS": 79.09,
+        "BIMAS": 71.55,
+        "KRDMD": 61.43,
+        "SISE": 57.8,
+        "EKGYO": 38.72,
+        "ENKAI": 34.06,
+        "TCELL": 33.81,
+        "SASA": 23.43,
+        "TTKOM": 22.7,
+        "MGROS": 21.03,
+        "TCKRC": 20.09,
+        "VAKBN": 19.96,
+        "PETKM": 17.28,
+        "OYAKC": 15.79,
+        "ULKER": 15.03
+      },
+      "outflow": {
+        "THYAO": 191.21,
+        "YKBNK": 81.55,
+        "TRALT": 34.33,
+        "ALARK": 29.41,
+        "AKBNK": 21.47,
+        "TAVHL": 18.51,
+        "TURSG": 16.07,
+        "PASEU": 13.48,
+        "KTLEV": 10.92,
+        "HALKB": 7.86,
+        "SOKM": 7.24,
+        "ULUSE": 5.6,
+        "ASTOR": 5.05,
+        "EFOR": 5.05,
+        "KRDMA": 4.75,
+        "AKSA": 4.73,
+        "MIATK": 4.72,
+        "TEHOL": 4.16,
+        "CEMTS": 3.87,
+        "CIMSA": 3.82
+      }
     }
   ],
   "active": {
     "IN:ASELS": {
       "since": "2026-12-29T13:01:12.964903+00:00",
-      "amount": 272.35,
-      "threshold": 73.15
+      "amount": 284.88,
+      "threshold": 75.02
     },
-    "IN:TUPRS": {
-      "since": "2026-12-29T12:30:49.586854+00:00",
-      "amount": 86.48,
-      "threshold": 31.31
+    "IN:ISCTR": {
+      "since": "2026-12-29T13:15:35.543904+00:00",
+      "amount": 284.33,
+      "threshold": 55.4
     },
-    "IN:SAHOL": {
-      "since": "2026-12-29T13:01:12.964903+00:00",
-      "amount": 78.76,
-      "threshold": 7.69
-    },
-    "IN:SISE": {
-      "since": "2026-12-29T12:45:40.664730+00:00",
-      "amount": 58.46,
-      "threshold": 5.0
-    },
-    "IN:EKGYO": {
-      "since": "2026-12-29T13:01:12.964903+00:00",
-      "amount": 36.94,
-      "threshold": 11.96
+    "IN:GARAN": {
+      "since": "2026-12-29T13:15:35.543904+00:00",
+      "amount": 81.76,
+      "threshold": 15.31
     },
     "IN:ENKAI": {
       "since": "2026-12-29T12:45:40.664730+00:00",
-      "amount": 35.92,
-      "threshold": 5.61
+      "amount": 34.06,
+      "threshold": 5.68
     },
-    "IN:PETKM": {
-      "since": "2026-12-29T12:45:40.664730+00:00",
-      "amount": 18.11,
+    "IN:TTKOM": {
+      "since": "2026-12-29T13:15:35.543904+00:00",
+      "amount": 22.7,
       "threshold": 5.0
+    },
+    "IN:TCKRC": {
+      "since": "2026-12-29T13:15:35.543904+00:00",
+      "amount": 20.09,
+      "threshold": 5.0
+    },
+    "IN:VAKBN": {
+      "since": "2026-12-29T13:15:35.543904+00:00",
+      "amount": 19.96,
+      "threshold": 5.72
     },
     "IN:ULKER": {
       "since": "2026-12-29T12:30:49.586854+00:00",
-      "amount": 13.29,
+      "amount": 15.03,
       "threshold": 5.0
     }
   },
@@ -649,7 +696,7 @@
     "IN:GARAN": "2026-12-29T12:45:40.664730+00:00",
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
     "IN:EREGL": "2026-12-29T11:15:52.819720+00:00",
-    "IN:ISCTR": "2026-12-29T11:15:52.819720+00:00",
+    "IN:ISCTR": "2026-12-29T13:15:35.543904+00:00",
     "IN:TTKOM": "2026-12-29T07:30:43.049560+00:00",
     "IN:MGROS": "2026-12-29T11:45:55.850118+00:00",
     "IN:ENKAI": "2026-12-29T12:45:40.664730+00:00",
@@ -790,7 +837,7 @@
     "IN:GARAN": 78.91,
     "IN:AKBNK": 29.69,
     "IN:MGROS": 32.15,
-    "IN:ISCTR": 235.37,
+    "IN:ISCTR": 284.33,
     "IN:FROTO": 13.28,
     "IN:TTKOM": 5.76,
     "IN:ENKAI": 35.73,
@@ -925,7 +972,7 @@
     "IN:KCAER": 7.53
   },
   "kap": {
-    "son_index": 1718698,
+    "son_index": 1718715,
     "bekleyen": [
       {
         "idx": 1718064,
@@ -1024,6 +1071,13 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "İstanbul Kartal Koşuyolu Yüksek İhtisas Eğitim ve Araştırma Hastanesi  ile ile imzalanan sözleşme hakkında.",
         "publishDate": "29.12.2026 15:46:01"
+      },
+      {
+        "idx": 1718699,
+        "kod": "ISYAT",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Portföy Yönetimi Sözleşmesine ilişkin süre uzatımı",
+        "publishDate": "29.12.2026 16:01:47"
       }
     ]
   }
