@@ -187,37 +187,74 @@
         "CWENE": 2.23,
         "NETAS": 1.91
       }
+    },
+    {
+      "time": "2026-12-29T08:00:56.597690+00:00",
+      "inflow": {
+        "ISCTR": 103.5,
+        "ASELS": 74.65,
+        "BIMAS": 67.11,
+        "GARAN": 57.17,
+        "KCHOL": 54.74,
+        "AKBNK": 44.08,
+        "KRDMD": 38.43,
+        "SAHOL": 27.33,
+        "SISE": 10.03,
+        "SARAE": 8.89,
+        "TRALT": 7.83,
+        "GUBRF": 7.67,
+        "EUPWR": 5.15,
+        "TTKOM": 4.95,
+        "TCKRC": 4.52,
+        "VESTL": 4.47,
+        "BRSAN": 4.15,
+        "EKGYO": 3.79,
+        "HALKB": 3.75,
+        "KCAER": 3.71
+      },
+      "outflow": {
+        "ASTOR": 16.19,
+        "ALARK": 13.2,
+        "AKSEN": 11.74,
+        "CIMSA": 11.53,
+        "KTLEV": 11.23,
+        "YKBNK": 9.9,
+        "TAVHL": 7.63,
+        "ULKER": 7.03,
+        "TOASO": 4.75,
+        "ENKAI": 4.64,
+        "MGROS": 4.13,
+        "EREGL": 4.03,
+        "CCOLA": 3.86,
+        "RTALB": 3.27,
+        "FENER": 2.84,
+        "CWENE": 2.83,
+        "PASEU": 2.63,
+        "ORZAX": 2.47,
+        "TEHOL": 2.1,
+        "TSKB": 1.68
+      }
     }
   ],
   "active": {
-    "IN:BIMAS": {
-      "since": "2026-12-29T07:30:43.049560+00:00",
-      "amount": 57.27,
-      "threshold": 5.0
-    },
-    "IN:ASELS": {
-      "since": "2026-12-29T07:45:37.009957+00:00",
-      "amount": 50.79,
-      "threshold": 8.58
-    },
     "IN:KCHOL": {
       "since": "2026-12-29T07:45:37.009957+00:00",
-      "amount": 48.99,
+      "amount": 54.74,
       "threshold": 5.0
     },
-    "IN:KRDMD": {
-      "since": "2026-12-29T07:45:37.009957+00:00",
-      "amount": 32.03,
+    "IN:SISE": {
+      "since": "2026-12-29T08:00:56.597690+00:00",
+      "amount": 10.03,
       "threshold": 5.0
     },
-    "IN:SAHOL": {
-      "since": "2026-12-29T07:30:43.049560+00:00",
-      "amount": 25.56,
+    "IN:SARAE": {
+      "since": "2026-12-29T08:00:56.597690+00:00",
+      "amount": 8.89,
       "threshold": 5.0
     },
-    "IN:GUBRF": {
-      "since": "2026-12-29T07:45:37.009957+00:00",
-      "amount": 7.32,
+    "IN:EUPWR": {
+      "since": "2026-12-29T08:00:56.597690+00:00",
+      "amount": 5.15,
       "threshold": 5.0
     }
   },
@@ -269,7 +306,7 @@
     "IN:ENKAI": "2026-12-24T12:00:57.771433+00:00",
     "IN:YEOTK": "2026-11-10T14:25:56.994593+00:00",
     "IN:KTLEV": "2026-12-24T14:00:58.478666+00:00",
-    "IN:SISE": "2026-12-24T08:00:53.282406+00:00",
+    "IN:SISE": "2026-12-29T08:00:56.597690+00:00",
     "IN:ALARK": "2026-12-04T13:45:33.400544+00:00",
     "IN:TUKAS": "2026-11-24T14:30:44.835152+00:00",
     "OUT:EUPWR": "2026-11-12T07:10:33.826899+00:00",
@@ -413,7 +450,7 @@
     "IN:KTLEV": 75.61,
     "IN:EKGYO": 57.5,
     "IN:TUKAS": 6.09,
-    "IN:SISE": 7.82,
+    "IN:SISE": 10.03,
     "IN:ALARK": 5.68,
     "OUT:EUPWR": 5.9,
     "OUT:TKFEN": 28.17,
@@ -539,7 +576,7 @@
     "IN:KCAER": 7.53
   },
   "kap": {
-    "son_index": 1718421,
+    "son_index": 1718436,
     "bekleyen": [
       {
         "idx": 1718064,
@@ -603,6 +640,20 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "Elektronik Haberleşme ve İletişim Teknolojileri Altyapı Hizmet Sözleşmesi İmzalanması Hk.",
         "publishDate": "29.12.2026 09:10:30"
+      },
+      {
+        "idx": 1718428,
+        "kod": "ECOGR",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "YEKA RES-2026: R26-Kütahya RES Projesi Sözleşmesinin İmzalanması",
+        "publishDate": "29.12.2026 10:53:56"
+      },
+      {
+        "idx": 1718429,
+        "kod": "ECOGR",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "YEKA GES-2026: G26-Elazığ GES Projesi Sözleşmesinin İmzalanması",
+        "publishDate": "29.12.2026 10:54:12"
       }
     ]
   }
