@@ -46,6 +46,53 @@
         "TSPOR": 0.39,
         "VAKBN": 0.39
       }
+    },
+    {
+      "time": "2026-12-29T07:15:38.849252+00:00",
+      "inflow": {
+        "KCHOL": 48.84,
+        "ISCTR": 39.19,
+        "GARAN": 31.56,
+        "BIMAS": 24.6,
+        "AKBNK": 17.61,
+        "KRDMD": 15.16,
+        "SAHOL": 15.12,
+        "ASELS": 11.87,
+        "SISE": 9.22,
+        "BRSAN": 8.47,
+        "ASTOR": 8.29,
+        "VAKBN": 7.31,
+        "GUBRF": 6.39,
+        "SASA": 5.89,
+        "TTKOM": 5.64,
+        "HALKB": 5.26,
+        "SARAE": 5.1,
+        "VESTL": 3.5,
+        "BETAE": 2.54,
+        "TKFEN": 2.02
+      },
+      "outflow": {
+        "TUPRS": 22.63,
+        "YKBNK": 18.97,
+        "THYAO": 9.76,
+        "KTLEV": 7.1,
+        "RTALB": 5.69,
+        "TAVHL": 5.26,
+        "CIMSA": 4.36,
+        "AKSEN": 4.25,
+        "ALARK": 4.14,
+        "FENER": 3.51,
+        "CWENE": 3.39,
+        "TRALT": 2.96,
+        "CCOLA": 2.9,
+        "ULKER": 2.84,
+        "NETAS": 2.6,
+        "EREGL": 2.35,
+        "ECILC": 1.96,
+        "ENERY": 1.96,
+        "TCELL": 1.87,
+        "ODINE": 1.73
+      }
     }
   ],
   "active": {},
@@ -367,85 +414,8 @@
     "IN:KCAER": 7.53
   },
   "kap": {
-    "son_index": 1718144,
+    "son_index": 1718391,
     "bekleyen": [
-      {
-        "idx": 1717375,
-        "kod": "CWENE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Hücre, Alüminyum Çerçeve ve Eva satışı hk.",
-        "publishDate": "25.12.2026 17:05:55"
-      },
-      {
-        "idx": 1717526,
-        "kod": "FORTE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni Sözleşme İmzalanması",
-        "publishDate": "28.12.2026 08:46:29"
-      },
-      {
-        "idx": 1717528,
-        "kod": "ASELS",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Sözleşme İmzalanması",
-        "publishDate": "28.12.2026 09:00:14"
-      },
-      {
-        "idx": 1717557,
-        "kod": "ARDYZ",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yazılım, Donanım ve Bilişim Sistemlerinin Tedarikine İlişkin Sözleşme İmzalanması Hk.",
-        "publishDate": "28.12.2026 09:18:36"
-      },
-      {
-        "idx": 1717562,
-        "kod": "AKSEN",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Yeni Elektrik Üretim A.Ş. ile İmzalanan Varlık Satın Alma Sözleşmesi Hakkında",
-        "publishDate": "28.12.2026 09:33:45"
-      },
-      {
-        "idx": 1717659,
-        "kod": "SNICA",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Radyatör Ürünlerinin Yurtdışı Satışına İlişkin Sözleşme İmzalanması",
-        "publishDate": "28.12.2026 10:59:46"
-      },
-      {
-        "idx": 1717738,
-        "kod": "CWENE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
-        "publishDate": "28.12.2026 13:15:08"
-      },
-      {
-        "idx": 1717795,
-        "kod": "CWENE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Bayi ve Satış Noktaları ile 2027 Yılı Alımlarına İlişkin Sözleşme İmzalanması Hakkında",
-        "publishDate": "28.12.2026 14:42:27"
-      },
-      {
-        "idx": 1717857,
-        "kod": "ALBRK",
-        "subject": "Kayıtlı Sermaye Tavanı İşlemlerine İlişkin Bildirim",
-        "summary": "Esas Sözleşme Değişikliğine İlişkin SPK Onayı Hk.",
-        "publishDate": "28.12.2026 15:09:41"
-      },
-      {
-        "idx": 1717887,
-        "kod": "HALKI",
-        "subject": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)",
-        "summary": "Empa Elektronik Sanayi ve Ticaret A.Ş. Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu",
-        "publishDate": "28.12.2026 15:23:07"
-      },
-      {
-        "idx": 1717918,
-        "kod": "OZYSR",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Amerika Birleşik Devletleri (\"ABD\") Pazarındaki Ticari Faaliyetlerimiz, 2027 Yılı Sipariş Beklentilerimiz ve Stratejik Yatırım Planlarımız Hakkında ",
-        "publishDate": "28.12.2026 15:51:32"
-      },
       {
         "idx": 1718064,
         "kod": "HLGYO",
@@ -459,6 +429,55 @@
         "subject": "Esas Sözleşme",
         "summary": "Esas Sözleşme",
         "publishDate": "28.12.2026 17:03:49"
+      },
+      {
+        "idx": 1718151,
+        "kod": "BORLS",
+        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+        "summary": "Kâr Payı Dağıtımına İlişkin 2025 yılı Olağan Genel Kurul Kararı",
+        "publishDate": "28.12.2026 17:47:23"
+      },
+      {
+        "idx": 1718231,
+        "kod": "ALFAS",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni İş İlişkisi",
+        "publishDate": "28.12.2026 18:31:59"
+      },
+      {
+        "idx": 1718258,
+        "kod": "VBTYZ",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni İş İlişkisi Hakkında",
+        "publishDate": "28.12.2026 18:53:34"
+      },
+      {
+        "idx": 1718259,
+        "kod": "AKFIS",
+        "subject": "Geri Alınan Payların Elden Çıkarılması",
+        "summary": "Geri Alım Programı Kapsamında Geri Alınan Payların Elden Çıkarılması Hk.",
+        "publishDate": "28.12.2026 18:58:04"
+      },
+      {
+        "idx": 1718269,
+        "kod": "PLTUR",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni İş İlişkisi Hk.",
+        "publishDate": "28.12.2026 19:35:52"
+      },
+      {
+        "idx": 1718283,
+        "kod": "SARAE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Gaz İzoleli Yüksek Gerilim Trafo Merkezi Yapımı Sözleşmesi İmzalanması",
+        "publishDate": "28.12.2026 21:02:58"
+      },
+      {
+        "idx": 1718321,
+        "kod": "ARDYZ",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Elektronik Haberleşme ve İletişim Teknolojileri Altyapı Hizmet Sözleşmesi İmzalanması Hk.",
+        "publishDate": "29.12.2026 09:10:30"
       }
     ]
   }
