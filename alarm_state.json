@@ -563,32 +563,139 @@
         "KRDMA": 3.43,
         "YEOTK": 3.17
       }
+    },
+    {
+      "time": "2026-12-29T11:30:44.501340+00:00",
+      "inflow": {
+        "ISCTR": 253.06,
+        "ASELS": 232.3,
+        "KCHOL": 150.09,
+        "BIMAS": 82.35,
+        "GARAN": 68.62,
+        "SISE": 55.45,
+        "KRDMD": 50.87,
+        "SAHOL": 42.37,
+        "MGROS": 35.08,
+        "BRSAN": 31.18,
+        "AKBNK": 29.69,
+        "TUPRS": 28.6,
+        "EREGL": 25.22,
+        "ENKAI": 20.95,
+        "EKGYO": 18.03,
+        "TCELL": 16.32,
+        "VAKBN": 15.39,
+        "TCKRC": 12.98,
+        "ULKER": 12.05,
+        "OYAKC": 11.65
+      },
+      "outflow": {
+        "THYAO": 122.21,
+        "YKBNK": 51.62,
+        "TURSG": 27.02,
+        "ASTOR": 26.58,
+        "KTLEV": 23.32,
+        "TRALT": 22.16,
+        "TAVHL": 20.32,
+        "PGSUS": 17.75,
+        "ALARK": 14.84,
+        "HALKB": 8.38,
+        "SASA": 7.65,
+        "SOKM": 6.4,
+        "PASEU": 6.39,
+        "CIMSA": 5.35,
+        "ULUSE": 4.29,
+        "KRDMA": 4.16,
+        "ORZAX": 3.89,
+        "CEMTS": 3.84,
+        "YEOTK": 3.39,
+        "RGYAS": 3.37
+      }
     }
   ],
   "active": {
     "IN:ISCTR": {
       "since": "2026-12-29T11:15:52.819720+00:00",
-      "amount": 235.37,
-      "threshold": 44.7
+      "amount": 253.06,
+      "threshold": 46.75
+    },
+    "IN:ASELS": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 232.3,
+      "threshold": 61.81
     },
     "IN:KCHOL": {
       "since": "2026-12-29T11:15:52.819720+00:00",
-      "amount": 143.84,
-      "threshold": 11.62
+      "amount": 150.09,
+      "threshold": 11.96
     },
-    "IN:BRSAN": {
-      "since": "2026-12-29T11:15:52.819720+00:00",
-      "amount": 26.45,
+    "IN:BIMAS": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 82.35,
+      "threshold": 15.43
+    },
+    "IN:GARAN": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 68.62,
+      "threshold": 13.44
+    },
+    "IN:SISE": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 55.45,
       "threshold": 5.0
+    },
+    "IN:SAHOL": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 42.37,
+      "threshold": 6.54
+    },
+    "IN:MGROS": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 35.08,
+      "threshold": 5.25
+    },
+    "IN:AKBNK": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 29.69,
+      "threshold": 26.25
     },
     "IN:EREGL": {
       "since": "2026-12-29T11:15:52.819720+00:00",
-      "amount": 22.59,
-      "threshold": 7.05
+      "amount": 25.22,
+      "threshold": 7.16
     },
     "IN:ENKAI": {
       "since": "2026-12-29T11:15:52.819720+00:00",
-      "amount": 19.91,
+      "amount": 20.95,
+      "threshold": 5.0
+    },
+    "IN:EKGYO": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 18.03,
+      "threshold": 7.69
+    },
+    "IN:TCELL": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 16.32,
+      "threshold": 5.0
+    },
+    "IN:VAKBN": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 15.39,
+      "threshold": 5.0
+    },
+    "IN:TCKRC": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 12.98,
+      "threshold": 5.0
+    },
+    "IN:ULKER": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 12.05,
+      "threshold": 5.0
+    },
+    "IN:OYAKC": {
+      "since": "2026-12-29T11:30:44.501340+00:00",
+      "amount": 11.65,
       "threshold": 5.0
     }
   },
@@ -630,8 +737,8 @@
     "OUT:KTLEV:30": "2026-10-27T12:16:56.231662+00:00",
     "OUT:BRSAN:30": "2026-11-10T11:25:27.341647+00:00",
     "OUT:BRSAN:60": "2026-11-10T11:25:27.341647+00:00",
-    "IN:TCELL": "2026-12-29T10:15:41.578931+00:00",
-    "IN:GARAN": "2026-12-29T09:45:35.763589+00:00",
+    "IN:TCELL": "2026-12-29T11:30:44.501340+00:00",
+    "IN:GARAN": "2026-12-29T11:30:44.501340+00:00",
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
     "IN:EREGL": "2026-12-29T11:15:52.819720+00:00",
     "IN:ISCTR": "2026-12-29T11:15:52.819720+00:00",
@@ -649,8 +756,8 @@
     "OUT:ASELS": "2026-11-12T07:10:33.826899+00:00",
     "IN:YKBNK": "2026-12-28T14:45:38.017429+00:00",
     "IN:PGSUS": "2026-12-23T11:45:52.149791+00:00",
-    "IN:AKBNK": "2026-12-29T10:15:41.578931+00:00",
-    "IN:EKGYO": "2026-12-29T10:00:52.849557+00:00",
+    "IN:AKBNK": "2026-12-29T11:30:44.501340+00:00",
+    "IN:EKGYO": "2026-12-29T11:30:44.501340+00:00",
     "OUT:TKFEN": "2026-11-10T14:25:56.994593+00:00",
     "OUT:TURSG": "2026-11-10T14:25:56.994593+00:00",
     "IN:THYAO": "2026-12-23T13:31:00.343296+00:00",
@@ -711,7 +818,7 @@
     "IN:GENIL": "2026-12-28T08:01:16.775649+00:00",
     "IN:MPARK": "2026-12-09T14:15:33.119655+00:00",
     "IN:AKFYE": "2026-11-12T14:15:38.513922+00:00",
-    "IN:OYAKC": "2026-12-17T10:00:56.801362+00:00",
+    "IN:OYAKC": "2026-12-29T11:30:44.501340+00:00",
     "IN:EUPWR": "2026-12-28T12:45:37.868028+00:00",
     "IN:HEDEF": "2026-12-10T11:15:36.508841+00:00",
     "IN:LIDER": "2026-11-13T13:25:42.305289+00:00",
@@ -770,10 +877,10 @@
     "IN:KCAER": "2026-12-28T13:45:38.198641+00:00"
   },
   "last_alert_amount": {
-    "IN:TCELL": 11.52,
+    "IN:TCELL": 16.32,
     "IN:PGSUS": 10.42,
-    "IN:GARAN": 75.15,
-    "IN:AKBNK": 55.14,
+    "IN:GARAN": 68.62,
+    "IN:AKBNK": 29.69,
     "IN:MGROS": 29.29,
     "IN:ISCTR": 235.37,
     "IN:FROTO": 13.28,
@@ -782,7 +889,7 @@
     "IN:EREGL": 22.59,
     "IN:YEOTK": 26.35,
     "IN:KTLEV": 75.61,
-    "IN:EKGYO": 21.98,
+    "IN:EKGYO": 18.03,
     "IN:TUKAS": 6.09,
     "IN:SISE": 48.84,
     "IN:ALARK": 5.68,
@@ -851,7 +958,7 @@
     "IN:GENIL": 8.36,
     "IN:MPARK": 7.94,
     "IN:AKFYE": 9.27,
-    "IN:OYAKC": 6.01,
+    "IN:OYAKC": 11.65,
     "IN:EUPWR": 9.0,
     "IN:HEDEF": 7.07,
     "IN:LIDER": 6.14,
@@ -910,7 +1017,7 @@
     "IN:KCAER": 7.53
   },
   "kap": {
-    "son_index": 1718578,
+    "son_index": 1718606,
     "bekleyen": [
       {
         "idx": 1718064,
@@ -995,6 +1102,13 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Elektrik ve Elektronik İhracatçıları Birliği (TET) 2025 Yılı İhracat Onur Listesi'nde Yer Almamız Hk.",
         "publishDate": "29.12.2026 12:05:31"
+      },
+      {
+        "idx": 1718593,
+        "kod": "METEN",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "R26-Sivas RES Yarışması Kapsamında Yükümlülüklerin Yerine Getirilmesinin Ardından Sözleşmenin İmzalanmasına İlişkin Bildirim",
+        "publishDate": "29.12.2026 14:25:03"
       }
     ]
   }
