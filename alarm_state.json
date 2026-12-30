@@ -46,6 +46,53 @@
         "TAVHL": 0.18,
         "TCKRC": 0.15
       }
+    },
+    {
+      "time": "2026-12-30T07:15:33.947926+00:00",
+      "inflow": {
+        "RTALB": 9.89,
+        "TRALT": 8.11,
+        "TEHOL": 5.33,
+        "SASA": 4.85,
+        "BRSAN": 3.91,
+        "AKSEN": 3.74,
+        "KRDMD": 3.32,
+        "HEDEF": 3.23,
+        "ALARK": 2.95,
+        "ODINE": 2.94,
+        "IEYHO": 2.92,
+        "TKFEN": 2.53,
+        "BTCIM": 2.19,
+        "ONCSM": 2.16,
+        "HEKTS": 2.03,
+        "TCELL": 1.98,
+        "GENIL": 1.8,
+        "SISE": 1.69,
+        "LKMNH": 1.66,
+        "UFUK": 1.49
+      },
+      "outflow": {
+        "ASELS": 50.37,
+        "AKBNK": 45.48,
+        "ISCTR": 44.4,
+        "THYAO": 23.39,
+        "PGSUS": 20.2,
+        "ASTOR": 18.23,
+        "TUPRS": 13.97,
+        "KTLEV": 12.73,
+        "BIMAS": 11.81,
+        "YKBNK": 11.64,
+        "GARAN": 5.42,
+        "KCAER": 4.55,
+        "KCHOL": 4.16,
+        "TAVHL": 3.35,
+        "SARAE": 3.23,
+        "MGROS": 3.05,
+        "TABGD": 2.65,
+        "ENERY": 2.56,
+        "ALTNY": 2.38,
+        "ISMEN": 2.19
+      }
     }
   ],
   "active": {},
@@ -367,119 +414,126 @@
     "IN:KCAER": 7.53
   },
   "kap": {
-    "son_index": 1718848,
+    "son_index": 1719104,
     "bekleyen": [
-      {
-        "idx": 1718064,
-        "kod": "HLGYO",
-        "subject": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
-        "summary": "Bedelsiz Sermaye Artırımına İlişkin Esas Sözleşme Değişikliğinin Tescili",
-        "publishDate": "28.12.2026 17:02:18"
-      },
-      {
-        "idx": 1718072,
-        "kod": "HLGYO",
-        "subject": "Esas Sözleşme",
-        "summary": "Esas Sözleşme",
-        "publishDate": "28.12.2026 17:03:49"
-      },
-      {
-        "idx": 1718151,
-        "kod": "BORLS",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "Kâr Payı Dağıtımına İlişkin 2025 yılı Olağan Genel Kurul Kararı",
-        "publishDate": "28.12.2026 17:47:23"
-      },
-      {
-        "idx": 1718231,
-        "kod": "ALFAS",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni İş İlişkisi",
-        "publishDate": "28.12.2026 18:31:59"
-      },
-      {
-        "idx": 1718258,
-        "kod": "VBTYZ",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni İş İlişkisi Hakkında",
-        "publishDate": "28.12.2026 18:53:34"
-      },
-      {
-        "idx": 1718259,
-        "kod": "AKFIS",
-        "subject": "Geri Alınan Payların Elden Çıkarılması",
-        "summary": "Geri Alım Programı Kapsamında Geri Alınan Payların Elden Çıkarılması Hk.",
-        "publishDate": "28.12.2026 18:58:04"
-      },
-      {
-        "idx": 1718269,
-        "kod": "PLTUR",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni İş İlişkisi Hk.",
-        "publishDate": "28.12.2026 19:35:52"
-      },
-      {
-        "idx": 1718283,
-        "kod": "SARAE",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Gaz İzoleli Yüksek Gerilim Trafo Merkezi Yapımı Sözleşmesi İmzalanması",
-        "publishDate": "28.12.2026 21:02:58"
-      },
-      {
-        "idx": 1718321,
-        "kod": "ARDYZ",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Elektronik Haberleşme ve İletişim Teknolojileri Altyapı Hizmet Sözleşmesi İmzalanması Hk.",
-        "publishDate": "29.12.2026 09:10:30"
-      },
-      {
-        "idx": 1718428,
-        "kod": "ECOGR",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "YEKA RES-2026: R26-Kütahya RES Projesi Sözleşmesinin İmzalanması",
-        "publishDate": "29.12.2026 10:53:56"
-      },
-      {
-        "idx": 1718429,
-        "kod": "ECOGR",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "YEKA GES-2026: G26-Elazığ GES Projesi Sözleşmesinin İmzalanması",
-        "publishDate": "29.12.2026 10:54:12"
-      },
-      {
-        "idx": 1718485,
-        "kod": "GEREL",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Elektrik ve Elektronik İhracatçıları Birliği (TET) 2025 Yılı İhracat Onur Listesi'nde Yer Almamız Hk.",
-        "publishDate": "29.12.2026 12:05:31"
-      },
-      {
-        "idx": 1718593,
-        "kod": "METEN",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "R26-Sivas RES Yarışması Kapsamında Yükümlülüklerin Yerine Getirilmesinin Ardından Sözleşmenin İmzalanmasına İlişkin Bildirim",
-        "publishDate": "29.12.2026 14:25:03"
-      },
-      {
-        "idx": 1718672,
-        "kod": "FONET",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "İstanbul Kartal Koşuyolu Yüksek İhtisas Eğitim ve Araştırma Hastanesi  ile ile imzalanan sözleşme hakkında.",
-        "publishDate": "29.12.2026 15:46:01"
-      },
-      {
-        "idx": 1718699,
-        "kod": "ISYAT",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Portföy Yönetimi Sözleşmesine ilişkin süre uzatımı",
-        "publishDate": "29.12.2026 16:01:47"
-      },
       {
         "idx": 1718789,
         "kod": "ATEKS",
         "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
         "summary": "Olağan Genel Kurul Onayına Sunulacak Kar Dağıtım Tablosu",
         "publishDate": "29.12.2026 17:01:37"
+      },
+      {
+        "idx": 1718878,
+        "kod": "A1CAP",
+        "subject": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)",
+        "summary": "ARFYE Halka Arz Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu",
+        "publishDate": "29.12.2026 18:10:26"
+      },
+      {
+        "idx": 1718888,
+        "kod": "BESTE",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Bağlı Ortaklık Sermaye Artırımı ",
+        "publishDate": "29.12.2026 18:12:44"
+      },
+      {
+        "idx": 1718936,
+        "kod": "PEKGY",
+        "subject": "Esas Sözleşme Tadili",
+        "summary": "Ünvan Değişikliğine İlişkin Esas Sözleşme Tadili Başvurusunun Geri Çekilmesi",
+        "publishDate": "29.12.2026 18:32:16"
+      },
+      {
+        "idx": 1718940,
+        "kod": "TSPOR",
+        "subject": "Sözleşme Feshi",
+        "summary": "Metehan Mimaroğlu İle Olan Sözleşmenin Feshi Hakkında.",
+        "publishDate": "29.12.2026 18:37:20"
+      },
+      {
+        "idx": 1718943,
+        "kod": "VAKKO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "GES Projesi Kapsamında Sözleşme İmzalanması",
+        "publishDate": "29.12.2026 18:40:46"
+      },
+      {
+        "idx": 1718945,
+        "kod": "KRONT",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Bağlı ortaklık sermaye artırımı hk.",
+        "publishDate": "29.12.2026 18:51:42"
+      },
+      {
+        "idx": 1718948,
+        "kod": "IMASM",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Yeni Siparişin Alınması Hk.",
+        "publishDate": "29.12.2026 18:54:51"
+      },
+      {
+        "idx": 1718957,
+        "kod": "TEHOL",
+        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
+        "summary": "Bedelsiz sermaye artırımının yapılmaması hk.",
+        "publishDate": "29.12.2026 19:28:42"
+      },
+      {
+        "idx": 1718983,
+        "kod": "ALTNY",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Sözleşme İmzalanması",
+        "publishDate": "29.12.2026 21:00:05"
+      },
+      {
+        "idx": 1719003,
+        "kod": "QYHOL",
+        "subject": "Birleşmeye İlişkin Bildirim",
+        "summary": "Allbatross Ticaret ve Yatırım Anonim Şirketi' nin Şirketimiz tarafından devir alınması suretiyle, kolaylaştırılmış usulde birleşmesinin tescil edilmesi",
+        "publishDate": "29.12.2026 23:19:40"
+      },
+      {
+        "idx": 1719010,
+        "kod": "EKGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "İstanbul Muğla Bodrum Turgutreis İhalesi 2. Oturum Sonucu",
+        "publishDate": "30.12.2026 08:34:53"
+      },
+      {
+        "idx": 1719011,
+        "kod": "EKGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "İstanbul Esenler Atışalanı Kuzey 1. Etap İhalesi 2. Oturum Sonucu",
+        "publishDate": "30.12.2026 08:35:29"
+      },
+      {
+        "idx": 1719019,
+        "kod": "ASELS",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Sözleşme İmzalanması",
+        "publishDate": "30.12.2026 09:01:27"
+      },
+      {
+        "idx": 1719037,
+        "kod": "PATEK",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Kritik Bilişim Altyapılarına Yönelik 2027 Yılı Bakım ve Destek Hizmetleri Sözleşmesi Hakkında",
+        "publishDate": "30.12.2026 09:22:12"
+      },
+      {
+        "idx": 1719041,
+        "kod": "RYGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Depo Kira Sözleşmesi Hk.",
+        "publishDate": "30.12.2026 09:25:31"
+      },
+      {
+        "idx": 1719082,
+        "kod": "EUPWR",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni Sipariş Alınması",
+        "publishDate": "30.12.2026 10:04:49"
       }
     ]
   }
