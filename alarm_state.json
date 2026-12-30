@@ -563,33 +563,85 @@
         "GENIL": 6.89,
         "KCAER": 6.89
       }
+    },
+    {
+      "time": "2026-12-30T10:30:53.875480+00:00",
+      "inflow": {
+        "THYAO": 78.06,
+        "KTLEV": 78.05,
+        "EKGYO": 56.78,
+        "YKBNK": 28.94,
+        "SASA": 22.33,
+        "KRDMD": 17.68,
+        "ODINE": 15.89,
+        "EREGL": 14.82,
+        "RTALB": 14.56,
+        "TAVHL": 12.82,
+        "ANGEN": 9.26,
+        "SARAE": 8.64,
+        "TRALT": 8.53,
+        "SKBNK": 7.75,
+        "BTCIM": 7.41,
+        "DOHOL": 5.71,
+        "LKMNH": 4.1,
+        "FZLGY": 4.04,
+        "ONCSM": 3.94,
+        "CIMSA": 3.93
+      },
+      "outflow": {
+        "ISCTR": 148.54,
+        "AKBNK": 123.72,
+        "ASELS": 60.68,
+        "GARAN": 56.61,
+        "BIMAS": 45.57,
+        "VAKBN": 44.68,
+        "TUPRS": 43.95,
+        "PGSUS": 40.39,
+        "HALKB": 23.65,
+        "KCHOL": 13.08,
+        "TURSG": 12.33,
+        "TABGD": 12.01,
+        "FROTO": 11.89,
+        "ALARK": 10.84,
+        "GUBRF": 8.24,
+        "ENKAI": 8.2,
+        "EFOR": 8.09,
+        "TGSAS": 7.48,
+        "ECILC": 7.41,
+        "KCAER": 7.24
+      }
     }
   ],
   "active": {
     "IN:THYAO": {
       "since": "2026-12-30T09:45:34.272956+00:00",
-      "amount": 48.18,
-      "threshold": 24.58
+      "amount": 78.06,
+      "threshold": 25.07
     },
-    "IN:SASA": {
-      "since": "2026-12-30T10:15:38.848710+00:00",
-      "amount": 24.97,
-      "threshold": 10.94
+    "IN:KTLEV": {
+      "since": "2026-12-30T10:30:53.875480+00:00",
+      "amount": 78.05,
+      "threshold": 20.43
     },
     "IN:KRDMD": {
       "since": "2026-12-30T10:00:58.579477+00:00",
-      "amount": 18.21,
+      "amount": 17.68,
+      "threshold": 5.0
+    },
+    "IN:EREGL": {
+      "since": "2026-12-30T10:30:53.875480+00:00",
+      "amount": 14.82,
+      "threshold": 5.96
+    },
+    "IN:TAVHL": {
+      "since": "2026-12-30T10:30:53.875480+00:00",
+      "amount": 12.82,
       "threshold": 5.0
     },
     "IN:TRALT": {
       "since": "2026-12-30T10:00:58.579477+00:00",
-      "amount": 8.79,
-      "threshold": 6.0
-    },
-    "IN:BTCIM": {
-      "since": "2026-12-30T10:15:38.848710+00:00",
-      "amount": 7.11,
-      "threshold": 5.0
+      "amount": 8.53,
+      "threshold": 6.2
     }
   },
   "last_alert": {
@@ -633,13 +685,13 @@
     "IN:TCELL": "2026-12-29T14:00:54.540231+00:00",
     "IN:GARAN": "2026-12-29T14:45:35.695096+00:00",
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
-    "IN:EREGL": "2026-12-29T14:30:47.439953+00:00",
+    "IN:EREGL": "2026-12-30T10:30:53.875480+00:00",
     "IN:ISCTR": "2026-12-29T14:00:54.540231+00:00",
     "IN:TTKOM": "2026-12-29T14:45:35.695096+00:00",
     "IN:MGROS": "2026-12-29T14:45:35.695096+00:00",
     "IN:ENKAI": "2026-12-29T14:00:54.540231+00:00",
     "IN:YEOTK": "2026-11-10T14:25:56.994593+00:00",
-    "IN:KTLEV": "2026-12-30T09:15:46.174381+00:00",
+    "IN:KTLEV": "2026-12-30T10:30:53.875480+00:00",
     "IN:SISE": "2026-12-29T14:45:35.695096+00:00",
     "IN:ALARK": "2026-12-04T13:45:33.400544+00:00",
     "IN:TUKAS": "2026-11-24T14:30:44.835152+00:00",
@@ -653,7 +705,7 @@
     "IN:EKGYO": "2026-12-30T09:30:44.285016+00:00",
     "OUT:TKFEN": "2026-11-10T14:25:56.994593+00:00",
     "OUT:TURSG": "2026-11-10T14:25:56.994593+00:00",
-    "IN:THYAO": "2026-12-30T10:00:58.579477+00:00",
+    "IN:THYAO": "2026-12-30T10:30:53.875480+00:00",
     "OUT:BIMAS": "2026-11-10T14:40:35.624003+00:00",
     "OUT:DOAS": "2026-11-11T11:15:30.704065+00:00",
     "OUT:KTLEV": "2026-11-11T08:00:57.143950+00:00",
@@ -780,9 +832,9 @@
     "IN:FROTO": 13.28,
     "IN:TTKOM": 43.62,
     "IN:ENKAI": 43.66,
-    "IN:EREGL": 58.78,
+    "IN:EREGL": 14.82,
     "IN:YEOTK": 26.35,
-    "IN:KTLEV": 53.32,
+    "IN:KTLEV": 78.05,
     "IN:EKGYO": 50.11,
     "IN:TUKAS": 6.09,
     "IN:SISE": 65.97,
@@ -792,7 +844,7 @@
     "OUT:RGYAS": 17.12,
     "OUT:TURSG": 16.69,
     "IN:YKBNK": 20.4,
-    "IN:THYAO": 45.48,
+    "IN:THYAO": 78.06,
     "OUT:BIMAS": 95.05,
     "OUT:DOAS": 7.99,
     "OUT:KTLEV": 57.2,
@@ -912,7 +964,7 @@
     "IN:ANGEN": 8.54
   },
   "kap": {
-    "son_index": 1719254,
+    "son_index": 1719262,
     "bekleyen": [
       {
         "idx": 1718789,
@@ -1039,6 +1091,13 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Danıştay 6. Dairesi E:2025/7572 (Yapı Ruhsatları ve İmar Durum Belgesi Hakkında Şirketimiz Lehine Karar) ",
         "publishDate": "30.12.2026 11:06:00"
+      },
+      {
+        "idx": 1719258,
+        "kod": "DEVA",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Yatırım teşvik belgesi kapatılması.",
+        "publishDate": "30.12.2026 13:26:44"
       }
     ]
   }
