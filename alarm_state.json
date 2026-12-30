@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-30T10:45:35.228321+00:00",
-      "inflow": {
-        "THYAO": 82.96,
-        "KTLEV": 72.63,
-        "EKGYO": 57.37,
-        "YKBNK": 24.84,
-        "SASA": 21.0,
-        "EREGL": 18.16,
-        "ODINE": 15.44,
-        "KRDMD": 15.1,
-        "RTALB": 14.59,
-        "TAVHL": 13.63,
-        "TRALT": 10.56,
-        "ANGEN": 9.27,
-        "SKBNK": 8.8,
-        "SISE": 8.18,
-        "BTCIM": 7.92,
-        "SARAE": 7.29,
-        "DOHOL": 7.14,
-        "CIMSA": 4.59,
-        "HEDEF": 4.33,
-        "LKMNH": 4.2
-      },
-      "outflow": {
-        "AKBNK": 141.16,
-        "ISCTR": 88.42,
-        "GARAN": 63.11,
-        "ASELS": 55.51,
-        "BIMAS": 48.93,
-        "VAKBN": 46.1,
-        "TUPRS": 41.29,
-        "PGSUS": 37.65,
-        "HALKB": 25.35,
-        "KCHOL": 17.61,
-        "TABGD": 12.91,
-        "TURSG": 12.24,
-        "ALARK": 11.94,
-        "FROTO": 11.94,
-        "ASTOR": 10.46,
-        "GUBRF": 9.4,
-        "TRMET": 8.46,
-        "ENKAI": 8.29,
-        "TGSAS": 7.6,
-        "KCAER": 7.32
-      }
-    },
-    {
       "time": "2026-12-30T11:00:58.243299+00:00",
       "inflow": {
         "THYAO": 85.35,
@@ -563,13 +516,70 @@
         "EFOR": 12.51,
         "TCELL": 11.14
       }
+    },
+    {
+      "time": "2026-12-30T13:45:40.421988+00:00",
+      "inflow": {
+        "THYAO": 150.46,
+        "EKGYO": 64.22,
+        "YKBNK": 60.3,
+        "ISCTR": 48.93,
+        "KTLEV": 42.04,
+        "SASA": 31.62,
+        "SISE": 28.09,
+        "KRDMD": 26.57,
+        "RTALB": 14.97,
+        "DOHOL": 13.78,
+        "ODINE": 11.2,
+        "CIMSA": 9.53,
+        "ANGEN": 9.46,
+        "TAVHL": 7.98,
+        "BTCIM": 7.6,
+        "ULKER": 6.85,
+        "SARAE": 6.19,
+        "KLRHO": 6.08,
+        "DZGYO": 5.8,
+        "FZLGY": 4.88
+      },
+      "outflow": {
+        "TUPRS": 83.53,
+        "BIMAS": 82.45,
+        "VAKBN": 48.2,
+        "GARAN": 45.7,
+        "ENKAI": 37.81,
+        "MGROS": 36.37,
+        "ASTOR": 35.63,
+        "HALKB": 31.47,
+        "AKSEN": 24.22,
+        "PGSUS": 23.42,
+        "ASELS": 18.49,
+        "ALARK": 18.44,
+        "TRMET": 17.95,
+        "TABGD": 16.2,
+        "BRSAN": 14.12,
+        "KCHOL": 13.57,
+        "EFOR": 12.45,
+        "GUBRF": 12.24,
+        "TCELL": 11.32,
+        "TCKRC": 8.36
+      }
     }
   ],
   "active": {
-    "IN:KTLEV": {
-      "since": "2026-12-30T13:15:36.815821+00:00",
-      "amount": 52.74,
-      "threshold": 31.17
+    "IN:YKBNK": {
+      "since": "2026-12-30T13:45:40.421988+00:00",
+      "amount": 60.3,
+      "threshold": 23.66
+    },
+    "IN:KRDMD": {
+      "since": "2026-12-30T13:45:40.421988+00:00",
+      "amount": 26.57,
+      "threshold": 5.0
+    },
+    "IN:DZGYO": {
+      "since": "2026-12-30T13:45:40.421988+00:00",
+      "amount": 5.8,
+      "threshold": 5.0
     }
   },
   "last_alert": {
@@ -627,7 +637,7 @@
     "OUT:RGYAS": "2026-11-10T14:25:56.994593+00:00",
     "OUT:NETAS": "2026-11-11T11:01:04.221202+00:00",
     "OUT:ASELS": "2026-11-12T07:10:33.826899+00:00",
-    "IN:YKBNK": "2026-12-30T10:45:35.228321+00:00",
+    "IN:YKBNK": "2026-12-30T13:45:40.421988+00:00",
     "IN:PGSUS": "2026-12-23T11:45:52.149791+00:00",
     "IN:AKBNK": "2026-12-29T11:30:44.501340+00:00",
     "IN:EKGYO": "2026-12-30T13:01:19.213364+00:00",
@@ -748,7 +758,8 @@
     "IN:TSKB": "2026-12-23T13:45:38.015993+00:00",
     "IN:TABGD": "2026-12-23T13:01:00.412099+00:00",
     "IN:KCAER": "2026-12-28T13:45:38.198641+00:00",
-    "IN:ANGEN": "2026-12-30T08:30:44.392015+00:00"
+    "IN:ANGEN": "2026-12-30T08:30:44.392015+00:00",
+    "IN:DZGYO": "2026-12-30T13:45:40.421988+00:00"
   },
   "last_alert_amount": {
     "IN:TCELL": 37.23,
@@ -771,7 +782,7 @@
     "OUT:TKFEN": 28.17,
     "OUT:RGYAS": 17.12,
     "OUT:TURSG": 16.69,
-    "IN:YKBNK": 24.84,
+    "IN:YKBNK": 60.3,
     "IN:THYAO": 107.93,
     "OUT:BIMAS": 95.05,
     "OUT:DOAS": 7.99,
@@ -889,10 +900,11 @@
     "IN:TSKB": 20.96,
     "IN:TABGD": 5.02,
     "IN:KCAER": 7.53,
-    "IN:ANGEN": 8.54
+    "IN:ANGEN": 8.54,
+    "IN:DZGYO": 5.8
   },
   "kap": {
-    "son_index": 1719433,
+    "son_index": 1719466,
     "bekleyen": [
       {
         "idx": 1718789,
@@ -1068,6 +1080,13 @@
         "subject": "Birleşme İşlemlerine İlişkin Bildirim",
         "summary": "Şirketimizin İnter Tekstil Ambalaj Sanayi ve Ticaret A.Ş. ile Kolaylaştırılmış Usulde Birleşmesine İlişkin Ticaret Sicil Onayı",
         "publishDate": "30.12.2026 16:11:13"
+      },
+      {
+        "idx": 1719449,
+        "kod": "MASFN",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Güneş Enerjisi Santrallerinin (GES) Satışına İlişkin Anlaşma Sağlanması Hk.",
+        "publishDate": "30.12.2026 16:38:42"
       }
     ]
   }
