@@ -328,42 +328,69 @@
         "EFOR": 4.72,
         "SISE": 4.26
       }
+    },
+    {
+      "time": "2026-12-30T08:45:35.156242+00:00",
+      "inflow": {
+        "YKBNK": 70.4,
+        "KTLEV": 40.8,
+        "EKGYO": 32.46,
+        "ASTOR": 16.64,
+        "TRALT": 13.41,
+        "RTALB": 13.3,
+        "SASA": 12.99,
+        "KRDMD": 11.94,
+        "EREGL": 9.99,
+        "ANGEN": 8.7,
+        "SKBNK": 8.69,
+        "TAVHL": 7.39,
+        "SARAE": 7.08,
+        "DOHOL": 6.21,
+        "PETKM": 6.08,
+        "SAHOL": 6.0,
+        "BTCIM": 5.84,
+        "BRSAN": 5.12,
+        "TKFEN": 4.65,
+        "ODINE": 4.53
+      },
+      "outflow": {
+        "ISCTR": 124.12,
+        "ASELS": 63.78,
+        "TUPRS": 53.2,
+        "BIMAS": 38.47,
+        "AKBNK": 34.81,
+        "PGSUS": 27.91,
+        "GARAN": 20.1,
+        "TURSG": 16.72,
+        "VAKBN": 14.8,
+        "ENKAI": 10.78,
+        "TABGD": 10.4,
+        "TGSAS": 6.74,
+        "GUBRF": 6.59,
+        "EFOR": 6.48,
+        "TCELL": 6.18,
+        "KCAER": 5.28,
+        "EUPWR": 5.21,
+        "TRMET": 5.21,
+        "ECILC": 5.03,
+        "FROTO": 4.99
+      }
     }
   ],
   "active": {
-    "IN:YKBNK": {
-      "since": "2026-12-30T07:45:35.557462+00:00",
-      "amount": 83.84,
-      "threshold": 11.45
+    "IN:KTLEV": {
+      "since": "2026-12-30T08:45:35.156242+00:00",
+      "amount": 40.8,
+      "threshold": 13.38
     },
-    "IN:ASTOR": {
-      "since": "2026-12-30T08:30:44.392015+00:00",
-      "amount": 10.12,
-      "threshold": 6.09
-    },
-    "IN:ANGEN": {
-      "since": "2026-12-30T08:30:44.392015+00:00",
-      "amount": 8.54,
+    "IN:EREGL": {
+      "since": "2026-12-30T08:45:35.156242+00:00",
+      "amount": 9.99,
       "threshold": 5.0
     },
-    "IN:SAHOL": {
-      "since": "2026-12-30T08:15:40.010791+00:00",
-      "amount": 8.24,
-      "threshold": 5.0
-    },
-    "IN:KRDMD": {
-      "since": "2026-12-30T08:30:44.392015+00:00",
-      "amount": 7.92,
-      "threshold": 5.0
-    },
-    "IN:KCHOL": {
-      "since": "2026-12-30T08:30:44.392015+00:00",
-      "amount": 6.96,
-      "threshold": 5.73
-    },
-    "IN:BTCIM": {
-      "since": "2026-12-30T08:30:44.392015+00:00",
-      "amount": 5.59,
+    "IN:BRSAN": {
+      "since": "2026-12-30T08:45:35.156242+00:00",
+      "amount": 5.12,
       "threshold": 5.0
     }
   },
@@ -687,7 +714,7 @@
     "IN:ANGEN": 8.54
   },
   "kap": {
-    "son_index": 1719175,
+    "son_index": 1719183,
     "bekleyen": [
       {
         "idx": 1718789,
