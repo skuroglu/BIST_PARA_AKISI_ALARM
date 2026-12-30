@@ -1,100 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-30T09:15:46.174381+00:00",
-      "inflow": {
-        "KTLEV": 53.32,
-        "EKGYO": 47.47,
-        "YKBNK": 28.24,
-        "KRDMD": 18.33,
-        "TRALT": 17.93,
-        "ASTOR": 15.66,
-        "ODINE": 13.8,
-        "RTALB": 13.71,
-        "THYAO": 12.04,
-        "TAVHL": 10.98,
-        "SKBNK": 10.77,
-        "SASA": 10.02,
-        "ANGEN": 8.87,
-        "PETKM": 6.0,
-        "BTCIM": 5.78,
-        "LKMNH": 5.15,
-        "DOHOL": 4.92,
-        "ONCSM": 4.48,
-        "TKFEN": 4.39,
-        "SARAE": 3.86
-      },
-      "outflow": {
-        "ISCTR": 163.16,
-        "ASELS": 92.04,
-        "AKBNK": 83.24,
-        "TUPRS": 71.22,
-        "BIMAS": 38.78,
-        "GARAN": 34.94,
-        "PGSUS": 33.13,
-        "VAKBN": 22.73,
-        "TURSG": 15.0,
-        "ENKAI": 11.28,
-        "TABGD": 9.4,
-        "FROTO": 7.67,
-        "TGSAS": 7.33,
-        "GUBRF": 7.27,
-        "EFOR": 7.26,
-        "KCHOL": 7.22,
-        "TCELL": 7.17,
-        "KCAER": 6.31,
-        "TRMET": 6.05,
-        "ECILC": 6.0
-      }
-    },
-    {
-      "time": "2026-12-30T09:30:44.285016+00:00",
-      "inflow": {
-        "KTLEV": 64.2,
-        "EKGYO": 50.11,
-        "YKBNK": 24.94,
-        "THYAO": 22.22,
-        "TRALT": 20.79,
-        "KRDMD": 18.91,
-        "ODINE": 14.85,
-        "RTALB": 13.87,
-        "SKBNK": 13.12,
-        "ASTOR": 11.69,
-        "TAVHL": 10.76,
-        "ANGEN": 8.88,
-        "SASA": 8.68,
-        "BTCIM": 5.94,
-        "PETKM": 5.85,
-        "DOHOL": 5.71,
-        "LKMNH": 4.65,
-        "ONCSM": 4.39,
-        "SARAE": 4.19,
-        "EGEPO": 3.86
-      },
-      "outflow": {
-        "ISCTR": 175.68,
-        "AKBNK": 100.97,
-        "ASELS": 100.74,
-        "TUPRS": 65.56,
-        "BIMAS": 50.68,
-        "GARAN": 41.53,
-        "PGSUS": 37.29,
-        "VAKBN": 26.08,
-        "TURSG": 15.62,
-        "HALKB": 13.43,
-        "ENKAI": 11.06,
-        "FROTO": 10.17,
-        "TABGD": 9.81,
-        "ECILC": 9.31,
-        "KCHOL": 8.38,
-        "ALARK": 8.1,
-        "GUBRF": 7.69,
-        "KCAER": 7.64,
-        "TRMET": 7.43,
-        "EFOR": 7.0
-      }
-    },
-    {
       "time": "2026-12-30T09:45:34.272956+00:00",
       "inflow": {
         "KTLEV": 67.5,
@@ -610,23 +516,75 @@
         "EFOR": 10.55,
         "TURSG": 9.63
       }
+    },
+    {
+      "time": "2026-12-30T12:30:49.111850+00:00",
+      "inflow": {
+        "THYAO": 117.91,
+        "KTLEV": 88.12,
+        "EKGYO": 59.27,
+        "YKBNK": 57.77,
+        "SASA": 32.51,
+        "SISE": 23.3,
+        "TRALT": 16.82,
+        "KRDMD": 15.1,
+        "RTALB": 14.96,
+        "DOHOL": 13.45,
+        "ODINE": 12.61,
+        "ANGEN": 9.38,
+        "SARAE": 8.71,
+        "CIMSA": 7.84,
+        "BTCIM": 7.08,
+        "FZLGY": 6.14,
+        "TAVHL": 6.05,
+        "EREGL": 5.4,
+        "LKMNH": 4.75,
+        "INFO": 4.59
+      },
+      "outflow": {
+        "BIMAS": 72.08,
+        "TUPRS": 66.74,
+        "GARAN": 63.35,
+        "AKBNK": 58.94,
+        "ASELS": 53.27,
+        "ASTOR": 40.76,
+        "VAKBN": 40.58,
+        "ENKAI": 38.77,
+        "PGSUS": 33.96,
+        "HALKB": 24.86,
+        "KCHOL": 23.47,
+        "MGROS": 22.76,
+        "ALARK": 19.93,
+        "AKSEN": 17.47,
+        "TRMET": 13.12,
+        "TABGD": 12.81,
+        "GUBRF": 11.93,
+        "ISCTR": 11.44,
+        "BRSAN": 11.29,
+        "EFOR": 10.77
+      }
     }
   ],
   "active": {
-    "IN:KRDMD": {
-      "since": "2026-12-30T12:15:37.066191+00:00",
-      "amount": 16.36,
+    "IN:THYAO": {
+      "since": "2026-12-30T12:30:49.111850+00:00",
+      "amount": 117.91,
+      "threshold": 30.8
+    },
+    "IN:SASA": {
+      "since": "2026-12-30T12:30:49.111850+00:00",
+      "amount": 32.51,
+      "threshold": 11.31
+    },
+    "IN:CIMSA": {
+      "since": "2026-12-30T12:30:49.111850+00:00",
+      "amount": 7.84,
       "threshold": 5.0
     },
-    "IN:DOHOL": {
-      "since": "2026-12-30T11:30:49.921637+00:00",
-      "amount": 12.36,
+    "IN:BTCIM": {
+      "since": "2026-12-30T12:30:49.111850+00:00",
+      "amount": 7.08,
       "threshold": 5.0
-    },
-    "IN:EREGL": {
-      "since": "2026-12-30T12:15:37.066191+00:00",
-      "amount": 9.1,
-      "threshold": 7.87
     }
   },
   "last_alert": {
@@ -694,7 +652,7 @@
     "OUT:BIMAS": "2026-11-10T14:40:35.624003+00:00",
     "OUT:DOAS": "2026-11-11T11:15:30.704065+00:00",
     "OUT:KTLEV": "2026-11-11T08:00:57.143950+00:00",
-    "IN:BTCIM": "2026-12-30T11:30:49.921637+00:00",
+    "IN:BTCIM": "2026-12-30T12:30:49.111850+00:00",
     "OUT:KCHOL": "2026-11-11T09:00:58.743684+00:00",
     "OUT:ISCTR": "2026-11-11T07:15:31.192914+00:00",
     "IN:ASTOR": "2026-12-30T08:30:44.392015+00:00",
@@ -706,7 +664,7 @@
     "IN:TUPRS": "2026-12-29T14:30:47.439953+00:00",
     "IN:KRDMD": "2026-12-30T10:00:58.579477+00:00",
     "OUT:INDES": "2026-11-11T11:40:33.583812+00:00",
-    "IN:SASA": "2026-12-30T10:15:38.848710+00:00",
+    "IN:SASA": "2026-12-30T12:30:49.111850+00:00",
     "IN:TRALT": "2026-12-30T10:45:35.228321+00:00",
     "IN:TKFEN": "2026-12-24T14:15:37.940158+00:00",
     "OUT:AKBNK": "2026-11-11T08:00:57.143950+00:00",
@@ -726,7 +684,7 @@
     "OUT:ARDYZ": "2026-11-11T14:40:54.732071+00:00",
     "IN:AKSA": "2026-12-28T14:30:51.757250+00:00",
     "IN:ODAS": "2026-11-17T13:45:31.952425+00:00",
-    "IN:CIMSA": "2026-12-16T14:30:49.869058+00:00",
+    "IN:CIMSA": "2026-12-30T12:30:49.111850+00:00",
     "OUT:GUBRF": "2026-11-11T14:45:31.355882+00:00",
     "OUT:OZATD": "2026-11-12T07:05:25.928406+00:00",
     "IN:SELEC": "2026-12-10T14:15:39.919471+00:00",
@@ -833,7 +791,7 @@
     "OUT:BIMAS": 95.05,
     "OUT:DOAS": 7.99,
     "OUT:KTLEV": 57.2,
-    "IN:BTCIM": 7.29,
+    "IN:BTCIM": 7.08,
     "OUT:KCHOL": 231.43,
     "OUT:ISCTR": 24.39,
     "IN:ASTOR": 10.12,
@@ -845,7 +803,7 @@
     "IN:TUPRS": 113.47,
     "IN:KRDMD": 20.64,
     "OUT:INDES": 8.88,
-    "IN:SASA": 24.97,
+    "IN:SASA": 32.51,
     "IN:TRALT": 10.56,
     "IN:TKFEN": 19.13,
     "OUT:AKBNK": 25.47,
@@ -866,7 +824,7 @@
     "OUT:ARDYZ": 22.57,
     "IN:AKSA": 14.48,
     "IN:ODAS": 6.31,
-    "IN:CIMSA": 5.44,
+    "IN:CIMSA": 7.84,
     "OUT:GUBRF": 25.85,
     "OUT:OZATD": 22.8,
     "IN:SELEC": 14.25,
@@ -949,7 +907,7 @@
     "IN:ANGEN": 8.54
   },
   "kap": {
-    "son_index": 1719325,
+    "son_index": 1719337,
     "bekleyen": [
       {
         "idx": 1718789,
@@ -1097,6 +1055,20 @@
         "subject": "İhale Süreci / Sonucu",
         "summary": "İhale Sonucu Hakkında",
         "publishDate": "30.12.2026 14:16:50"
+      },
+      {
+        "idx": 1719336,
+        "kod": "ENERY",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Bağlı Ortaklık Lisans Genişlemesi Hk.",
+        "publishDate": "30.12.2026 15:30:22"
+      },
+      {
+        "idx": 1719337,
+        "kod": "AHGAZ",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Dolaylı Bağlı Ortaklık Lisans Genişlemesi Hk.",
+        "publishDate": "30.12.2026 15:30:39"
       }
     ]
   }
