@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-31T10:45:35.659000+00:00",
-      "inflow": {
-        "TRALT": 98.14,
-        "TUPRS": 40.5,
-        "ISCTR": 40.21,
-        "MGROS": 27.93,
-        "TAVHL": 21.67,
-        "AKSEN": 14.49,
-        "SASA": 14.14,
-        "ULKER": 10.65,
-        "EFOR": 8.55,
-        "FENER": 8.54,
-        "TTKOM": 8.14,
-        "ENERY": 7.8,
-        "HEDEF": 6.91,
-        "ALARK": 6.42,
-        "TABGD": 6.32,
-        "ONCSM": 6.18,
-        "PGSUS": 5.25,
-        "DMRGD": 4.71,
-        "AKSA": 4.23,
-        "PETKM": 3.86
-      },
-      "outflow": {
-        "AKBNK": 150.47,
-        "GARAN": 147.99,
-        "ASELS": 119.03,
-        "YKBNK": 75.4,
-        "ASTOR": 57.4,
-        "KTLEV": 56.71,
-        "BRSAN": 44.74,
-        "ENKAI": 28.11,
-        "KRDMD": 20.17,
-        "GUBRF": 19.88,
-        "SISE": 18.74,
-        "GENIL": 16.11,
-        "TCELL": 16.05,
-        "EREGL": 14.26,
-        "SELEC": 13.42,
-        "BIMAS": 12.99,
-        "VAKBN": 9.25,
-        "TURSG": 8.61,
-        "ECILC": 8.54,
-        "EKGYO": 7.72
-      }
-    },
-    {
       "time": "2026-12-31T11:00:58.996409+00:00",
       "inflow": {
         "TRALT": 105.29,
@@ -516,22 +469,89 @@
         "TCKRC": 8.36,
         "CCOLA": 7.12
       }
+    },
+    {
+      "time": "2026-12-31T14:00:55.710095+00:00",
+      "inflow": {
+        "ISCTR": 273.57,
+        "TRALT": 111.18,
+        "THYAO": 56.38,
+        "AKBNK": 42.51,
+        "EFOR": 40.83,
+        "MGROS": 32.19,
+        "HALKB": 30.83,
+        "SASA": 28.04,
+        "TUPRS": 22.81,
+        "TAVHL": 18.21,
+        "ALARK": 18.02,
+        "FROTO": 16.17,
+        "AKSEN": 16.06,
+        "PGSUS": 15.39,
+        "ULKER": 13.13,
+        "BIMAS": 12.7,
+        "ASELS": 12.44,
+        "FENER": 8.79,
+        "TOASO": 8.7,
+        "AKSA": 8.09
+      },
+      "outflow": {
+        "GARAN": 200.25,
+        "ASTOR": 177.77,
+        "YKBNK": 84.03,
+        "KTLEV": 80.95,
+        "KRDMD": 54.38,
+        "BRSAN": 50.25,
+        "CIMSA": 22.82,
+        "GENIL": 22.29,
+        "SELEC": 22.27,
+        "GUBRF": 20.57,
+        "EKGYO": 18.87,
+        "TCELL": 14.2,
+        "ENKAI": 12.76,
+        "TURSG": 12.72,
+        "AEFES": 10.53,
+        "TKFEN": 10.18,
+        "SISE": 10.13,
+        "TRMET": 9.19,
+        "VAKBN": 8.86,
+        "TCKRC": 8.34
+      }
     }
   ],
   "active": {
-    "IN:ISCTR": {
-      "since": "2026-12-31T12:45:40.799596+00:00",
-      "amount": 239.84,
-      "threshold": 54.76
+    "IN:AKBNK": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 42.51,
+      "threshold": 37.49
+    },
+    "IN:EFOR": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 40.83,
+      "threshold": 5.0
+    },
+    "IN:HALKB": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 30.83,
+      "threshold": 9.17
+    },
+    "IN:ALARK": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 18.02,
+      "threshold": 5.0
     },
     "IN:PGSUS": {
       "since": "2026-12-31T13:45:31.281383+00:00",
-      "amount": 17.02,
-      "threshold": 6.43
+      "amount": 15.39,
+      "threshold": 6.54
     },
-    "IN:ULKER": {
-      "since": "2026-12-31T13:15:55.462867+00:00",
-      "amount": 12.59,
+    "IN:TOASO": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 8.7,
+      "threshold": 5.0
+    },
+    "IN:AKSA": {
+      "since": "2026-12-31T14:00:55.710095+00:00",
+      "amount": 8.09,
       "threshold": 5.0
     }
   },
@@ -592,7 +612,7 @@
     "OUT:ASELS": "2026-11-12T07:10:33.826899+00:00",
     "IN:YKBNK": "2026-12-31T08:00:57.027118+00:00",
     "IN:PGSUS": "2026-12-31T13:45:31.281383+00:00",
-    "IN:AKBNK": "2026-12-29T11:30:44.501340+00:00",
+    "IN:AKBNK": "2026-12-31T14:00:55.710095+00:00",
     "IN:EKGYO": "2026-12-30T14:15:35.173320+00:00",
     "OUT:TKFEN": "2026-11-10T14:25:56.994593+00:00",
     "OUT:TURSG": "2026-11-10T14:25:56.994593+00:00",
@@ -637,7 +657,7 @@
     "OUT:OZATD": "2026-11-12T07:05:25.928406+00:00",
     "IN:SELEC": "2026-12-10T14:15:39.919471+00:00",
     "IN:VAKBN": "2026-12-29T14:45:35.695096+00:00",
-    "IN:HALKB": "2026-12-31T09:15:35.432107+00:00",
+    "IN:HALKB": "2026-12-31T14:00:55.710095+00:00",
     "IN:PETKM": "2026-12-30T09:30:44.285016+00:00",
     "IN:BRSAN": "2026-12-29T12:15:39.313331+00:00",
     "IN:TURSG": "2026-12-30T14:45:38.549199+00:00",
@@ -693,7 +713,7 @@
     "IN:SOKM": "2026-12-25T14:45:35.514739+00:00",
     "IN:KRDMA": "2026-11-19T14:15:47.542958+00:00",
     "IN:DMRGD": "2026-12-31T11:30:47.840982+00:00",
-    "IN:EFOR": "2026-12-31T11:30:47.840982+00:00",
+    "IN:EFOR": "2026-12-31T14:00:55.710095+00:00",
     "IN:MCARD": "2026-11-23T14:45:37.334185+00:00",
     "IN:HRKET": "2026-12-18T13:45:33.957115+00:00",
     "IN:CRFSA": "2026-11-23T12:00:58.789654+00:00",
@@ -720,7 +740,7 @@
     "IN:TCELL": 37.23,
     "IN:PGSUS": 17.02,
     "IN:GARAN": 121.3,
-    "IN:AKBNK": 29.69,
+    "IN:AKBNK": 42.51,
     "IN:MGROS": 37.3,
     "IN:ISCTR": 222.73,
     "IN:FROTO": 16.41,
@@ -781,7 +801,7 @@
     "IN:SELEC": 14.25,
     "OUT:ASELS": 51.02,
     "IN:VAKBN": 24.47,
-    "IN:HALKB": 7.9,
+    "IN:HALKB": 30.83,
     "IN:PETKM": 5.85,
     "IN:BRSAN": 26.83,
     "IN:TURSG": 13.86,
@@ -837,7 +857,7 @@
     "IN:SOKM": 7.52,
     "IN:KRDMA": 5.16,
     "IN:DMRGD": 5.36,
-    "IN:EFOR": 9.37,
+    "IN:EFOR": 40.83,
     "IN:MCARD": 12.26,
     "IN:HRKET": 7.12,
     "IN:CRFSA": 5.13,
@@ -861,7 +881,7 @@
     "IN:FENER": 9.03
   },
   "kap": {
-    "son_index": 1720186,
+    "son_index": 1720212,
     "bekleyen": [
       {
         "idx": 1719552,
@@ -1023,6 +1043,20 @@
         "subject": "Birleşme İşlemlerine İlişkin Bildirim",
         "summary": "Şirketimizin, %100 Hissedarı Olduğu Bağlı Ortaklığı ile Kolaylaştırılmış Usulde Birleşmesine İlişkin Ticaret Sicil Onayı",
         "publishDate": "31.12.2026 15:22:01"
+      },
+      {
+        "idx": 1720188,
+        "kod": "LXGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "İstanbul İli, Zeytinburnu İlçesi Sümer Mahallesi 1782 Ada 47 Parselde bulunan arsanın Yapı Ruhsatlarının Alınması Hk.",
+        "publishDate": "31.12.2026 16:48:53"
+      },
+      {
+        "idx": 1720194,
+        "kod": "A1CAP",
+        "subject": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)",
+        "summary": "EKDMR Halka Arz Fiyat Tespit Raporuna İlişkin 1. Değerlendirme Raporu",
+        "publishDate": "31.12.2026 16:52:45"
       }
     ]
   }
