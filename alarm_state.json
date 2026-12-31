@@ -46,6 +46,53 @@
         "GENIL": 0.58,
         "ECILC": 0.57
       }
+    },
+    {
+      "time": "2026-12-31T07:15:38.147549+00:00",
+      "inflow": {
+        "TUPRS": 37.15,
+        "ISCTR": 10.05,
+        "KTLEV": 8.97,
+        "AKSEN": 6.9,
+        "ASELS": 5.88,
+        "VAKBN": 5.67,
+        "TTKOM": 4.66,
+        "SASA": 3.44,
+        "ONCSM": 2.6,
+        "YKBNK": 2.56,
+        "HEDEF": 2.54,
+        "TKFEN": 2.1,
+        "KLRHO": 1.87,
+        "CVKMD": 1.8,
+        "ENERY": 1.66,
+        "TUKAS": 1.58,
+        "AEFES": 1.36,
+        "SMRTG": 1.22,
+        "GUBRF": 1.02,
+        "GLRMK": 0.99
+      },
+      "outflow": {
+        "AKBNK": 39.37,
+        "BIMAS": 10.77,
+        "PGSUS": 10.38,
+        "THYAO": 8.04,
+        "KRDMD": 7.37,
+        "TRALT": 6.42,
+        "ANGEN": 5.82,
+        "SISE": 5.44,
+        "TCELL": 4.04,
+        "ENKAI": 3.67,
+        "ISVEA": 3.55,
+        "GENIL": 3.44,
+        "PETKM": 3.3,
+        "ASTOR": 3.25,
+        "OTKAR": 3.1,
+        "MGROS": 3.02,
+        "EKGYO": 2.87,
+        "SELEC": 2.35,
+        "FZLGY": 2.31,
+        "UFUK": 2.27
+      }
     }
   ],
   "active": {},
@@ -373,203 +420,140 @@
     "IN:KLRHO": 5.72
   },
   "kap": {
-    "son_index": 1719563,
+    "son_index": 1719867,
     "bekleyen": [
-      {
-        "idx": 1718789,
-        "kod": "ATEKS",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "Olağan Genel Kurul Onayına Sunulacak Kar Dağıtım Tablosu",
-        "publishDate": "29.12.2026 17:01:37"
-      },
-      {
-        "idx": 1718878,
-        "kod": "A1CAP",
-        "subject": "Fiyat Tespit Raporuna İlişkin Analist Raporu (Halka Arza Aracılık Eden Kuruluş Tarafından Hazırlanan)",
-        "summary": "ARFYE Halka Arz Fiyat Tespit Raporuna İlişkin 2. Değerlendirme Raporu",
-        "publishDate": "29.12.2026 18:10:26"
-      },
-      {
-        "idx": 1718888,
-        "kod": "BESTE",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bağlı Ortaklık Sermaye Artırımı ",
-        "publishDate": "29.12.2026 18:12:44"
-      },
-      {
-        "idx": 1718936,
-        "kod": "PEKGY",
-        "subject": "Esas Sözleşme Tadili",
-        "summary": "Ünvan Değişikliğine İlişkin Esas Sözleşme Tadili Başvurusunun Geri Çekilmesi",
-        "publishDate": "29.12.2026 18:32:16"
-      },
-      {
-        "idx": 1718940,
-        "kod": "TSPOR",
-        "subject": "Sözleşme Feshi",
-        "summary": "Metehan Mimaroğlu İle Olan Sözleşmenin Feshi Hakkında.",
-        "publishDate": "29.12.2026 18:37:20"
-      },
-      {
-        "idx": 1718943,
-        "kod": "VAKKO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "GES Projesi Kapsamında Sözleşme İmzalanması",
-        "publishDate": "29.12.2026 18:40:46"
-      },
-      {
-        "idx": 1718945,
-        "kod": "KRONT",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bağlı ortaklık sermaye artırımı hk.",
-        "publishDate": "29.12.2026 18:51:42"
-      },
-      {
-        "idx": 1718948,
-        "kod": "IMASM",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Yeni Siparişin Alınması Hk.",
-        "publishDate": "29.12.2026 18:54:51"
-      },
-      {
-        "idx": 1718957,
-        "kod": "TEHOL",
-        "subject": "Kar Payı Dağıtım İşlemlerine İlişkin Bildirim",
-        "summary": "Bedelsiz sermaye artırımının yapılmaması hk.",
-        "publishDate": "29.12.2026 19:28:42"
-      },
-      {
-        "idx": 1718983,
-        "kod": "ALTNY",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Sözleşme İmzalanması",
-        "publishDate": "29.12.2026 21:00:05"
-      },
-      {
-        "idx": 1719003,
-        "kod": "QYHOL",
-        "subject": "Birleşmeye İlişkin Bildirim",
-        "summary": "Allbatross Ticaret ve Yatırım Anonim Şirketi' nin Şirketimiz tarafından devir alınması suretiyle, kolaylaştırılmış usulde birleşmesinin tescil edilmesi",
-        "publishDate": "29.12.2026 23:19:40"
-      },
-      {
-        "idx": 1719010,
-        "kod": "EKGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "İstanbul Muğla Bodrum Turgutreis İhalesi 2. Oturum Sonucu",
-        "publishDate": "30.12.2026 08:34:53"
-      },
-      {
-        "idx": 1719011,
-        "kod": "EKGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "İstanbul Esenler Atışalanı Kuzey 1. Etap İhalesi 2. Oturum Sonucu",
-        "publishDate": "30.12.2026 08:35:29"
-      },
-      {
-        "idx": 1719019,
-        "kod": "ASELS",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Sözleşme İmzalanması",
-        "publishDate": "30.12.2026 09:01:27"
-      },
-      {
-        "idx": 1719037,
-        "kod": "PATEK",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Kritik Bilişim Altyapılarına Yönelik 2027 Yılı Bakım ve Destek Hizmetleri Sözleşmesi Hakkında",
-        "publishDate": "30.12.2026 09:22:12"
-      },
-      {
-        "idx": 1719041,
-        "kod": "RYGYO",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Depo Kira Sözleşmesi Hk.",
-        "publishDate": "30.12.2026 09:25:31"
-      },
-      {
-        "idx": 1719082,
-        "kod": "EUPWR",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Yeni Sipariş Alınması",
-        "publishDate": "30.12.2026 10:04:49"
-      },
-      {
-        "idx": 1719151,
-        "kod": "KZBGY",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Danıştay 6. Dairesi E:2025/7572 (Yapı Ruhsatları ve İmar Durum Belgesi Hakkında Şirketimiz Lehine Karar) ",
-        "publishDate": "30.12.2026 11:06:00"
-      },
-      {
-        "idx": 1719258,
-        "kod": "DEVA",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Yatırım teşvik belgesi kapatılması.",
-        "publishDate": "30.12.2026 13:26:44"
-      },
-      {
-        "idx": 1719271,
-        "kod": "MEDTR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "Sakarya İl Sağlık Müdürlüğü İhalesine Katılım Hk.",
-        "publishDate": "30.12.2026 13:44:13"
-      },
-      {
-        "idx": 1719296,
-        "kod": "EUPWR",
-        "subject": "İhale Süreci / Sonucu",
-        "summary": "İhale Sonucu Hakkında",
-        "publishDate": "30.12.2026 14:16:50"
-      },
-      {
-        "idx": 1719336,
-        "kod": "ENERY",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Bağlı Ortaklık Lisans Genişlemesi Hk.",
-        "publishDate": "30.12.2026 15:30:22"
-      },
-      {
-        "idx": 1719337,
-        "kod": "AHGAZ",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Dolaylı Bağlı Ortaklık Lisans Genişlemesi Hk.",
-        "publishDate": "30.12.2026 15:30:39"
-      },
-      {
-        "idx": 1719352,
-        "kod": "INTET",
-        "subject": "Özel Durum Açıklaması",
-        "summary": "Sürdürülebilirlik Danışmanlığı Hizmet Sözleşmesi Hk.\n",
-        "publishDate": "30.12.2026 15:43:07"
-      },
-      {
-        "idx": 1719387,
-        "kod": "ISSEN",
-        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
-        "summary": "Şirketimizin İnter Tekstil Ambalaj Sanayi ve Ticaret A.Ş. ile Kolaylaştırılmış Usulde Birleşmesine İlişkin Ticaret Sicil Onayı",
-        "publishDate": "30.12.2026 16:11:13"
-      },
-      {
-        "idx": 1719449,
-        "kod": "MASFN",
-        "subject": "Yeni İş İlişkisi",
-        "summary": "Güneş Enerjisi Santrallerinin (GES) Satışına İlişkin Anlaşma Sağlanması Hk.",
-        "publishDate": "30.12.2026 16:38:42"
-      },
-      {
-        "idx": 1719468,
-        "kod": "TRGYO",
-        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
-        "summary": "Şirketimizin %100 hissedarı olduğu Bağlı Ortaklıkları ile kolaylaştırılmış usulde birleşmesine ilişkin SPK onayı ",
-        "publishDate": "30.12.2026 16:47:30"
-      },
       {
         "idx": 1719552,
         "kod": "GLRMK",
         "subject": "İhale Süreci / Sonucu",
         "summary": "Lodz Demiryolu İhalesi",
         "publishDate": "30.12.2026 17:33:09"
+      },
+      {
+        "idx": 1719657,
+        "kod": "ZEDUR",
+        "subject": "Finansal Duran Varlık Satışı",
+        "summary": "Bağlı Ortaklık, Diyar Batarya Sis. ve Yen. Enerji Yatırımları A.Ş. Paylarının Devri Hk.",
+        "publishDate": "30.12.2026 18:22:43"
+      },
+      {
+        "idx": 1719673,
+        "kod": "ANGEN",
+        "subject": "İhale Süreci / Sonucu",
+        "summary": "Kamu Kurumu İhale Sonucu Hk.",
+        "publishDate": "30.12.2026 18:27:25"
+      },
+      {
+        "idx": 1719682,
+        "kod": "FZLGY",
+        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
+        "summary": "Şirketimizin %100 bağlı ortaklığı FZL Gayrimenkul Yapı Ticaret Anonim Şirketi'nin devralma suretiyle kolaylaştırılmış usulde birleşme kararına ilişkin SPK Onayı",
+        "publishDate": "30.12.2026 18:29:20"
+      },
+      {
+        "idx": 1719699,
+        "kod": "GOZDE",
+        "subject": "Finansal Duran Varlık Satışı",
+        "summary": "Penta Teknoloji Ürünleri Dağıtım Ticaret A.Ş. sermayesinin %20?sini temsil eden payların satışına ilişkin sözleşme imzalanması.",
+        "publishDate": "30.12.2026 18:32:04"
+      },
+      {
+        "idx": 1719703,
+        "kod": "AKFIS",
+        "subject": "Geri Alınan Payların Elden Çıkarılması",
+        "summary": "Geri Alım Programı Kapsamında Geri Alınan Payların Elden Çıkarılması Hk.",
+        "publishDate": "30.12.2026 18:38:24"
+      },
+      {
+        "idx": 1719724,
+        "kod": "VBTYZ",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Yeni İş İlişkisi Hakkında",
+        "publishDate": "30.12.2026 18:45:58"
+      },
+      {
+        "idx": 1719729,
+        "kod": "EKGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Van Edremit Eminpaşa İhalesi 2. Oturum Sonucu",
+        "publishDate": "30.12.2026 18:55:58"
+      },
+      {
+        "idx": 1719730,
+        "kod": "EKGYO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "İstanbul Eyüpsultan Kemerburgaz 3. Etap Yapı Ruhsatı Alınması",
+        "publishDate": "30.12.2026 18:56:08"
+      },
+      {
+        "idx": 1719732,
+        "kod": "FORTE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Bakım ve Onarım Hizmetlerine İlişkin Sözleşme İmzalanması",
+        "publishDate": "30.12.2026 18:57:41"
+      },
+      {
+        "idx": 1719733,
+        "kod": "FORTE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Bilişim Ürünleri Tedarikine İlişkin Sözleşme İmzalanması",
+        "publishDate": "30.12.2026 18:58:02"
+      },
+      {
+        "idx": 1719743,
+        "kod": "PEKGY",
+        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
+        "summary": "DIGH Maslak ile Kolaylaştırılmış Usulde Birleşme İşlemine İlişkin Duyuru Metninin SPK Tarafından Onaylanması",
+        "publishDate": "30.12.2026 19:26:38"
+      },
+      {
+        "idx": 1719744,
+        "kod": "THYAO",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Ortaklığımızın Stratejik Planı Çerçevesindeki Uçak Siparişleri",
+        "publishDate": "30.12.2026 19:29:35"
+      },
+      {
+        "idx": 1719748,
+        "kod": "CRFSA",
+        "subject": "Esas Sözleşme Tadili",
+        "summary": "Esas Sözleşme tadiline ilişkin Ticaret Bakanlığı izni",
+        "publishDate": "30.12.2026 19:46:51"
+      },
+      {
+        "idx": 1719809,
+        "kod": "OTKAR",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Askeri araç tedariğine yönelik ihracat sözleşmesi imzalanması",
+        "publishDate": "31.12.2026 08:31:12"
+      },
+      {
+        "idx": 1719813,
+        "kod": "FORTE",
+        "subject": "Yeni İş İlişkisi",
+        "summary": "Bir Telekomünikasyon Şirketi ile Sözleşme İmzalanması",
+        "publishDate": "31.12.2026 09:02:36"
+      },
+      {
+        "idx": 1719836,
+        "kod": "AKSEN",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Dilovası Santrali?ne İlişkin Satın Alma İşlemi Kapanışı Hakkında",
+        "publishDate": "31.12.2026 09:31:17"
+      },
+      {
+        "idx": 1719838,
+        "kod": "ARDYZ",
+        "subject": "Esas Sözleşme",
+        "summary": "Esas Sözleşme",
+        "publishDate": "31.12.2026 09:36:41"
+      },
+      {
+        "idx": 1719864,
+        "kod": "DCTTR",
+        "subject": "Özel Durum Açıklaması",
+        "summary": "Pamuk Satış Sözleşmesi İmzalanması Hakkında",
+        "publishDate": "31.12.2026 10:11:59"
       }
     ]
   }
