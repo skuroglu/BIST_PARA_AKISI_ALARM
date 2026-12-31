@@ -422,47 +422,69 @@
         "GENIL": 8.78,
         "ECILC": 8.73
       }
+    },
+    {
+      "time": "2026-12-31T09:15:35.432107+00:00",
+      "inflow": {
+        "TUPRS": 127.91,
+        "TRALT": 83.42,
+        "ISCTR": 49.18,
+        "KCHOL": 22.95,
+        "SASA": 18.36,
+        "TAVHL": 18.05,
+        "MGROS": 14.13,
+        "AKSEN": 13.79,
+        "SAHOL": 13.32,
+        "HEDEF": 11.14,
+        "TTKOM": 8.98,
+        "ENERY": 8.83,
+        "FENER": 7.99,
+        "HALKB": 7.9,
+        "ALARK": 7.01,
+        "EFOR": 6.5,
+        "ONCSM": 5.53,
+        "CVKMD": 5.4,
+        "AEFES": 4.97,
+        "GSRAY": 4.93
+      },
+      "outflow": {
+        "ASELS": 120.78,
+        "GARAN": 95.64,
+        "AKBNK": 68.67,
+        "YKBNK": 61.55,
+        "ASTOR": 47.0,
+        "BRSAN": 30.76,
+        "KTLEV": 22.8,
+        "ENKAI": 19.33,
+        "BIMAS": 18.16,
+        "VAKBN": 14.73,
+        "SELEC": 14.03,
+        "EREGL": 13.78,
+        "GUBRF": 13.47,
+        "TCELL": 12.03,
+        "GENIL": 11.58,
+        "KRDMD": 11.56,
+        "THYAO": 11.53,
+        "SISE": 10.94,
+        "ECILC": 10.92,
+        "PGSUS": 10.51
+      }
     }
   ],
   "active": {
-    "IN:TRALT": {
-      "since": "2026-12-31T08:30:46.229599+00:00",
-      "amount": 77.57,
-      "threshold": 10.16
-    },
-    "IN:ISCTR": {
-      "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 43.86,
-      "threshold": 32.8
-    },
-    "IN:KCHOL": {
-      "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 16.76,
-      "threshold": 7.78
-    },
-    "IN:TAVHL": {
-      "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 15.01,
-      "threshold": 5.0
-    },
-    "IN:SAHOL": {
-      "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 12.48,
-      "threshold": 5.0
-    },
-    "IN:SASA": {
-      "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 11.01,
+    "IN:TTKOM": {
+      "since": "2026-12-31T09:15:35.432107+00:00",
+      "amount": 8.98,
       "threshold": 5.0
     },
     "IN:ENERY": {
       "since": "2026-12-31T08:30:46.229599+00:00",
-      "amount": 8.48,
+      "amount": 8.83,
       "threshold": 5.0
     },
     "IN:HALKB": {
       "since": "2026-12-31T09:00:55.475464+00:00",
-      "amount": 6.93,
+      "amount": 7.9,
       "threshold": 5.0
     }
   },
@@ -509,7 +531,7 @@
     "IN:FROTO": "2026-12-23T13:15:36.335442+00:00",
     "IN:EREGL": "2026-12-30T12:15:37.066191+00:00",
     "IN:ISCTR": "2026-12-31T08:00:57.027118+00:00",
-    "IN:TTKOM": "2026-12-31T08:00:57.027118+00:00",
+    "IN:TTKOM": "2026-12-31T09:15:35.432107+00:00",
     "IN:MGROS": "2026-12-29T14:45:35.695096+00:00",
     "IN:ENKAI": "2026-12-29T14:00:54.540231+00:00",
     "IN:YEOTK": "2026-12-31T08:15:53.252164+00:00",
@@ -568,7 +590,7 @@
     "OUT:OZATD": "2026-11-12T07:05:25.928406+00:00",
     "IN:SELEC": "2026-12-10T14:15:39.919471+00:00",
     "IN:VAKBN": "2026-12-29T14:45:35.695096+00:00",
-    "IN:HALKB": "2026-12-30T08:15:40.010791+00:00",
+    "IN:HALKB": "2026-12-31T09:15:35.432107+00:00",
     "IN:PETKM": "2026-12-30T09:30:44.285016+00:00",
     "IN:BRSAN": "2026-12-29T12:15:39.313331+00:00",
     "IN:TURSG": "2026-12-30T14:45:38.549199+00:00",
@@ -654,7 +676,7 @@
     "IN:MGROS": 31.57,
     "IN:ISCTR": 28.15,
     "IN:FROTO": 13.28,
-    "IN:TTKOM": 8.62,
+    "IN:TTKOM": 8.98,
     "IN:ENKAI": 43.66,
     "IN:EREGL": 9.1,
     "IN:YEOTK": 7.97,
@@ -711,7 +733,7 @@
     "IN:SELEC": 14.25,
     "OUT:ASELS": 51.02,
     "IN:VAKBN": 24.47,
-    "IN:HALKB": 5.69,
+    "IN:HALKB": 7.9,
     "IN:PETKM": 5.85,
     "IN:BRSAN": 26.83,
     "IN:TURSG": 13.86,
@@ -790,7 +812,7 @@
     "IN:KLRHO": 5.72
   },
   "kap": {
-    "son_index": 1719953,
+    "son_index": 1719981,
     "bekleyen": [
       {
         "idx": 1719552,
@@ -924,6 +946,20 @@
         "subject": "Özel Durum Açıklaması",
         "summary": "Pamuk Satış Sözleşmesi İmzalanması Hakkında",
         "publishDate": "31.12.2026 10:11:59"
+      },
+      {
+        "idx": 1719976,
+        "kod": "PEKGY",
+        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
+        "summary": "DIGH Maslak ile Kolaylaştırılmış Usulde Birleşme İşlemine İlişkin Birleşme Sözleşmesi",
+        "publishDate": "31.12.2026 12:12:11"
+      },
+      {
+        "idx": 1719980,
+        "kod": "KUVVA",
+        "subject": "Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim",
+        "summary": "Bedelsiz sermaye artırımı SPK onayı Ana sözleşme tadili ve ihraç belgesi hk",
+        "publishDate": "31.12.2026 12:13:31"
       }
     ]
   }
