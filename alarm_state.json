@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-31T07:30:47.730934+00:00",
-      "inflow": {
-        "TUPRS": 66.27,
-        "ISCTR": 56.72,
-        "TRALT": 21.19,
-        "VAKBN": 11.94,
-        "KCHOL": 8.32,
-        "TTKOM": 7.08,
-        "AKSEN": 6.76,
-        "YEOTK": 6.66,
-        "SASA": 5.95,
-        "SAHOL": 5.78,
-        "MGROS": 4.82,
-        "ONCSM": 4.36,
-        "YKBNK": 3.82,
-        "HALKB": 3.75,
-        "TAVHL": 3.54,
-        "HEDEF": 3.44,
-        "ENERY": 2.6,
-        "TKFEN": 2.1,
-        "TUKAS": 1.72,
-        "CVKMD": 1.59
-      },
-      "outflow": {
-        "AKBNK": 52.45,
-        "THYAO": 42.6,
-        "BIMAS": 13.65,
-        "ASELS": 10.63,
-        "EKGYO": 9.43,
-        "KRDMD": 8.91,
-        "PGSUS": 8.59,
-        "ASTOR": 8.54,
-        "TOASO": 8.3,
-        "ENKAI": 7.39,
-        "GENIL": 6.48,
-        "SELEC": 6.14,
-        "ANGEN": 5.81,
-        "OTKAR": 4.88,
-        "EREGL": 4.38,
-        "KTLEV": 4.25,
-        "ISVEA": 3.9,
-        "FZLGY": 2.68,
-        "EUPWR": 2.52,
-        "ECILC": 2.46
-      }
-    },
-    {
       "time": "2026-12-31T07:45:35.168815+00:00",
       "inflow": {
         "TUPRS": 80.67,
@@ -516,37 +469,69 @@
         "EKGYO": 8.16,
         "CWENE": 7.79
       }
+    },
+    {
+      "time": "2026-12-31T10:30:47.826452+00:00",
+      "inflow": {
+        "TRALT": 92.25,
+        "ISCTR": 63.57,
+        "TUPRS": 42.09,
+        "MGROS": 24.81,
+        "TAVHL": 20.85,
+        "AKSEN": 14.49,
+        "SASA": 11.2,
+        "FENER": 10.62,
+        "EFOR": 10.54,
+        "HEDEF": 9.01,
+        "ULKER": 8.8,
+        "ENERY": 7.83,
+        "KCHOL": 7.56,
+        "ALARK": 7.31,
+        "TTKOM": 7.0,
+        "SAHOL": 6.68,
+        "TABGD": 6.6,
+        "ONCSM": 6.03,
+        "HALKB": 5.08,
+        "DMRGD": 4.72
+      },
+      "outflow": {
+        "GARAN": 150.39,
+        "AKBNK": 123.25,
+        "ASELS": 121.61,
+        "YKBNK": 77.49,
+        "ASTOR": 57.2,
+        "KTLEV": 43.62,
+        "BRSAN": 41.12,
+        "ENKAI": 22.84,
+        "GUBRF": 21.02,
+        "KRDMD": 18.34,
+        "TCELL": 17.33,
+        "EREGL": 14.81,
+        "GENIL": 14.7,
+        "SISE": 13.6,
+        "SELEC": 12.94,
+        "VAKBN": 11.96,
+        "ECILC": 9.34,
+        "THYAO": 9.23,
+        "EKGYO": 8.6,
+        "TURSG": 7.9
+      }
     }
   ],
   "active": {
-    "IN:MGROS": {
-      "since": "2026-12-31T10:00:55.361756+00:00",
-      "amount": 22.53,
-      "threshold": 6.02
-    },
-    "IN:TAVHL": {
-      "since": "2026-12-31T10:00:55.361756+00:00",
-      "amount": 21.86,
-      "threshold": 5.0
-    },
     "IN:AKSEN": {
       "since": "2026-12-31T10:00:55.361756+00:00",
-      "amount": 11.33,
-      "threshold": 5.0
-    },
-    "IN:ENERY": {
-      "since": "2026-12-31T10:15:48.319535+00:00",
-      "amount": 7.6,
-      "threshold": 5.0
-    },
-    "IN:TTKOM": {
-      "since": "2026-12-31T10:15:48.319535+00:00",
-      "amount": 7.32,
+      "amount": 14.49,
       "threshold": 5.0
     },
     "IN:ULKER": {
       "since": "2026-12-31T10:00:55.361756+00:00",
-      "amount": 5.98,
+      "amount": 8.8,
+      "threshold": 5.0
+    },
+    "IN:ALARK": {
+      "since": "2026-12-31T10:30:47.826452+00:00",
+      "amount": 7.31,
       "threshold": 5.0
     }
   },
@@ -599,7 +584,7 @@
     "IN:YEOTK": "2026-12-31T08:15:53.252164+00:00",
     "IN:KTLEV": "2026-12-30T14:00:57.738729+00:00",
     "IN:SISE": "2026-12-30T14:00:57.738729+00:00",
-    "IN:ALARK": "2026-12-31T08:45:37.772039+00:00",
+    "IN:ALARK": "2026-12-31T10:30:47.826452+00:00",
     "IN:TUKAS": "2026-11-24T14:30:44.835152+00:00",
     "OUT:EUPWR": "2026-11-12T07:10:33.826899+00:00",
     "OUT:RGYAS": "2026-11-10T14:25:56.994593+00:00",
@@ -747,7 +732,7 @@
     "IN:EKGYO": 66.12,
     "IN:TUKAS": 6.09,
     "IN:SISE": 25.08,
-    "IN:ALARK": 9.47,
+    "IN:ALARK": 7.31,
     "OUT:EUPWR": 5.9,
     "OUT:TKFEN": 28.17,
     "OUT:RGYAS": 17.12,
@@ -876,7 +861,7 @@
     "IN:FENER": 9.53
   },
   "kap": {
-    "son_index": 1720011,
+    "son_index": 1720019,
     "bekleyen": [
       {
         "idx": 1719552,
