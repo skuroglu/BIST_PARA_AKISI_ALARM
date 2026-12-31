@@ -1,53 +1,6 @@
 {
   "history": [
     {
-      "time": "2026-12-31T09:31:00.157575+00:00",
-      "inflow": {
-        "TUPRS": 112.36,
-        "TRALT": 84.89,
-        "ISCTR": 48.48,
-        "KCHOL": 22.44,
-        "TAVHL": 22.31,
-        "MGROS": 15.48,
-        "SASA": 14.05,
-        "AKSEN": 12.74,
-        "SAHOL": 9.82,
-        "FENER": 9.53,
-        "ENERY": 9.33,
-        "HEDEF": 8.68,
-        "TTKOM": 7.88,
-        "EFOR": 7.84,
-        "ALARK": 7.55,
-        "AEFES": 6.07,
-        "ONCSM": 5.57,
-        "GSRAY": 5.1,
-        "CVKMD": 4.79,
-        "ULKER": 4.31
-      },
-      "outflow": {
-        "ASELS": 115.03,
-        "GARAN": 92.01,
-        "AKBNK": 79.45,
-        "YKBNK": 59.91,
-        "ASTOR": 46.71,
-        "BRSAN": 38.55,
-        "KTLEV": 32.9,
-        "ENKAI": 22.42,
-        "EREGL": 17.11,
-        "TCELL": 16.75,
-        "GUBRF": 14.26,
-        "KRDMD": 13.36,
-        "SELEC": 13.34,
-        "GENIL": 12.77,
-        "SISE": 12.09,
-        "ECILC": 9.77,
-        "EKGYO": 9.38,
-        "PGSUS": 9.09,
-        "VAKBN": 9.0,
-        "BIMAS": 7.46
-      }
-    },
-    {
       "time": "2026-12-31T10:00:55.361756+00:00",
       "inflow": {
         "TRALT": 86.62,
@@ -516,47 +469,89 @@
         "EKGYO": 11.35,
         "KCHOL": 10.57
       }
+    },
+    {
+      "time": "2026-12-31T12:45:40.799596+00:00",
+      "inflow": {
+        "ISCTR": 101.71,
+        "TRALT": 100.6,
+        "THYAO": 94.55,
+        "MGROS": 30.5,
+        "SASA": 24.55,
+        "TUPRS": 20.54,
+        "EFOR": 18.74,
+        "TAVHL": 18.55,
+        "PGSUS": 17.36,
+        "FROTO": 17.14,
+        "AKSEN": 15.81,
+        "ALARK": 15.54,
+        "HALKB": 14.19,
+        "ULKER": 11.53,
+        "FENER": 10.28,
+        "AKSA": 6.91,
+        "ONCSM": 6.7,
+        "TABGD": 6.22,
+        "ENERY": 6.12,
+        "DMRGD": 6.0
+      },
+      "outflow": {
+        "GARAN": 133.62,
+        "ASTOR": 107.85,
+        "AKBNK": 106.45,
+        "YKBNK": 78.57,
+        "ASELS": 67.22,
+        "KRDMD": 42.68,
+        "BRSAN": 42.56,
+        "KTLEV": 40.81,
+        "GUBRF": 20.26,
+        "KCHOL": 19.83,
+        "GENIL": 18.25,
+        "ENKAI": 17.95,
+        "TCELL": 17.7,
+        "SELEC": 17.0,
+        "TURSG": 16.97,
+        "EREGL": 15.06,
+        "SISE": 14.43,
+        "CIMSA": 12.28,
+        "EKGYO": 10.45,
+        "CWENE": 8.03
+      }
     }
   ],
   "active": {
+    "IN:ISCTR": {
+      "since": "2026-12-31T12:45:40.799596+00:00",
+      "amount": 101.71,
+      "threshold": 47.39
+    },
     "IN:THYAO": {
       "since": "2026-12-31T12:15:55.818976+00:00",
-      "amount": 84.02,
-      "threshold": 31.11
-    },
-    "IN:TUPRS": {
-      "since": "2026-12-31T12:00:54.012828+00:00",
-      "amount": 50.2,
-      "threshold": 33.06
+      "amount": 94.55,
+      "threshold": 32.36
     },
     "IN:TAVHL": {
       "since": "2026-12-31T12:00:54.012828+00:00",
-      "amount": 22.76,
-      "threshold": 5.0
-    },
-    "IN:AKSEN": {
-      "since": "2026-12-31T12:15:55.818976+00:00",
-      "amount": 16.88,
+      "amount": 18.55,
       "threshold": 5.0
     },
     "IN:PGSUS": {
       "since": "2026-12-31T12:15:55.818976+00:00",
-      "amount": 15.27,
-      "threshold": 5.39
+      "amount": 17.36,
+      "threshold": 5.68
     },
-    "IN:ULKER": {
-      "since": "2026-12-31T12:00:54.012828+00:00",
-      "amount": 11.11,
+    "IN:FROTO": {
+      "since": "2026-12-31T12:45:40.799596+00:00",
+      "amount": 17.14,
       "threshold": 5.0
     },
-    "IN:HEDEF": {
-      "since": "2026-12-31T12:15:55.818976+00:00",
-      "amount": 8.3,
+    "IN:ALARK": {
+      "since": "2026-12-31T12:45:40.799596+00:00",
+      "amount": 15.54,
       "threshold": 5.0
     },
-    "IN:AKSA": {
-      "since": "2026-12-31T12:15:55.818976+00:00",
-      "amount": 6.71,
+    "IN:DMRGD": {
+      "since": "2026-12-31T12:45:40.799596+00:00",
+      "amount": 6.0,
       "threshold": 5.0
     }
   },
@@ -886,7 +881,7 @@
     "IN:FENER": 9.03
   },
   "kap": {
-    "son_index": 1720098,
+    "son_index": 1720112,
     "bekleyen": [
       {
         "idx": 1719552,
@@ -1041,6 +1036,13 @@
         "subject": "Yeni İş İlişkisi",
         "summary": "Bağlı Ortaklığımız MilSOFT'un Yeni Sipariş Alması",
         "publishDate": "31.12.2026 13:39:43"
+      },
+      {
+        "idx": 1720103,
+        "kod": "TRGYO",
+        "subject": "Birleşme İşlemlerine İlişkin Bildirim",
+        "summary": "Şirketimizin, %100 Hissedarı Olduğu Bağlı Ortaklığı ile Kolaylaştırılmış Usulde Birleşmesine İlişkin Ticaret Sicil Onayı",
+        "publishDate": "31.12.2026 15:22:01"
       }
     ]
   }
